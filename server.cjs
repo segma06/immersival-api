@@ -32,9 +32,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
-// server/node_modules/dotenv/package.json
+// ../../server/node_modules/dotenv/package.json
 var require_package = __commonJS({
-  "server/node_modules/dotenv/package.json"(exports2, module2) {
+  "../../server/node_modules/dotenv/package.json"(exports2, module2) {
     module2.exports = {
       name: "dotenv",
       version: "16.6.1",
@@ -100,9 +100,9 @@ var require_package = __commonJS({
   }
 });
 
-// server/node_modules/dotenv/lib/main.js
+// ../../server/node_modules/dotenv/lib/main.js
 var require_main = __commonJS({
-  "server/node_modules/dotenv/lib/main.js"(exports2, module2) {
+  "../../server/node_modules/dotenv/lib/main.js"(exports2, module2) {
     var fs6 = require("fs");
     var path6 = require("path");
     var os3 = require("os");
@@ -390,9 +390,9 @@ var require_main = __commonJS({
   }
 });
 
-// server/node_modules/dotenv/lib/env-options.js
+// ../../server/node_modules/dotenv/lib/env-options.js
 var require_env_options = __commonJS({
-  "server/node_modules/dotenv/lib/env-options.js"(exports2, module2) {
+  "../../server/node_modules/dotenv/lib/env-options.js"(exports2, module2) {
     var options = {};
     if (process.env.DOTENV_CONFIG_ENCODING != null) {
       options.encoding = process.env.DOTENV_CONFIG_ENCODING;
@@ -416,9 +416,9 @@ var require_env_options = __commonJS({
   }
 });
 
-// server/node_modules/dotenv/lib/cli-options.js
+// ../../server/node_modules/dotenv/lib/cli-options.js
 var require_cli_options = __commonJS({
-  "server/node_modules/dotenv/lib/cli-options.js"(exports2, module2) {
+  "../../server/node_modules/dotenv/lib/cli-options.js"(exports2, module2) {
     var re = /^dotenv_config_(encoding|path|quiet|debug|override|DOTENV_KEY)=(.+)$/;
     module2.exports = function optionMatcher(args) {
       const options = args.reduce(function(acc, cur) {
@@ -436,9 +436,9 @@ var require_cli_options = __commonJS({
   }
 });
 
-// server/node_modules/depd/index.js
+// ../../server/node_modules/depd/index.js
 var require_depd = __commonJS({
-  "server/node_modules/depd/index.js"(exports2, module2) {
+  "../../server/node_modules/depd/index.js"(exports2, module2) {
     var relative = require("path").relative;
     module2.exports = depd;
     var basePath = process.cwd();
@@ -742,9 +742,9 @@ var require_depd = __commonJS({
   }
 });
 
-// server/node_modules/bytes/index.js
+// ../../server/node_modules/bytes/index.js
 var require_bytes = __commonJS({
-  "server/node_modules/bytes/index.js"(exports2, module2) {
+  "../../server/node_modules/bytes/index.js"(exports2, module2) {
     "use strict";
     module2.exports = bytes;
     module2.exports.format = format;
@@ -831,9 +831,9 @@ var require_bytes = __commonJS({
   }
 });
 
-// server/node_modules/content-type/index.js
+// ../../server/node_modules/content-type/index.js
 var require_content_type = __commonJS({
-  "server/node_modules/content-type/index.js"(exports2) {
+  "../../server/node_modules/content-type/index.js"(exports2) {
     "use strict";
     var PARAM_REGEXP = /; *([!#$%&'*+.^_`|~0-9A-Za-z-]+) *= *("(?:[\u000b\u0020\u0021\u0023-\u005b\u005d-\u007e\u0080-\u00ff]|\\[\u000b\u0020-\u00ff])*"|[!#$%&'*+.^_`|~0-9A-Za-z-]+) */g;
     var TEXT_REGEXP = /^[\u000b\u0020-\u007e\u0080-\u00ff]+$/;
@@ -935,9 +935,9 @@ var require_content_type = __commonJS({
   }
 });
 
-// server/node_modules/setprototypeof/index.js
+// ../../server/node_modules/setprototypeof/index.js
 var require_setprototypeof = __commonJS({
-  "server/node_modules/setprototypeof/index.js"(exports2, module2) {
+  "../../server/node_modules/setprototypeof/index.js"(exports2, module2) {
     "use strict";
     module2.exports = Object.setPrototypeOf || ({ __proto__: [] } instanceof Array ? setProtoOf : mixinProperties);
     function setProtoOf(obj, proto) {
@@ -955,9 +955,9 @@ var require_setprototypeof = __commonJS({
   }
 });
 
-// server/node_modules/statuses/codes.json
+// ../../server/node_modules/statuses/codes.json
 var require_codes = __commonJS({
-  "server/node_modules/statuses/codes.json"(exports2, module2) {
+  "../../server/node_modules/statuses/codes.json"(exports2, module2) {
     module2.exports = {
       "100": "Continue",
       "101": "Switching Protocols",
@@ -1026,9 +1026,9 @@ var require_codes = __commonJS({
   }
 });
 
-// server/node_modules/statuses/index.js
+// ../../server/node_modules/statuses/index.js
 var require_statuses = __commonJS({
-  "server/node_modules/statuses/index.js"(exports2, module2) {
+  "../../server/node_modules/statuses/index.js"(exports2, module2) {
     "use strict";
     var codes = require_codes();
     module2.exports = status;
@@ -1097,9 +1097,9 @@ var require_statuses = __commonJS({
   }
 });
 
-// server/node_modules/inherits/inherits_browser.js
+// ../../server/node_modules/inherits/inherits_browser.js
 var require_inherits_browser = __commonJS({
-  "server/node_modules/inherits/inherits_browser.js"(exports2, module2) {
+  "../../server/node_modules/inherits/inherits_browser.js"(exports2, module2) {
     if (typeof Object.create === "function") {
       module2.exports = function inherits(ctor, superCtor) {
         if (superCtor) {
@@ -1129,9 +1129,9 @@ var require_inherits_browser = __commonJS({
   }
 });
 
-// server/node_modules/inherits/inherits.js
+// ../../server/node_modules/inherits/inherits.js
 var require_inherits = __commonJS({
-  "server/node_modules/inherits/inherits.js"(exports2, module2) {
+  "../../server/node_modules/inherits/inherits.js"(exports2, module2) {
     try {
       util = require("util");
       if (typeof util.inherits !== "function") throw "";
@@ -1143,9 +1143,9 @@ var require_inherits = __commonJS({
   }
 });
 
-// server/node_modules/toidentifier/index.js
+// ../../server/node_modules/toidentifier/index.js
 var require_toidentifier = __commonJS({
-  "server/node_modules/toidentifier/index.js"(exports2, module2) {
+  "../../server/node_modules/toidentifier/index.js"(exports2, module2) {
     "use strict";
     module2.exports = toIdentifier;
     function toIdentifier(str4) {
@@ -1156,9 +1156,9 @@ var require_toidentifier = __commonJS({
   }
 });
 
-// server/node_modules/http-errors/index.js
+// ../../server/node_modules/http-errors/index.js
 var require_http_errors = __commonJS({
-  "server/node_modules/http-errors/index.js"(exports2, module2) {
+  "../../server/node_modules/http-errors/index.js"(exports2, module2) {
     "use strict";
     var deprecate = require_depd()("http-errors");
     var setPrototypeOf = require_setprototypeof();
@@ -1320,9 +1320,9 @@ var require_http_errors = __commonJS({
   }
 });
 
-// server/node_modules/ms/index.js
+// ../../server/node_modules/ms/index.js
 var require_ms = __commonJS({
-  "server/node_modules/ms/index.js"(exports2, module2) {
+  "../../server/node_modules/ms/index.js"(exports2, module2) {
     var s = 1e3;
     var m = s * 60;
     var h = m * 60;
@@ -1422,9 +1422,9 @@ var require_ms = __commonJS({
   }
 });
 
-// server/node_modules/debug/src/debug.js
+// ../../server/node_modules/debug/src/debug.js
 var require_debug = __commonJS({
-  "server/node_modules/debug/src/debug.js"(exports2, module2) {
+  "../../server/node_modules/debug/src/debug.js"(exports2, module2) {
     exports2 = module2.exports = createDebug.debug = createDebug["default"] = createDebug;
     exports2.coerce = coerce;
     exports2.disable = disable;
@@ -1527,9 +1527,9 @@ var require_debug = __commonJS({
   }
 });
 
-// server/node_modules/debug/src/browser.js
+// ../../server/node_modules/debug/src/browser.js
 var require_browser = __commonJS({
-  "server/node_modules/debug/src/browser.js"(exports2, module2) {
+  "../../server/node_modules/debug/src/browser.js"(exports2, module2) {
     exports2 = module2.exports = require_debug();
     exports2.log = log;
     exports2.formatArgs = formatArgs;
@@ -1613,9 +1613,9 @@ var require_browser = __commonJS({
   }
 });
 
-// server/node_modules/debug/src/node.js
+// ../../server/node_modules/debug/src/node.js
 var require_node = __commonJS({
-  "server/node_modules/debug/src/node.js"(exports2, module2) {
+  "../../server/node_modules/debug/src/node.js"(exports2, module2) {
     var tty = require("tty");
     var util = require("util");
     exports2 = module2.exports = require_debug();
@@ -1733,9 +1733,9 @@ var require_node = __commonJS({
   }
 });
 
-// server/node_modules/debug/src/index.js
+// ../../server/node_modules/debug/src/index.js
 var require_src = __commonJS({
-  "server/node_modules/debug/src/index.js"(exports2, module2) {
+  "../../server/node_modules/debug/src/index.js"(exports2, module2) {
     if (typeof process !== "undefined" && process.type === "renderer") {
       module2.exports = require_browser();
     } else {
@@ -1744,9 +1744,9 @@ var require_src = __commonJS({
   }
 });
 
-// server/node_modules/destroy/index.js
+// ../../server/node_modules/destroy/index.js
 var require_destroy = __commonJS({
-  "server/node_modules/destroy/index.js"(exports2, module2) {
+  "../../server/node_modules/destroy/index.js"(exports2, module2) {
     "use strict";
     var EventEmitter = require("events").EventEmitter;
     var ReadStream = require("fs").ReadStream;
@@ -1831,9 +1831,9 @@ var require_destroy = __commonJS({
   }
 });
 
-// server/node_modules/safer-buffer/safer.js
+// ../../server/node_modules/safer-buffer/safer.js
 var require_safer = __commonJS({
-  "server/node_modules/safer-buffer/safer.js"(exports2, module2) {
+  "../../server/node_modules/safer-buffer/safer.js"(exports2, module2) {
     "use strict";
     var buffer = require("buffer");
     var Buffer3 = buffer.Buffer;
@@ -1899,9 +1899,9 @@ var require_safer = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/lib/bom-handling.js
+// ../../server/node_modules/iconv-lite/lib/bom-handling.js
 var require_bom_handling = __commonJS({
-  "server/node_modules/iconv-lite/lib/bom-handling.js"(exports2) {
+  "../../server/node_modules/iconv-lite/lib/bom-handling.js"(exports2) {
     "use strict";
     var BOMChar = "\uFEFF";
     exports2.PrependBOM = PrependBOMWrapper;
@@ -1943,9 +1943,9 @@ var require_bom_handling = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/internal.js
+// ../../server/node_modules/iconv-lite/encodings/internal.js
 var require_internal = __commonJS({
-  "server/node_modules/iconv-lite/encodings/internal.js"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/internal.js"(exports2, module2) {
     "use strict";
     var Buffer3 = require_safer().Buffer;
     module2.exports = {
@@ -2087,9 +2087,9 @@ var require_internal = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/utf16.js
+// ../../server/node_modules/iconv-lite/encodings/utf16.js
 var require_utf16 = __commonJS({
-  "server/node_modules/iconv-lite/encodings/utf16.js"(exports2) {
+  "../../server/node_modules/iconv-lite/encodings/utf16.js"(exports2) {
     "use strict";
     var Buffer3 = require_safer().Buffer;
     exports2.utf16be = Utf16BECodec;
@@ -2203,9 +2203,9 @@ var require_utf16 = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/utf7.js
+// ../../server/node_modules/iconv-lite/encodings/utf7.js
 var require_utf7 = __commonJS({
-  "server/node_modules/iconv-lite/encodings/utf7.js"(exports2) {
+  "../../server/node_modules/iconv-lite/encodings/utf7.js"(exports2) {
     "use strict";
     var Buffer3 = require_safer().Buffer;
     exports2.utf7 = Utf7Codec;
@@ -2404,9 +2404,9 @@ var require_utf7 = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/sbcs-codec.js
+// ../../server/node_modules/iconv-lite/encodings/sbcs-codec.js
 var require_sbcs_codec = __commonJS({
-  "server/node_modules/iconv-lite/encodings/sbcs-codec.js"(exports2) {
+  "../../server/node_modules/iconv-lite/encodings/sbcs-codec.js"(exports2) {
     "use strict";
     var Buffer3 = require_safer().Buffer;
     exports2._sbcs = SBCSCodec;
@@ -2460,9 +2460,9 @@ var require_sbcs_codec = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/sbcs-data.js
+// ../../server/node_modules/iconv-lite/encodings/sbcs-data.js
 var require_sbcs_data = __commonJS({
-  "server/node_modules/iconv-lite/encodings/sbcs-data.js"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/sbcs-data.js"(exports2, module2) {
     "use strict";
     module2.exports = {
       // Not supported by iconv, not sure why.
@@ -2609,9 +2609,9 @@ var require_sbcs_data = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/sbcs-data-generated.js
+// ../../server/node_modules/iconv-lite/encodings/sbcs-data-generated.js
 var require_sbcs_data_generated = __commonJS({
-  "server/node_modules/iconv-lite/encodings/sbcs-data-generated.js"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/sbcs-data-generated.js"(exports2, module2) {
     "use strict";
     module2.exports = {
       "437": "cp437",
@@ -3064,9 +3064,9 @@ var require_sbcs_data_generated = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/dbcs-codec.js
+// ../../server/node_modules/iconv-lite/encodings/dbcs-codec.js
 var require_dbcs_codec = __commonJS({
-  "server/node_modules/iconv-lite/encodings/dbcs-codec.js"(exports2) {
+  "../../server/node_modules/iconv-lite/encodings/dbcs-codec.js"(exports2) {
     "use strict";
     var Buffer3 = require_safer().Buffer;
     exports2._dbcs = DBCSCodec;
@@ -3445,9 +3445,9 @@ var require_dbcs_codec = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/tables/shiftjis.json
+// ../../server/node_modules/iconv-lite/encodings/tables/shiftjis.json
 var require_shiftjis = __commonJS({
-  "server/node_modules/iconv-lite/encodings/tables/shiftjis.json"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/tables/shiftjis.json"(exports2, module2) {
     module2.exports = [
       ["0", "\0", 128],
       ["a1", "\uFF61", 62],
@@ -3576,9 +3576,9 @@ var require_shiftjis = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/tables/eucjp.json
+// ../../server/node_modules/iconv-lite/encodings/tables/eucjp.json
 var require_eucjp = __commonJS({
-  "server/node_modules/iconv-lite/encodings/tables/eucjp.json"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/tables/eucjp.json"(exports2, module2) {
     module2.exports = [
       ["0", "\0", 127],
       ["8ea1", "\uFF61", 62],
@@ -3764,9 +3764,9 @@ var require_eucjp = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/tables/cp936.json
+// ../../server/node_modules/iconv-lite/encodings/tables/cp936.json
 var require_cp936 = __commonJS({
-  "server/node_modules/iconv-lite/encodings/tables/cp936.json"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/tables/cp936.json"(exports2, module2) {
     module2.exports = [
       ["0", "\0", 127, "\u20AC"],
       ["8140", "\u4E02\u4E04\u4E05\u4E06\u4E0F\u4E12\u4E17\u4E1F\u4E20\u4E21\u4E23\u4E26\u4E29\u4E2E\u4E2F\u4E31\u4E33\u4E35\u4E37\u4E3C\u4E40\u4E41\u4E42\u4E44\u4E46\u4E4A\u4E51\u4E55\u4E57\u4E5A\u4E5B\u4E62\u4E63\u4E64\u4E65\u4E67\u4E68\u4E6A", 5, "\u4E72\u4E74", 9, "\u4E7F", 6, "\u4E87\u4E8A"],
@@ -4034,9 +4034,9 @@ var require_cp936 = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/tables/gbk-added.json
+// ../../server/node_modules/iconv-lite/encodings/tables/gbk-added.json
 var require_gbk_added = __commonJS({
-  "server/node_modules/iconv-lite/encodings/tables/gbk-added.json"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/tables/gbk-added.json"(exports2, module2) {
     module2.exports = [
       ["a140", "\uE4C6", 62],
       ["a180", "\uE505", 32],
@@ -4095,16 +4095,16 @@ var require_gbk_added = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/tables/gb18030-ranges.json
+// ../../server/node_modules/iconv-lite/encodings/tables/gb18030-ranges.json
 var require_gb18030_ranges = __commonJS({
-  "server/node_modules/iconv-lite/encodings/tables/gb18030-ranges.json"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/tables/gb18030-ranges.json"(exports2, module2) {
     module2.exports = { uChars: [128, 165, 169, 178, 184, 216, 226, 235, 238, 244, 248, 251, 253, 258, 276, 284, 300, 325, 329, 334, 364, 463, 465, 467, 469, 471, 473, 475, 477, 506, 594, 610, 712, 716, 730, 930, 938, 962, 970, 1026, 1104, 1106, 8209, 8215, 8218, 8222, 8231, 8241, 8244, 8246, 8252, 8365, 8452, 8454, 8458, 8471, 8482, 8556, 8570, 8596, 8602, 8713, 8720, 8722, 8726, 8731, 8737, 8740, 8742, 8748, 8751, 8760, 8766, 8777, 8781, 8787, 8802, 8808, 8816, 8854, 8858, 8870, 8896, 8979, 9322, 9372, 9548, 9588, 9616, 9622, 9634, 9652, 9662, 9672, 9676, 9680, 9702, 9735, 9738, 9793, 9795, 11906, 11909, 11913, 11917, 11928, 11944, 11947, 11951, 11956, 11960, 11964, 11979, 12284, 12292, 12312, 12319, 12330, 12351, 12436, 12447, 12535, 12543, 12586, 12842, 12850, 12964, 13200, 13215, 13218, 13253, 13263, 13267, 13270, 13384, 13428, 13727, 13839, 13851, 14617, 14703, 14801, 14816, 14964, 15183, 15471, 15585, 16471, 16736, 17208, 17325, 17330, 17374, 17623, 17997, 18018, 18212, 18218, 18301, 18318, 18760, 18811, 18814, 18820, 18823, 18844, 18848, 18872, 19576, 19620, 19738, 19887, 40870, 59244, 59336, 59367, 59413, 59417, 59423, 59431, 59437, 59443, 59452, 59460, 59478, 59493, 63789, 63866, 63894, 63976, 63986, 64016, 64018, 64021, 64025, 64034, 64037, 64042, 65074, 65093, 65107, 65112, 65127, 65132, 65375, 65510, 65536], gbChars: [0, 36, 38, 45, 50, 81, 89, 95, 96, 100, 103, 104, 105, 109, 126, 133, 148, 172, 175, 179, 208, 306, 307, 308, 309, 310, 311, 312, 313, 341, 428, 443, 544, 545, 558, 741, 742, 749, 750, 805, 819, 820, 7922, 7924, 7925, 7927, 7934, 7943, 7944, 7945, 7950, 8062, 8148, 8149, 8152, 8164, 8174, 8236, 8240, 8262, 8264, 8374, 8380, 8381, 8384, 8388, 8390, 8392, 8393, 8394, 8396, 8401, 8406, 8416, 8419, 8424, 8437, 8439, 8445, 8482, 8485, 8496, 8521, 8603, 8936, 8946, 9046, 9050, 9063, 9066, 9076, 9092, 9100, 9108, 9111, 9113, 9131, 9162, 9164, 9218, 9219, 11329, 11331, 11334, 11336, 11346, 11361, 11363, 11366, 11370, 11372, 11375, 11389, 11682, 11686, 11687, 11692, 11694, 11714, 11716, 11723, 11725, 11730, 11736, 11982, 11989, 12102, 12336, 12348, 12350, 12384, 12393, 12395, 12397, 12510, 12553, 12851, 12962, 12973, 13738, 13823, 13919, 13933, 14080, 14298, 14585, 14698, 15583, 15847, 16318, 16434, 16438, 16481, 16729, 17102, 17122, 17315, 17320, 17402, 17418, 17859, 17909, 17911, 17915, 17916, 17936, 17939, 17961, 18664, 18703, 18814, 18962, 19043, 33469, 33470, 33471, 33484, 33485, 33490, 33497, 33501, 33505, 33513, 33520, 33536, 33550, 37845, 37921, 37948, 38029, 38038, 38064, 38065, 38066, 38069, 38075, 38076, 38078, 39108, 39109, 39113, 39114, 39115, 39116, 39265, 39394, 189e3] };
   }
 });
 
-// server/node_modules/iconv-lite/encodings/tables/cp949.json
+// ../../server/node_modules/iconv-lite/encodings/tables/cp949.json
 var require_cp949 = __commonJS({
-  "server/node_modules/iconv-lite/encodings/tables/cp949.json"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/tables/cp949.json"(exports2, module2) {
     module2.exports = [
       ["0", "\0", 127],
       ["8141", "\uAC02\uAC03\uAC05\uAC06\uAC0B", 4, "\uAC18\uAC1E\uAC1F\uAC21\uAC22\uAC23\uAC25", 6, "\uAC2E\uAC32\uAC33\uAC34"],
@@ -4381,9 +4381,9 @@ var require_cp949 = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/tables/cp950.json
+// ../../server/node_modules/iconv-lite/encodings/tables/cp950.json
 var require_cp950 = __commonJS({
-  "server/node_modules/iconv-lite/encodings/tables/cp950.json"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/tables/cp950.json"(exports2, module2) {
     module2.exports = [
       ["0", "\0", 127],
       ["a140", "\u3000\uFF0C\u3001\u3002\uFF0E\u2027\uFF1B\uFF1A\uFF1F\uFF01\uFE30\u2026\u2025\uFE50\uFE51\uFE52\xB7\uFE54\uFE55\uFE56\uFE57\uFF5C\u2013\uFE31\u2014\uFE33\u2574\uFE34\uFE4F\uFF08\uFF09\uFE35\uFE36\uFF5B\uFF5D\uFE37\uFE38\u3014\u3015\uFE39\uFE3A\u3010\u3011\uFE3B\uFE3C\u300A\u300B\uFE3D\uFE3E\u3008\u3009\uFE3F\uFE40\u300C\u300D\uFE41\uFE42\u300E\u300F\uFE43\uFE44\uFE59\uFE5A"],
@@ -4564,9 +4564,9 @@ var require_cp950 = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/tables/big5-added.json
+// ../../server/node_modules/iconv-lite/encodings/tables/big5-added.json
 var require_big5_added = __commonJS({
-  "server/node_modules/iconv-lite/encodings/tables/big5-added.json"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/tables/big5-added.json"(exports2, module2) {
     module2.exports = [
       ["8740", "\u43F0\u4C32\u4603\u45A6\u4578\u{27267}\u4D77\u45B3\u{27CB1}\u4CE2\u{27CC5}\u3B95\u4736\u4744\u4C47\u4C40\u{242BF}\u{23617}\u{27352}\u{26E8B}\u{270D2}\u4C57\u{2A351}\u474F\u45DA\u4C85\u{27C6C}\u4D07\u4AA4\u46A1\u{26B23}\u7225\u{25A54}\u{21A63}\u{23E06}\u{23F61}\u664D\u56FB"],
       ["8767", "\u7D95\u591D\u{28BB9}\u3DF4\u9734\u{27BEF}\u5BDB\u{21D5E}\u5AA4\u3625\u{29EB0}\u5AD1\u5BB7\u5CFC\u676E\u8593\u{29945}\u7461\u749D\u3875\u{21D53}\u{2369E}\u{26021}\u3EEC"],
@@ -4692,9 +4692,9 @@ var require_big5_added = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/dbcs-data.js
+// ../../server/node_modules/iconv-lite/encodings/dbcs-data.js
 var require_dbcs_data = __commonJS({
-  "server/node_modules/iconv-lite/encodings/dbcs-data.js"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/dbcs-data.js"(exports2, module2) {
     "use strict";
     module2.exports = {
       // == Japanese/ShiftJIS ====================================================
@@ -4867,9 +4867,9 @@ var require_dbcs_data = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/encodings/index.js
+// ../../server/node_modules/iconv-lite/encodings/index.js
 var require_encodings = __commonJS({
-  "server/node_modules/iconv-lite/encodings/index.js"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/encodings/index.js"(exports2, module2) {
     "use strict";
     var modules = [
       require_internal(),
@@ -4893,9 +4893,9 @@ var require_encodings = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/lib/streams.js
+// ../../server/node_modules/iconv-lite/lib/streams.js
 var require_streams = __commonJS({
-  "server/node_modules/iconv-lite/lib/streams.js"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/lib/streams.js"(exports2, module2) {
     "use strict";
     var Buffer3 = require("buffer").Buffer;
     var Transform = require("stream").Transform;
@@ -4994,9 +4994,9 @@ var require_streams = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/lib/extend-node.js
+// ../../server/node_modules/iconv-lite/lib/extend-node.js
 var require_extend_node = __commonJS({
-  "server/node_modules/iconv-lite/lib/extend-node.js"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/lib/extend-node.js"(exports2, module2) {
     "use strict";
     var Buffer3 = require("buffer").Buffer;
     module2.exports = function(iconv) {
@@ -5156,9 +5156,9 @@ var require_extend_node = __commonJS({
   }
 });
 
-// server/node_modules/iconv-lite/lib/index.js
+// ../../server/node_modules/iconv-lite/lib/index.js
 var require_lib = __commonJS({
-  "server/node_modules/iconv-lite/lib/index.js"(exports2, module2) {
+  "../../server/node_modules/iconv-lite/lib/index.js"(exports2, module2) {
     "use strict";
     var Buffer3 = require_safer().Buffer;
     var bomHandling = require_bom_handling();
@@ -5259,9 +5259,9 @@ var require_lib = __commonJS({
   }
 });
 
-// server/node_modules/unpipe/index.js
+// ../../server/node_modules/unpipe/index.js
 var require_unpipe = __commonJS({
-  "server/node_modules/unpipe/index.js"(exports2, module2) {
+  "../../server/node_modules/unpipe/index.js"(exports2, module2) {
     "use strict";
     module2.exports = unpipe;
     function hasPipeDataListeners(stream) {
@@ -5297,9 +5297,9 @@ var require_unpipe = __commonJS({
   }
 });
 
-// server/node_modules/raw-body/index.js
+// ../../server/node_modules/raw-body/index.js
 var require_raw_body = __commonJS({
-  "server/node_modules/raw-body/index.js"(exports2, module2) {
+  "../../server/node_modules/raw-body/index.js"(exports2, module2) {
     "use strict";
     var asyncHooks = tryRequireAsyncHooks();
     var bytes = require_bytes();
@@ -5486,9 +5486,9 @@ var require_raw_body = __commonJS({
   }
 });
 
-// server/node_modules/ee-first/index.js
+// ../../server/node_modules/ee-first/index.js
 var require_ee_first = __commonJS({
-  "server/node_modules/ee-first/index.js"(exports2, module2) {
+  "../../server/node_modules/ee-first/index.js"(exports2, module2) {
     "use strict";
     module2.exports = first;
     function first(stuff, done) {
@@ -5542,9 +5542,9 @@ var require_ee_first = __commonJS({
   }
 });
 
-// server/node_modules/on-finished/index.js
+// ../../server/node_modules/on-finished/index.js
 var require_on_finished = __commonJS({
-  "server/node_modules/on-finished/index.js"(exports2, module2) {
+  "../../server/node_modules/on-finished/index.js"(exports2, module2) {
     "use strict";
     module2.exports = onFinished;
     module2.exports.isFinished = isFinished;
@@ -5646,9 +5646,9 @@ var require_on_finished = __commonJS({
   }
 });
 
-// server/node_modules/body-parser/lib/read.js
+// ../../server/node_modules/body-parser/lib/read.js
 var require_read = __commonJS({
-  "server/node_modules/body-parser/lib/read.js"(exports2, module2) {
+  "../../server/node_modules/body-parser/lib/read.js"(exports2, module2) {
     "use strict";
     var createError = require_http_errors();
     var destroy = require_destroy();
@@ -5773,9 +5773,9 @@ var require_read = __commonJS({
   }
 });
 
-// server/node_modules/media-typer/index.js
+// ../../server/node_modules/media-typer/index.js
 var require_media_typer = __commonJS({
-  "server/node_modules/media-typer/index.js"(exports2) {
+  "../../server/node_modules/media-typer/index.js"(exports2) {
     var paramRegExp = /; *([!#$%&'\*\+\-\.0-9A-Z\^_`a-z\|~]+) *= *("(?:[ !\u0023-\u005b\u005d-\u007e\u0080-\u00ff]|\\[\u0020-\u007e])*"|[!#$%&'\*\+\-\.0-9A-Z\^_`a-z\|~]+) */g;
     var textRegExp = /^[\u0020-\u007e\u0080-\u00ff]+$/;
     var tokenRegExp = /^[!#$%&'\*\+\-\.0-9A-Z\^_`a-z\|~]+$/;
@@ -5897,9 +5897,9 @@ var require_media_typer = __commonJS({
   }
 });
 
-// server/node_modules/mime-db/db.json
+// ../../server/node_modules/mime-db/db.json
 var require_db = __commonJS({
-  "server/node_modules/mime-db/db.json"(exports2, module2) {
+  "../../server/node_modules/mime-db/db.json"(exports2, module2) {
     module2.exports = {
       "application/1d-interleaved-parityfec": {
         source: "iana"
@@ -14422,16 +14422,16 @@ var require_db = __commonJS({
   }
 });
 
-// server/node_modules/mime-db/index.js
+// ../../server/node_modules/mime-db/index.js
 var require_mime_db = __commonJS({
-  "server/node_modules/mime-db/index.js"(exports2, module2) {
+  "../../server/node_modules/mime-db/index.js"(exports2, module2) {
     module2.exports = require_db();
   }
 });
 
-// server/node_modules/mime-types/index.js
+// ../../server/node_modules/mime-types/index.js
 var require_mime_types = __commonJS({
-  "server/node_modules/mime-types/index.js"(exports2) {
+  "../../server/node_modules/mime-types/index.js"(exports2) {
     "use strict";
     var db = require_mime_db();
     var extname = require("path").extname;
@@ -14519,9 +14519,9 @@ var require_mime_types = __commonJS({
   }
 });
 
-// server/node_modules/type-is/index.js
+// ../../server/node_modules/type-is/index.js
 var require_type_is = __commonJS({
-  "server/node_modules/type-is/index.js"(exports2, module2) {
+  "../../server/node_modules/type-is/index.js"(exports2, module2) {
     "use strict";
     var typer = require_media_typer();
     var mime = require_mime_types();
@@ -14624,9 +14624,9 @@ var require_type_is = __commonJS({
   }
 });
 
-// server/node_modules/body-parser/lib/types/json.js
+// ../../server/node_modules/body-parser/lib/types/json.js
 var require_json = __commonJS({
-  "server/node_modules/body-parser/lib/types/json.js"(exports2, module2) {
+  "../../server/node_modules/body-parser/lib/types/json.js"(exports2, module2) {
     "use strict";
     var bytes = require_bytes();
     var contentType = require_content_type();
@@ -14758,9 +14758,9 @@ var require_json = __commonJS({
   }
 });
 
-// server/node_modules/body-parser/lib/types/raw.js
+// ../../server/node_modules/body-parser/lib/types/raw.js
 var require_raw = __commonJS({
-  "server/node_modules/body-parser/lib/types/raw.js"(exports2, module2) {
+  "../../server/node_modules/body-parser/lib/types/raw.js"(exports2, module2) {
     "use strict";
     var bytes = require_bytes();
     var debug = require_src()("body-parser:raw");
@@ -14817,9 +14817,9 @@ var require_raw = __commonJS({
   }
 });
 
-// server/node_modules/body-parser/lib/types/text.js
+// ../../server/node_modules/body-parser/lib/types/text.js
 var require_text = __commonJS({
-  "server/node_modules/body-parser/lib/types/text.js"(exports2, module2) {
+  "../../server/node_modules/body-parser/lib/types/text.js"(exports2, module2) {
     "use strict";
     var bytes = require_bytes();
     var contentType = require_content_type();
@@ -14886,24 +14886,24 @@ var require_text = __commonJS({
   }
 });
 
-// server/node_modules/es-errors/type.js
+// ../../server/node_modules/es-errors/type.js
 var require_type = __commonJS({
-  "server/node_modules/es-errors/type.js"(exports2, module2) {
+  "../../server/node_modules/es-errors/type.js"(exports2, module2) {
     "use strict";
     module2.exports = TypeError;
   }
 });
 
-// server/node_modules/object-inspect/util.inspect.js
+// ../../server/node_modules/object-inspect/util.inspect.js
 var require_util_inspect = __commonJS({
-  "server/node_modules/object-inspect/util.inspect.js"(exports2, module2) {
+  "../../server/node_modules/object-inspect/util.inspect.js"(exports2, module2) {
     module2.exports = require("util").inspect;
   }
 });
 
-// server/node_modules/object-inspect/index.js
+// ../../server/node_modules/object-inspect/index.js
 var require_object_inspect = __commonJS({
-  "server/node_modules/object-inspect/index.js"(exports2, module2) {
+  "../../server/node_modules/object-inspect/index.js"(exports2, module2) {
     var hasMap = typeof Map === "function" && Map.prototype;
     var mapSizeDescriptor = Object.getOwnPropertyDescriptor && hasMap ? Object.getOwnPropertyDescriptor(Map.prototype, "size") : null;
     var mapSize = hasMap && mapSizeDescriptor && typeof mapSizeDescriptor.get === "function" ? mapSizeDescriptor.get : null;
@@ -15432,9 +15432,9 @@ var require_object_inspect = __commonJS({
   }
 });
 
-// server/node_modules/side-channel-list/index.js
+// ../../server/node_modules/side-channel-list/index.js
 var require_side_channel_list = __commonJS({
-  "server/node_modules/side-channel-list/index.js"(exports2, module2) {
+  "../../server/node_modules/side-channel-list/index.js"(exports2, module2) {
     "use strict";
     var inspect = require_object_inspect();
     var $TypeError = require_type();
@@ -15525,113 +15525,113 @@ var require_side_channel_list = __commonJS({
   }
 });
 
-// server/node_modules/es-object-atoms/index.js
+// ../../server/node_modules/es-object-atoms/index.js
 var require_es_object_atoms = __commonJS({
-  "server/node_modules/es-object-atoms/index.js"(exports2, module2) {
+  "../../server/node_modules/es-object-atoms/index.js"(exports2, module2) {
     "use strict";
     module2.exports = Object;
   }
 });
 
-// server/node_modules/es-errors/index.js
+// ../../server/node_modules/es-errors/index.js
 var require_es_errors = __commonJS({
-  "server/node_modules/es-errors/index.js"(exports2, module2) {
+  "../../server/node_modules/es-errors/index.js"(exports2, module2) {
     "use strict";
     module2.exports = Error;
   }
 });
 
-// server/node_modules/es-errors/eval.js
+// ../../server/node_modules/es-errors/eval.js
 var require_eval = __commonJS({
-  "server/node_modules/es-errors/eval.js"(exports2, module2) {
+  "../../server/node_modules/es-errors/eval.js"(exports2, module2) {
     "use strict";
     module2.exports = EvalError;
   }
 });
 
-// server/node_modules/es-errors/range.js
+// ../../server/node_modules/es-errors/range.js
 var require_range = __commonJS({
-  "server/node_modules/es-errors/range.js"(exports2, module2) {
+  "../../server/node_modules/es-errors/range.js"(exports2, module2) {
     "use strict";
     module2.exports = RangeError;
   }
 });
 
-// server/node_modules/es-errors/ref.js
+// ../../server/node_modules/es-errors/ref.js
 var require_ref = __commonJS({
-  "server/node_modules/es-errors/ref.js"(exports2, module2) {
+  "../../server/node_modules/es-errors/ref.js"(exports2, module2) {
     "use strict";
     module2.exports = ReferenceError;
   }
 });
 
-// server/node_modules/es-errors/syntax.js
+// ../../server/node_modules/es-errors/syntax.js
 var require_syntax = __commonJS({
-  "server/node_modules/es-errors/syntax.js"(exports2, module2) {
+  "../../server/node_modules/es-errors/syntax.js"(exports2, module2) {
     "use strict";
     module2.exports = SyntaxError;
   }
 });
 
-// server/node_modules/es-errors/uri.js
+// ../../server/node_modules/es-errors/uri.js
 var require_uri = __commonJS({
-  "server/node_modules/es-errors/uri.js"(exports2, module2) {
+  "../../server/node_modules/es-errors/uri.js"(exports2, module2) {
     "use strict";
     module2.exports = URIError;
   }
 });
 
-// server/node_modules/math-intrinsics/abs.js
+// ../../server/node_modules/math-intrinsics/abs.js
 var require_abs = __commonJS({
-  "server/node_modules/math-intrinsics/abs.js"(exports2, module2) {
+  "../../server/node_modules/math-intrinsics/abs.js"(exports2, module2) {
     "use strict";
     module2.exports = Math.abs;
   }
 });
 
-// server/node_modules/math-intrinsics/floor.js
+// ../../server/node_modules/math-intrinsics/floor.js
 var require_floor = __commonJS({
-  "server/node_modules/math-intrinsics/floor.js"(exports2, module2) {
+  "../../server/node_modules/math-intrinsics/floor.js"(exports2, module2) {
     "use strict";
     module2.exports = Math.floor;
   }
 });
 
-// server/node_modules/math-intrinsics/max.js
+// ../../server/node_modules/math-intrinsics/max.js
 var require_max = __commonJS({
-  "server/node_modules/math-intrinsics/max.js"(exports2, module2) {
+  "../../server/node_modules/math-intrinsics/max.js"(exports2, module2) {
     "use strict";
     module2.exports = Math.max;
   }
 });
 
-// server/node_modules/math-intrinsics/min.js
+// ../../server/node_modules/math-intrinsics/min.js
 var require_min = __commonJS({
-  "server/node_modules/math-intrinsics/min.js"(exports2, module2) {
+  "../../server/node_modules/math-intrinsics/min.js"(exports2, module2) {
     "use strict";
     module2.exports = Math.min;
   }
 });
 
-// server/node_modules/math-intrinsics/pow.js
+// ../../server/node_modules/math-intrinsics/pow.js
 var require_pow = __commonJS({
-  "server/node_modules/math-intrinsics/pow.js"(exports2, module2) {
+  "../../server/node_modules/math-intrinsics/pow.js"(exports2, module2) {
     "use strict";
     module2.exports = Math.pow;
   }
 });
 
-// server/node_modules/math-intrinsics/round.js
+// ../../server/node_modules/math-intrinsics/round.js
 var require_round = __commonJS({
-  "server/node_modules/math-intrinsics/round.js"(exports2, module2) {
+  "../../server/node_modules/math-intrinsics/round.js"(exports2, module2) {
     "use strict";
     module2.exports = Math.round;
   }
 });
 
-// server/node_modules/math-intrinsics/isNaN.js
+// ../../server/node_modules/math-intrinsics/isNaN.js
 var require_isNaN = __commonJS({
-  "server/node_modules/math-intrinsics/isNaN.js"(exports2, module2) {
+  "../../server/node_modules/math-intrinsics/isNaN.js"(exports2, module2) {
     "use strict";
     module2.exports = Number.isNaN || function isNaN2(a) {
       return a !== a;
@@ -15639,9 +15639,9 @@ var require_isNaN = __commonJS({
   }
 });
 
-// server/node_modules/math-intrinsics/sign.js
+// ../../server/node_modules/math-intrinsics/sign.js
 var require_sign = __commonJS({
-  "server/node_modules/math-intrinsics/sign.js"(exports2, module2) {
+  "../../server/node_modules/math-intrinsics/sign.js"(exports2, module2) {
     "use strict";
     var $isNaN = require_isNaN();
     module2.exports = function sign(number) {
@@ -15653,17 +15653,17 @@ var require_sign = __commonJS({
   }
 });
 
-// server/node_modules/gopd/gOPD.js
+// ../../server/node_modules/gopd/gOPD.js
 var require_gOPD = __commonJS({
-  "server/node_modules/gopd/gOPD.js"(exports2, module2) {
+  "../../server/node_modules/gopd/gOPD.js"(exports2, module2) {
     "use strict";
     module2.exports = Object.getOwnPropertyDescriptor;
   }
 });
 
-// server/node_modules/gopd/index.js
+// ../../server/node_modules/gopd/index.js
 var require_gopd = __commonJS({
-  "server/node_modules/gopd/index.js"(exports2, module2) {
+  "../../server/node_modules/gopd/index.js"(exports2, module2) {
     "use strict";
     var $gOPD = require_gOPD();
     if ($gOPD) {
@@ -15677,9 +15677,9 @@ var require_gopd = __commonJS({
   }
 });
 
-// server/node_modules/es-define-property/index.js
+// ../../server/node_modules/es-define-property/index.js
 var require_es_define_property = __commonJS({
-  "server/node_modules/es-define-property/index.js"(exports2, module2) {
+  "../../server/node_modules/es-define-property/index.js"(exports2, module2) {
     "use strict";
     var $defineProperty = Object.defineProperty || false;
     if ($defineProperty) {
@@ -15693,9 +15693,9 @@ var require_es_define_property = __commonJS({
   }
 });
 
-// server/node_modules/has-symbols/shams.js
+// ../../server/node_modules/has-symbols/shams.js
 var require_shams = __commonJS({
-  "server/node_modules/has-symbols/shams.js"(exports2, module2) {
+  "../../server/node_modules/has-symbols/shams.js"(exports2, module2) {
     "use strict";
     module2.exports = function hasSymbols() {
       if (typeof Symbol !== "function" || typeof Object.getOwnPropertySymbols !== "function") {
@@ -15748,9 +15748,9 @@ var require_shams = __commonJS({
   }
 });
 
-// server/node_modules/has-symbols/index.js
+// ../../server/node_modules/has-symbols/index.js
 var require_has_symbols = __commonJS({
-  "server/node_modules/has-symbols/index.js"(exports2, module2) {
+  "../../server/node_modules/has-symbols/index.js"(exports2, module2) {
     "use strict";
     var origSymbol = typeof Symbol !== "undefined" && Symbol;
     var hasSymbolSham = require_shams();
@@ -15772,26 +15772,26 @@ var require_has_symbols = __commonJS({
   }
 });
 
-// server/node_modules/get-proto/Reflect.getPrototypeOf.js
+// ../../server/node_modules/get-proto/Reflect.getPrototypeOf.js
 var require_Reflect_getPrototypeOf = __commonJS({
-  "server/node_modules/get-proto/Reflect.getPrototypeOf.js"(exports2, module2) {
+  "../../server/node_modules/get-proto/Reflect.getPrototypeOf.js"(exports2, module2) {
     "use strict";
     module2.exports = typeof Reflect !== "undefined" && Reflect.getPrototypeOf || null;
   }
 });
 
-// server/node_modules/get-proto/Object.getPrototypeOf.js
+// ../../server/node_modules/get-proto/Object.getPrototypeOf.js
 var require_Object_getPrototypeOf = __commonJS({
-  "server/node_modules/get-proto/Object.getPrototypeOf.js"(exports2, module2) {
+  "../../server/node_modules/get-proto/Object.getPrototypeOf.js"(exports2, module2) {
     "use strict";
     var $Object = require_es_object_atoms();
     module2.exports = $Object.getPrototypeOf || null;
   }
 });
 
-// server/node_modules/function-bind/implementation.js
+// ../../server/node_modules/function-bind/implementation.js
 var require_implementation = __commonJS({
-  "server/node_modules/function-bind/implementation.js"(exports2, module2) {
+  "../../server/node_modules/function-bind/implementation.js"(exports2, module2) {
     "use strict";
     var ERROR_MESSAGE = "Function.prototype.bind called on incompatible ";
     var toStr = Object.prototype.toString;
@@ -15865,42 +15865,42 @@ var require_implementation = __commonJS({
   }
 });
 
-// server/node_modules/function-bind/index.js
+// ../../server/node_modules/function-bind/index.js
 var require_function_bind = __commonJS({
-  "server/node_modules/function-bind/index.js"(exports2, module2) {
+  "../../server/node_modules/function-bind/index.js"(exports2, module2) {
     "use strict";
     var implementation = require_implementation();
     module2.exports = Function.prototype.bind || implementation;
   }
 });
 
-// server/node_modules/call-bind-apply-helpers/functionCall.js
+// ../../server/node_modules/call-bind-apply-helpers/functionCall.js
 var require_functionCall = __commonJS({
-  "server/node_modules/call-bind-apply-helpers/functionCall.js"(exports2, module2) {
+  "../../server/node_modules/call-bind-apply-helpers/functionCall.js"(exports2, module2) {
     "use strict";
     module2.exports = Function.prototype.call;
   }
 });
 
-// server/node_modules/call-bind-apply-helpers/functionApply.js
+// ../../server/node_modules/call-bind-apply-helpers/functionApply.js
 var require_functionApply = __commonJS({
-  "server/node_modules/call-bind-apply-helpers/functionApply.js"(exports2, module2) {
+  "../../server/node_modules/call-bind-apply-helpers/functionApply.js"(exports2, module2) {
     "use strict";
     module2.exports = Function.prototype.apply;
   }
 });
 
-// server/node_modules/call-bind-apply-helpers/reflectApply.js
+// ../../server/node_modules/call-bind-apply-helpers/reflectApply.js
 var require_reflectApply = __commonJS({
-  "server/node_modules/call-bind-apply-helpers/reflectApply.js"(exports2, module2) {
+  "../../server/node_modules/call-bind-apply-helpers/reflectApply.js"(exports2, module2) {
     "use strict";
     module2.exports = typeof Reflect !== "undefined" && Reflect && Reflect.apply;
   }
 });
 
-// server/node_modules/call-bind-apply-helpers/actualApply.js
+// ../../server/node_modules/call-bind-apply-helpers/actualApply.js
 var require_actualApply = __commonJS({
-  "server/node_modules/call-bind-apply-helpers/actualApply.js"(exports2, module2) {
+  "../../server/node_modules/call-bind-apply-helpers/actualApply.js"(exports2, module2) {
     "use strict";
     var bind = require_function_bind();
     var $apply = require_functionApply();
@@ -15910,9 +15910,9 @@ var require_actualApply = __commonJS({
   }
 });
 
-// server/node_modules/call-bind-apply-helpers/index.js
+// ../../server/node_modules/call-bind-apply-helpers/index.js
 var require_call_bind_apply_helpers = __commonJS({
-  "server/node_modules/call-bind-apply-helpers/index.js"(exports2, module2) {
+  "../../server/node_modules/call-bind-apply-helpers/index.js"(exports2, module2) {
     "use strict";
     var bind = require_function_bind();
     var $TypeError = require_type();
@@ -15927,9 +15927,9 @@ var require_call_bind_apply_helpers = __commonJS({
   }
 });
 
-// server/node_modules/dunder-proto/get.js
+// ../../server/node_modules/dunder-proto/get.js
 var require_get = __commonJS({
-  "server/node_modules/dunder-proto/get.js"(exports2, module2) {
+  "../../server/node_modules/dunder-proto/get.js"(exports2, module2) {
     "use strict";
     var callBind = require_call_bind_apply_helpers();
     var gOPD = require_gopd();
@@ -15958,9 +15958,9 @@ var require_get = __commonJS({
   }
 });
 
-// server/node_modules/get-proto/index.js
+// ../../server/node_modules/get-proto/index.js
 var require_get_proto = __commonJS({
-  "server/node_modules/get-proto/index.js"(exports2, module2) {
+  "../../server/node_modules/get-proto/index.js"(exports2, module2) {
     "use strict";
     var reflectGetProto = require_Reflect_getPrototypeOf();
     var originalGetProto = require_Object_getPrototypeOf();
@@ -15978,9 +15978,9 @@ var require_get_proto = __commonJS({
   }
 });
 
-// server/node_modules/hasown/index.js
+// ../../server/node_modules/hasown/index.js
 var require_hasown = __commonJS({
-  "server/node_modules/hasown/index.js"(exports2, module2) {
+  "../../server/node_modules/hasown/index.js"(exports2, module2) {
     "use strict";
     var call = Function.prototype.call;
     var $hasOwn = Object.prototype.hasOwnProperty;
@@ -15989,9 +15989,9 @@ var require_hasown = __commonJS({
   }
 });
 
-// server/node_modules/get-intrinsic/index.js
+// ../../server/node_modules/get-intrinsic/index.js
 var require_get_intrinsic = __commonJS({
-  "server/node_modules/get-intrinsic/index.js"(exports2, module2) {
+  "../../server/node_modules/get-intrinsic/index.js"(exports2, module2) {
     "use strict";
     var undefined2;
     var $Object = require_es_object_atoms();
@@ -16320,9 +16320,9 @@ var require_get_intrinsic = __commonJS({
   }
 });
 
-// server/node_modules/call-bound/index.js
+// ../../server/node_modules/call-bound/index.js
 var require_call_bound = __commonJS({
-  "server/node_modules/call-bound/index.js"(exports2, module2) {
+  "../../server/node_modules/call-bound/index.js"(exports2, module2) {
     "use strict";
     var GetIntrinsic = require_get_intrinsic();
     var callBindBasic = require_call_bind_apply_helpers();
@@ -16343,9 +16343,9 @@ var require_call_bound = __commonJS({
   }
 });
 
-// server/node_modules/side-channel-map/index.js
+// ../../server/node_modules/side-channel-map/index.js
 var require_side_channel_map = __commonJS({
-  "server/node_modules/side-channel-map/index.js"(exports2, module2) {
+  "../../server/node_modules/side-channel-map/index.js"(exports2, module2) {
     "use strict";
     var GetIntrinsic = require_get_intrinsic();
     var callBound = require_call_bound();
@@ -16399,9 +16399,9 @@ var require_side_channel_map = __commonJS({
   }
 });
 
-// server/node_modules/side-channel-weakmap/index.js
+// ../../server/node_modules/side-channel-weakmap/index.js
 var require_side_channel_weakmap = __commonJS({
-  "server/node_modules/side-channel-weakmap/index.js"(exports2, module2) {
+  "../../server/node_modules/side-channel-weakmap/index.js"(exports2, module2) {
     "use strict";
     var GetIntrinsic = require_get_intrinsic();
     var callBound = require_call_bound();
@@ -16472,9 +16472,9 @@ var require_side_channel_weakmap = __commonJS({
   }
 });
 
-// server/node_modules/side-channel/index.js
+// ../../server/node_modules/side-channel/index.js
 var require_side_channel = __commonJS({
-  "server/node_modules/side-channel/index.js"(exports2, module2) {
+  "../../server/node_modules/side-channel/index.js"(exports2, module2) {
     "use strict";
     var $TypeError = require_type();
     var inspect = require_object_inspect();
@@ -16512,9 +16512,9 @@ var require_side_channel = __commonJS({
   }
 });
 
-// server/node_modules/qs/lib/formats.js
+// ../../server/node_modules/qs/lib/formats.js
 var require_formats = __commonJS({
-  "server/node_modules/qs/lib/formats.js"(exports2, module2) {
+  "../../server/node_modules/qs/lib/formats.js"(exports2, module2) {
     "use strict";
     var replace = String.prototype.replace;
     var percentTwenties = /%20/g;
@@ -16538,9 +16538,9 @@ var require_formats = __commonJS({
   }
 });
 
-// server/node_modules/qs/lib/utils.js
+// ../../server/node_modules/qs/lib/utils.js
 var require_utils = __commonJS({
-  "server/node_modules/qs/lib/utils.js"(exports2, module2) {
+  "../../server/node_modules/qs/lib/utils.js"(exports2, module2) {
     "use strict";
     var formats = require_formats();
     var getSideChannel = require_side_channel();
@@ -16840,9 +16840,9 @@ var require_utils = __commonJS({
   }
 });
 
-// server/node_modules/qs/lib/stringify.js
+// ../../server/node_modules/qs/lib/stringify.js
 var require_stringify = __commonJS({
-  "server/node_modules/qs/lib/stringify.js"(exports2, module2) {
+  "../../server/node_modules/qs/lib/stringify.js"(exports2, module2) {
     "use strict";
     var getSideChannel = require_side_channel();
     var utils = require_utils();
@@ -17128,9 +17128,9 @@ var require_stringify = __commonJS({
   }
 });
 
-// server/node_modules/qs/lib/parse.js
+// ../../server/node_modules/qs/lib/parse.js
 var require_parse = __commonJS({
-  "server/node_modules/qs/lib/parse.js"(exports2, module2) {
+  "../../server/node_modules/qs/lib/parse.js"(exports2, module2) {
     "use strict";
     var utils = require_utils();
     var has2 = Object.prototype.hasOwnProperty;
@@ -17457,9 +17457,9 @@ var require_parse = __commonJS({
   }
 });
 
-// server/node_modules/qs/lib/index.js
+// ../../server/node_modules/qs/lib/index.js
 var require_lib2 = __commonJS({
-  "server/node_modules/qs/lib/index.js"(exports2, module2) {
+  "../../server/node_modules/qs/lib/index.js"(exports2, module2) {
     "use strict";
     var stringify2 = require_stringify();
     var parse2 = require_parse();
@@ -17472,9 +17472,9 @@ var require_lib2 = __commonJS({
   }
 });
 
-// server/node_modules/body-parser/lib/types/urlencoded.js
+// ../../server/node_modules/body-parser/lib/types/urlencoded.js
 var require_urlencoded = __commonJS({
-  "server/node_modules/body-parser/lib/types/urlencoded.js"(exports2, module2) {
+  "../../server/node_modules/body-parser/lib/types/urlencoded.js"(exports2, module2) {
     "use strict";
     var bytes = require_bytes();
     var contentType = require_content_type();
@@ -17648,9 +17648,9 @@ var require_urlencoded = __commonJS({
   }
 });
 
-// server/node_modules/body-parser/index.js
+// ../../server/node_modules/body-parser/index.js
 var require_body_parser = __commonJS({
-  "server/node_modules/body-parser/index.js"(exports2, module2) {
+  "../../server/node_modules/body-parser/index.js"(exports2, module2) {
     "use strict";
     var deprecate = require_depd()("body-parser");
     var parsers = /* @__PURE__ */ Object.create(null);
@@ -17725,9 +17725,9 @@ var require_body_parser = __commonJS({
   }
 });
 
-// server/node_modules/merge-descriptors/index.js
+// ../../server/node_modules/merge-descriptors/index.js
 var require_merge_descriptors = __commonJS({
-  "server/node_modules/merge-descriptors/index.js"(exports2, module2) {
+  "../../server/node_modules/merge-descriptors/index.js"(exports2, module2) {
     "use strict";
     module2.exports = merge;
     var hasOwnProperty = Object.prototype.hasOwnProperty;
@@ -17753,9 +17753,9 @@ var require_merge_descriptors = __commonJS({
   }
 });
 
-// server/node_modules/encodeurl/index.js
+// ../../server/node_modules/encodeurl/index.js
 var require_encodeurl = __commonJS({
-  "server/node_modules/encodeurl/index.js"(exports2, module2) {
+  "../../server/node_modules/encodeurl/index.js"(exports2, module2) {
     "use strict";
     module2.exports = encodeUrl;
     var ENCODE_CHARS_REGEXP = /(?:[^\x21\x23-\x3B\x3D\x3F-\x5F\x61-\x7A\x7C\x7E]|%(?:[^0-9A-Fa-f]|[0-9A-Fa-f][^0-9A-Fa-f]|$))+/g;
@@ -17767,9 +17767,9 @@ var require_encodeurl = __commonJS({
   }
 });
 
-// server/node_modules/escape-html/index.js
+// ../../server/node_modules/escape-html/index.js
 var require_escape_html = __commonJS({
-  "server/node_modules/escape-html/index.js"(exports2, module2) {
+  "../../server/node_modules/escape-html/index.js"(exports2, module2) {
     "use strict";
     var matchHtmlRegExp = /["'&<>]/;
     module2.exports = escapeHtml;
@@ -17814,9 +17814,9 @@ var require_escape_html = __commonJS({
   }
 });
 
-// server/node_modules/parseurl/index.js
+// ../../server/node_modules/parseurl/index.js
 var require_parseurl = __commonJS({
-  "server/node_modules/parseurl/index.js"(exports2, module2) {
+  "../../server/node_modules/parseurl/index.js"(exports2, module2) {
     "use strict";
     var url = require("url");
     var parse2 = url.parse;
@@ -17892,9 +17892,9 @@ var require_parseurl = __commonJS({
   }
 });
 
-// server/node_modules/finalhandler/index.js
+// ../../server/node_modules/finalhandler/index.js
 var require_finalhandler = __commonJS({
-  "server/node_modules/finalhandler/index.js"(exports2, module2) {
+  "../../server/node_modules/finalhandler/index.js"(exports2, module2) {
     "use strict";
     var debug = require_src()("finalhandler");
     var encodeUrl = require_encodeurl();
@@ -18042,9 +18042,9 @@ var require_finalhandler = __commonJS({
   }
 });
 
-// server/node_modules/array-flatten/array-flatten.js
+// ../../server/node_modules/array-flatten/array-flatten.js
 var require_array_flatten = __commonJS({
-  "server/node_modules/array-flatten/array-flatten.js"(exports2, module2) {
+  "../../server/node_modules/array-flatten/array-flatten.js"(exports2, module2) {
     "use strict";
     module2.exports = arrayFlatten;
     function flattenWithDepth(array, result, depth) {
@@ -18078,9 +18078,9 @@ var require_array_flatten = __commonJS({
   }
 });
 
-// server/node_modules/path-to-regexp/index.js
+// ../../server/node_modules/path-to-regexp/index.js
 var require_path_to_regexp = __commonJS({
-  "server/node_modules/path-to-regexp/index.js"(exports2, module2) {
+  "../../server/node_modules/path-to-regexp/index.js"(exports2, module2) {
     module2.exports = pathToRegexp;
     var MATCHING_GROUP_REGEXP = /\\.|\((?:\?<(.*?)>)?(?!\?)/g;
     function pathToRegexp(path6, keys, options) {
@@ -18187,9 +18187,9 @@ var require_path_to_regexp = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/router/layer.js
+// ../../server/node_modules/express/lib/router/layer.js
 var require_layer = __commonJS({
-  "server/node_modules/express/lib/router/layer.js"(exports2, module2) {
+  "../../server/node_modules/express/lib/router/layer.js"(exports2, module2) {
     "use strict";
     var pathRegexp = require_path_to_regexp();
     var debug = require_src()("express:router:layer");
@@ -18282,9 +18282,9 @@ var require_layer = __commonJS({
   }
 });
 
-// server/node_modules/methods/index.js
+// ../../server/node_modules/methods/index.js
 var require_methods = __commonJS({
-  "server/node_modules/methods/index.js"(exports2, module2) {
+  "../../server/node_modules/methods/index.js"(exports2, module2) {
     "use strict";
     var http = require("http");
     module2.exports = getCurrentNodeMethods() || getBasicNodeMethods();
@@ -18326,9 +18326,9 @@ var require_methods = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/router/route.js
+// ../../server/node_modules/express/lib/router/route.js
 var require_route = __commonJS({
-  "server/node_modules/express/lib/router/route.js"(exports2, module2) {
+  "../../server/node_modules/express/lib/router/route.js"(exports2, module2) {
     "use strict";
     var debug = require_src()("express:router:route");
     var flatten = require_array_flatten();
@@ -18438,9 +18438,9 @@ var require_route = __commonJS({
   }
 });
 
-// server/node_modules/utils-merge/index.js
+// ../../server/node_modules/utils-merge/index.js
 var require_utils_merge = __commonJS({
-  "server/node_modules/utils-merge/index.js"(exports2, module2) {
+  "../../server/node_modules/utils-merge/index.js"(exports2, module2) {
     exports2 = module2.exports = function(a, b) {
       if (a && b) {
         for (var key in b) {
@@ -18452,9 +18452,9 @@ var require_utils_merge = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/router/index.js
+// ../../server/node_modules/express/lib/router/index.js
 var require_router = __commonJS({
-  "server/node_modules/express/lib/router/index.js"(exports2, module2) {
+  "../../server/node_modules/express/lib/router/index.js"(exports2, module2) {
     "use strict";
     var Route = require_route();
     var Layer = require_layer();
@@ -18835,9 +18835,9 @@ var require_router = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/middleware/init.js
+// ../../server/node_modules/express/lib/middleware/init.js
 var require_init = __commonJS({
-  "server/node_modules/express/lib/middleware/init.js"(exports2) {
+  "../../server/node_modules/express/lib/middleware/init.js"(exports2) {
     "use strict";
     var setPrototypeOf = require_setprototypeof();
     exports2.init = function(app2) {
@@ -18855,9 +18855,9 @@ var require_init = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/middleware/query.js
+// ../../server/node_modules/express/lib/middleware/query.js
 var require_query = __commonJS({
-  "server/node_modules/express/lib/middleware/query.js"(exports2, module2) {
+  "../../server/node_modules/express/lib/middleware/query.js"(exports2, module2) {
     "use strict";
     var merge = require_utils_merge();
     var parseUrl = require_parseurl();
@@ -18883,9 +18883,9 @@ var require_query = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/view.js
+// ../../server/node_modules/express/lib/view.js
 var require_view = __commonJS({
-  "server/node_modules/express/lib/view.js"(exports2, module2) {
+  "../../server/node_modules/express/lib/view.js"(exports2, module2) {
     "use strict";
     var debug = require_src()("express:view");
     var path6 = require("path");
@@ -18963,9 +18963,9 @@ var require_view = __commonJS({
   }
 });
 
-// server/node_modules/safe-buffer/index.js
+// ../../server/node_modules/safe-buffer/index.js
 var require_safe_buffer = __commonJS({
-  "server/node_modules/safe-buffer/index.js"(exports2, module2) {
+  "../../server/node_modules/safe-buffer/index.js"(exports2, module2) {
     var buffer = require("buffer");
     var Buffer3 = buffer.Buffer;
     function copyProps(src, dst) {
@@ -19021,9 +19021,9 @@ var require_safe_buffer = __commonJS({
   }
 });
 
-// server/node_modules/content-disposition/index.js
+// ../../server/node_modules/content-disposition/index.js
 var require_content_disposition = __commonJS({
-  "server/node_modules/content-disposition/index.js"(exports2, module2) {
+  "../../server/node_modules/content-disposition/index.js"(exports2, module2) {
     "use strict";
     module2.exports = contentDisposition;
     module2.exports.parse = parse2;
@@ -19184,9 +19184,9 @@ var require_content_disposition = __commonJS({
   }
 });
 
-// server/node_modules/etag/index.js
+// ../../server/node_modules/etag/index.js
 var require_etag = __commonJS({
-  "server/node_modules/etag/index.js"(exports2, module2) {
+  "../../server/node_modules/etag/index.js"(exports2, module2) {
     "use strict";
     module2.exports = etag;
     var crypto10 = require("crypto");
@@ -19226,9 +19226,9 @@ var require_etag = __commonJS({
   }
 });
 
-// server/node_modules/fresh/index.js
+// ../../server/node_modules/fresh/index.js
 var require_fresh = __commonJS({
-  "server/node_modules/fresh/index.js"(exports2, module2) {
+  "../../server/node_modules/fresh/index.js"(exports2, module2) {
     "use strict";
     var CACHE_CONTROL_NO_CACHE_REGEXP = /(?:^|,)\s*?no-cache\s*?(?:,|$)/;
     module2.exports = fresh;
@@ -19299,16 +19299,16 @@ var require_fresh = __commonJS({
   }
 });
 
-// server/node_modules/mime/types.json
+// ../../server/node_modules/mime/types.json
 var require_types = __commonJS({
-  "server/node_modules/mime/types.json"(exports2, module2) {
+  "../../server/node_modules/mime/types.json"(exports2, module2) {
     module2.exports = { "application/andrew-inset": ["ez"], "application/applixware": ["aw"], "application/atom+xml": ["atom"], "application/atomcat+xml": ["atomcat"], "application/atomsvc+xml": ["atomsvc"], "application/bdoc": ["bdoc"], "application/ccxml+xml": ["ccxml"], "application/cdmi-capability": ["cdmia"], "application/cdmi-container": ["cdmic"], "application/cdmi-domain": ["cdmid"], "application/cdmi-object": ["cdmio"], "application/cdmi-queue": ["cdmiq"], "application/cu-seeme": ["cu"], "application/dash+xml": ["mpd"], "application/davmount+xml": ["davmount"], "application/docbook+xml": ["dbk"], "application/dssc+der": ["dssc"], "application/dssc+xml": ["xdssc"], "application/ecmascript": ["ecma"], "application/emma+xml": ["emma"], "application/epub+zip": ["epub"], "application/exi": ["exi"], "application/font-tdpfr": ["pfr"], "application/font-woff": [], "application/font-woff2": [], "application/geo+json": ["geojson"], "application/gml+xml": ["gml"], "application/gpx+xml": ["gpx"], "application/gxf": ["gxf"], "application/gzip": ["gz"], "application/hyperstudio": ["stk"], "application/inkml+xml": ["ink", "inkml"], "application/ipfix": ["ipfix"], "application/java-archive": ["jar", "war", "ear"], "application/java-serialized-object": ["ser"], "application/java-vm": ["class"], "application/javascript": ["js", "mjs"], "application/json": ["json", "map"], "application/json5": ["json5"], "application/jsonml+json": ["jsonml"], "application/ld+json": ["jsonld"], "application/lost+xml": ["lostxml"], "application/mac-binhex40": ["hqx"], "application/mac-compactpro": ["cpt"], "application/mads+xml": ["mads"], "application/manifest+json": ["webmanifest"], "application/marc": ["mrc"], "application/marcxml+xml": ["mrcx"], "application/mathematica": ["ma", "nb", "mb"], "application/mathml+xml": ["mathml"], "application/mbox": ["mbox"], "application/mediaservercontrol+xml": ["mscml"], "application/metalink+xml": ["metalink"], "application/metalink4+xml": ["meta4"], "application/mets+xml": ["mets"], "application/mods+xml": ["mods"], "application/mp21": ["m21", "mp21"], "application/mp4": ["mp4s", "m4p"], "application/msword": ["doc", "dot"], "application/mxf": ["mxf"], "application/octet-stream": ["bin", "dms", "lrf", "mar", "so", "dist", "distz", "pkg", "bpk", "dump", "elc", "deploy", "exe", "dll", "deb", "dmg", "iso", "img", "msi", "msp", "msm", "buffer"], "application/oda": ["oda"], "application/oebps-package+xml": ["opf"], "application/ogg": ["ogx"], "application/omdoc+xml": ["omdoc"], "application/onenote": ["onetoc", "onetoc2", "onetmp", "onepkg"], "application/oxps": ["oxps"], "application/patch-ops-error+xml": ["xer"], "application/pdf": ["pdf"], "application/pgp-encrypted": ["pgp"], "application/pgp-signature": ["asc", "sig"], "application/pics-rules": ["prf"], "application/pkcs10": ["p10"], "application/pkcs7-mime": ["p7m", "p7c"], "application/pkcs7-signature": ["p7s"], "application/pkcs8": ["p8"], "application/pkix-attr-cert": ["ac"], "application/pkix-cert": ["cer"], "application/pkix-crl": ["crl"], "application/pkix-pkipath": ["pkipath"], "application/pkixcmp": ["pki"], "application/pls+xml": ["pls"], "application/postscript": ["ai", "eps", "ps"], "application/prs.cww": ["cww"], "application/pskc+xml": ["pskcxml"], "application/raml+yaml": ["raml"], "application/rdf+xml": ["rdf"], "application/reginfo+xml": ["rif"], "application/relax-ng-compact-syntax": ["rnc"], "application/resource-lists+xml": ["rl"], "application/resource-lists-diff+xml": ["rld"], "application/rls-services+xml": ["rs"], "application/rpki-ghostbusters": ["gbr"], "application/rpki-manifest": ["mft"], "application/rpki-roa": ["roa"], "application/rsd+xml": ["rsd"], "application/rss+xml": ["rss"], "application/rtf": ["rtf"], "application/sbml+xml": ["sbml"], "application/scvp-cv-request": ["scq"], "application/scvp-cv-response": ["scs"], "application/scvp-vp-request": ["spq"], "application/scvp-vp-response": ["spp"], "application/sdp": ["sdp"], "application/set-payment-initiation": ["setpay"], "application/set-registration-initiation": ["setreg"], "application/shf+xml": ["shf"], "application/smil+xml": ["smi", "smil"], "application/sparql-query": ["rq"], "application/sparql-results+xml": ["srx"], "application/srgs": ["gram"], "application/srgs+xml": ["grxml"], "application/sru+xml": ["sru"], "application/ssdl+xml": ["ssdl"], "application/ssml+xml": ["ssml"], "application/tei+xml": ["tei", "teicorpus"], "application/thraud+xml": ["tfi"], "application/timestamped-data": ["tsd"], "application/vnd.3gpp.pic-bw-large": ["plb"], "application/vnd.3gpp.pic-bw-small": ["psb"], "application/vnd.3gpp.pic-bw-var": ["pvb"], "application/vnd.3gpp2.tcap": ["tcap"], "application/vnd.3m.post-it-notes": ["pwn"], "application/vnd.accpac.simply.aso": ["aso"], "application/vnd.accpac.simply.imp": ["imp"], "application/vnd.acucobol": ["acu"], "application/vnd.acucorp": ["atc", "acutc"], "application/vnd.adobe.air-application-installer-package+zip": ["air"], "application/vnd.adobe.formscentral.fcdt": ["fcdt"], "application/vnd.adobe.fxp": ["fxp", "fxpl"], "application/vnd.adobe.xdp+xml": ["xdp"], "application/vnd.adobe.xfdf": ["xfdf"], "application/vnd.ahead.space": ["ahead"], "application/vnd.airzip.filesecure.azf": ["azf"], "application/vnd.airzip.filesecure.azs": ["azs"], "application/vnd.amazon.ebook": ["azw"], "application/vnd.americandynamics.acc": ["acc"], "application/vnd.amiga.ami": ["ami"], "application/vnd.android.package-archive": ["apk"], "application/vnd.anser-web-certificate-issue-initiation": ["cii"], "application/vnd.anser-web-funds-transfer-initiation": ["fti"], "application/vnd.antix.game-component": ["atx"], "application/vnd.apple.installer+xml": ["mpkg"], "application/vnd.apple.mpegurl": ["m3u8"], "application/vnd.apple.pkpass": ["pkpass"], "application/vnd.aristanetworks.swi": ["swi"], "application/vnd.astraea-software.iota": ["iota"], "application/vnd.audiograph": ["aep"], "application/vnd.blueice.multipass": ["mpm"], "application/vnd.bmi": ["bmi"], "application/vnd.businessobjects": ["rep"], "application/vnd.chemdraw+xml": ["cdxml"], "application/vnd.chipnuts.karaoke-mmd": ["mmd"], "application/vnd.cinderella": ["cdy"], "application/vnd.claymore": ["cla"], "application/vnd.cloanto.rp9": ["rp9"], "application/vnd.clonk.c4group": ["c4g", "c4d", "c4f", "c4p", "c4u"], "application/vnd.cluetrust.cartomobile-config": ["c11amc"], "application/vnd.cluetrust.cartomobile-config-pkg": ["c11amz"], "application/vnd.commonspace": ["csp"], "application/vnd.contact.cmsg": ["cdbcmsg"], "application/vnd.cosmocaller": ["cmc"], "application/vnd.crick.clicker": ["clkx"], "application/vnd.crick.clicker.keyboard": ["clkk"], "application/vnd.crick.clicker.palette": ["clkp"], "application/vnd.crick.clicker.template": ["clkt"], "application/vnd.crick.clicker.wordbank": ["clkw"], "application/vnd.criticaltools.wbs+xml": ["wbs"], "application/vnd.ctc-posml": ["pml"], "application/vnd.cups-ppd": ["ppd"], "application/vnd.curl.car": ["car"], "application/vnd.curl.pcurl": ["pcurl"], "application/vnd.dart": ["dart"], "application/vnd.data-vision.rdz": ["rdz"], "application/vnd.dece.data": ["uvf", "uvvf", "uvd", "uvvd"], "application/vnd.dece.ttml+xml": ["uvt", "uvvt"], "application/vnd.dece.unspecified": ["uvx", "uvvx"], "application/vnd.dece.zip": ["uvz", "uvvz"], "application/vnd.denovo.fcselayout-link": ["fe_launch"], "application/vnd.dna": ["dna"], "application/vnd.dolby.mlp": ["mlp"], "application/vnd.dpgraph": ["dpg"], "application/vnd.dreamfactory": ["dfac"], "application/vnd.ds-keypoint": ["kpxx"], "application/vnd.dvb.ait": ["ait"], "application/vnd.dvb.service": ["svc"], "application/vnd.dynageo": ["geo"], "application/vnd.ecowin.chart": ["mag"], "application/vnd.enliven": ["nml"], "application/vnd.epson.esf": ["esf"], "application/vnd.epson.msf": ["msf"], "application/vnd.epson.quickanime": ["qam"], "application/vnd.epson.salt": ["slt"], "application/vnd.epson.ssf": ["ssf"], "application/vnd.eszigno3+xml": ["es3", "et3"], "application/vnd.ezpix-album": ["ez2"], "application/vnd.ezpix-package": ["ez3"], "application/vnd.fdf": ["fdf"], "application/vnd.fdsn.mseed": ["mseed"], "application/vnd.fdsn.seed": ["seed", "dataless"], "application/vnd.flographit": ["gph"], "application/vnd.fluxtime.clip": ["ftc"], "application/vnd.framemaker": ["fm", "frame", "maker", "book"], "application/vnd.frogans.fnc": ["fnc"], "application/vnd.frogans.ltf": ["ltf"], "application/vnd.fsc.weblaunch": ["fsc"], "application/vnd.fujitsu.oasys": ["oas"], "application/vnd.fujitsu.oasys2": ["oa2"], "application/vnd.fujitsu.oasys3": ["oa3"], "application/vnd.fujitsu.oasysgp": ["fg5"], "application/vnd.fujitsu.oasysprs": ["bh2"], "application/vnd.fujixerox.ddd": ["ddd"], "application/vnd.fujixerox.docuworks": ["xdw"], "application/vnd.fujixerox.docuworks.binder": ["xbd"], "application/vnd.fuzzysheet": ["fzs"], "application/vnd.genomatix.tuxedo": ["txd"], "application/vnd.geogebra.file": ["ggb"], "application/vnd.geogebra.tool": ["ggt"], "application/vnd.geometry-explorer": ["gex", "gre"], "application/vnd.geonext": ["gxt"], "application/vnd.geoplan": ["g2w"], "application/vnd.geospace": ["g3w"], "application/vnd.gmx": ["gmx"], "application/vnd.google-apps.document": ["gdoc"], "application/vnd.google-apps.presentation": ["gslides"], "application/vnd.google-apps.spreadsheet": ["gsheet"], "application/vnd.google-earth.kml+xml": ["kml"], "application/vnd.google-earth.kmz": ["kmz"], "application/vnd.grafeq": ["gqf", "gqs"], "application/vnd.groove-account": ["gac"], "application/vnd.groove-help": ["ghf"], "application/vnd.groove-identity-message": ["gim"], "application/vnd.groove-injector": ["grv"], "application/vnd.groove-tool-message": ["gtm"], "application/vnd.groove-tool-template": ["tpl"], "application/vnd.groove-vcard": ["vcg"], "application/vnd.hal+xml": ["hal"], "application/vnd.handheld-entertainment+xml": ["zmm"], "application/vnd.hbci": ["hbci"], "application/vnd.hhe.lesson-player": ["les"], "application/vnd.hp-hpgl": ["hpgl"], "application/vnd.hp-hpid": ["hpid"], "application/vnd.hp-hps": ["hps"], "application/vnd.hp-jlyt": ["jlt"], "application/vnd.hp-pcl": ["pcl"], "application/vnd.hp-pclxl": ["pclxl"], "application/vnd.hydrostatix.sof-data": ["sfd-hdstx"], "application/vnd.ibm.minipay": ["mpy"], "application/vnd.ibm.modcap": ["afp", "listafp", "list3820"], "application/vnd.ibm.rights-management": ["irm"], "application/vnd.ibm.secure-container": ["sc"], "application/vnd.iccprofile": ["icc", "icm"], "application/vnd.igloader": ["igl"], "application/vnd.immervision-ivp": ["ivp"], "application/vnd.immervision-ivu": ["ivu"], "application/vnd.insors.igm": ["igm"], "application/vnd.intercon.formnet": ["xpw", "xpx"], "application/vnd.intergeo": ["i2g"], "application/vnd.intu.qbo": ["qbo"], "application/vnd.intu.qfx": ["qfx"], "application/vnd.ipunplugged.rcprofile": ["rcprofile"], "application/vnd.irepository.package+xml": ["irp"], "application/vnd.is-xpr": ["xpr"], "application/vnd.isac.fcs": ["fcs"], "application/vnd.jam": ["jam"], "application/vnd.jcp.javame.midlet-rms": ["rms"], "application/vnd.jisp": ["jisp"], "application/vnd.joost.joda-archive": ["joda"], "application/vnd.kahootz": ["ktz", "ktr"], "application/vnd.kde.karbon": ["karbon"], "application/vnd.kde.kchart": ["chrt"], "application/vnd.kde.kformula": ["kfo"], "application/vnd.kde.kivio": ["flw"], "application/vnd.kde.kontour": ["kon"], "application/vnd.kde.kpresenter": ["kpr", "kpt"], "application/vnd.kde.kspread": ["ksp"], "application/vnd.kde.kword": ["kwd", "kwt"], "application/vnd.kenameaapp": ["htke"], "application/vnd.kidspiration": ["kia"], "application/vnd.kinar": ["kne", "knp"], "application/vnd.koan": ["skp", "skd", "skt", "skm"], "application/vnd.kodak-descriptor": ["sse"], "application/vnd.las.las+xml": ["lasxml"], "application/vnd.llamagraphics.life-balance.desktop": ["lbd"], "application/vnd.llamagraphics.life-balance.exchange+xml": ["lbe"], "application/vnd.lotus-1-2-3": ["123"], "application/vnd.lotus-approach": ["apr"], "application/vnd.lotus-freelance": ["pre"], "application/vnd.lotus-notes": ["nsf"], "application/vnd.lotus-organizer": ["org"], "application/vnd.lotus-screencam": ["scm"], "application/vnd.lotus-wordpro": ["lwp"], "application/vnd.macports.portpkg": ["portpkg"], "application/vnd.mcd": ["mcd"], "application/vnd.medcalcdata": ["mc1"], "application/vnd.mediastation.cdkey": ["cdkey"], "application/vnd.mfer": ["mwf"], "application/vnd.mfmp": ["mfm"], "application/vnd.micrografx.flo": ["flo"], "application/vnd.micrografx.igx": ["igx"], "application/vnd.mif": ["mif"], "application/vnd.mobius.daf": ["daf"], "application/vnd.mobius.dis": ["dis"], "application/vnd.mobius.mbk": ["mbk"], "application/vnd.mobius.mqy": ["mqy"], "application/vnd.mobius.msl": ["msl"], "application/vnd.mobius.plc": ["plc"], "application/vnd.mobius.txf": ["txf"], "application/vnd.mophun.application": ["mpn"], "application/vnd.mophun.certificate": ["mpc"], "application/vnd.mozilla.xul+xml": ["xul"], "application/vnd.ms-artgalry": ["cil"], "application/vnd.ms-cab-compressed": ["cab"], "application/vnd.ms-excel": ["xls", "xlm", "xla", "xlc", "xlt", "xlw"], "application/vnd.ms-excel.addin.macroenabled.12": ["xlam"], "application/vnd.ms-excel.sheet.binary.macroenabled.12": ["xlsb"], "application/vnd.ms-excel.sheet.macroenabled.12": ["xlsm"], "application/vnd.ms-excel.template.macroenabled.12": ["xltm"], "application/vnd.ms-fontobject": ["eot"], "application/vnd.ms-htmlhelp": ["chm"], "application/vnd.ms-ims": ["ims"], "application/vnd.ms-lrm": ["lrm"], "application/vnd.ms-officetheme": ["thmx"], "application/vnd.ms-outlook": ["msg"], "application/vnd.ms-pki.seccat": ["cat"], "application/vnd.ms-pki.stl": ["stl"], "application/vnd.ms-powerpoint": ["ppt", "pps", "pot"], "application/vnd.ms-powerpoint.addin.macroenabled.12": ["ppam"], "application/vnd.ms-powerpoint.presentation.macroenabled.12": ["pptm"], "application/vnd.ms-powerpoint.slide.macroenabled.12": ["sldm"], "application/vnd.ms-powerpoint.slideshow.macroenabled.12": ["ppsm"], "application/vnd.ms-powerpoint.template.macroenabled.12": ["potm"], "application/vnd.ms-project": ["mpp", "mpt"], "application/vnd.ms-word.document.macroenabled.12": ["docm"], "application/vnd.ms-word.template.macroenabled.12": ["dotm"], "application/vnd.ms-works": ["wps", "wks", "wcm", "wdb"], "application/vnd.ms-wpl": ["wpl"], "application/vnd.ms-xpsdocument": ["xps"], "application/vnd.mseq": ["mseq"], "application/vnd.musician": ["mus"], "application/vnd.muvee.style": ["msty"], "application/vnd.mynfc": ["taglet"], "application/vnd.neurolanguage.nlu": ["nlu"], "application/vnd.nitf": ["ntf", "nitf"], "application/vnd.noblenet-directory": ["nnd"], "application/vnd.noblenet-sealer": ["nns"], "application/vnd.noblenet-web": ["nnw"], "application/vnd.nokia.n-gage.data": ["ngdat"], "application/vnd.nokia.n-gage.symbian.install": ["n-gage"], "application/vnd.nokia.radio-preset": ["rpst"], "application/vnd.nokia.radio-presets": ["rpss"], "application/vnd.novadigm.edm": ["edm"], "application/vnd.novadigm.edx": ["edx"], "application/vnd.novadigm.ext": ["ext"], "application/vnd.oasis.opendocument.chart": ["odc"], "application/vnd.oasis.opendocument.chart-template": ["otc"], "application/vnd.oasis.opendocument.database": ["odb"], "application/vnd.oasis.opendocument.formula": ["odf"], "application/vnd.oasis.opendocument.formula-template": ["odft"], "application/vnd.oasis.opendocument.graphics": ["odg"], "application/vnd.oasis.opendocument.graphics-template": ["otg"], "application/vnd.oasis.opendocument.image": ["odi"], "application/vnd.oasis.opendocument.image-template": ["oti"], "application/vnd.oasis.opendocument.presentation": ["odp"], "application/vnd.oasis.opendocument.presentation-template": ["otp"], "application/vnd.oasis.opendocument.spreadsheet": ["ods"], "application/vnd.oasis.opendocument.spreadsheet-template": ["ots"], "application/vnd.oasis.opendocument.text": ["odt"], "application/vnd.oasis.opendocument.text-master": ["odm"], "application/vnd.oasis.opendocument.text-template": ["ott"], "application/vnd.oasis.opendocument.text-web": ["oth"], "application/vnd.olpc-sugar": ["xo"], "application/vnd.oma.dd2+xml": ["dd2"], "application/vnd.openofficeorg.extension": ["oxt"], "application/vnd.openxmlformats-officedocument.presentationml.presentation": ["pptx"], "application/vnd.openxmlformats-officedocument.presentationml.slide": ["sldx"], "application/vnd.openxmlformats-officedocument.presentationml.slideshow": ["ppsx"], "application/vnd.openxmlformats-officedocument.presentationml.template": ["potx"], "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": ["xlsx"], "application/vnd.openxmlformats-officedocument.spreadsheetml.template": ["xltx"], "application/vnd.openxmlformats-officedocument.wordprocessingml.document": ["docx"], "application/vnd.openxmlformats-officedocument.wordprocessingml.template": ["dotx"], "application/vnd.osgeo.mapguide.package": ["mgp"], "application/vnd.osgi.dp": ["dp"], "application/vnd.osgi.subsystem": ["esa"], "application/vnd.palm": ["pdb", "pqa", "oprc"], "application/vnd.pawaafile": ["paw"], "application/vnd.pg.format": ["str"], "application/vnd.pg.osasli": ["ei6"], "application/vnd.picsel": ["efif"], "application/vnd.pmi.widget": ["wg"], "application/vnd.pocketlearn": ["plf"], "application/vnd.powerbuilder6": ["pbd"], "application/vnd.previewsystems.box": ["box"], "application/vnd.proteus.magazine": ["mgz"], "application/vnd.publishare-delta-tree": ["qps"], "application/vnd.pvi.ptid1": ["ptid"], "application/vnd.quark.quarkxpress": ["qxd", "qxt", "qwd", "qwt", "qxl", "qxb"], "application/vnd.realvnc.bed": ["bed"], "application/vnd.recordare.musicxml": ["mxl"], "application/vnd.recordare.musicxml+xml": ["musicxml"], "application/vnd.rig.cryptonote": ["cryptonote"], "application/vnd.rim.cod": ["cod"], "application/vnd.rn-realmedia": ["rm"], "application/vnd.rn-realmedia-vbr": ["rmvb"], "application/vnd.route66.link66+xml": ["link66"], "application/vnd.sailingtracker.track": ["st"], "application/vnd.seemail": ["see"], "application/vnd.sema": ["sema"], "application/vnd.semd": ["semd"], "application/vnd.semf": ["semf"], "application/vnd.shana.informed.formdata": ["ifm"], "application/vnd.shana.informed.formtemplate": ["itp"], "application/vnd.shana.informed.interchange": ["iif"], "application/vnd.shana.informed.package": ["ipk"], "application/vnd.simtech-mindmapper": ["twd", "twds"], "application/vnd.smaf": ["mmf"], "application/vnd.smart.teacher": ["teacher"], "application/vnd.solent.sdkm+xml": ["sdkm", "sdkd"], "application/vnd.spotfire.dxp": ["dxp"], "application/vnd.spotfire.sfs": ["sfs"], "application/vnd.stardivision.calc": ["sdc"], "application/vnd.stardivision.draw": ["sda"], "application/vnd.stardivision.impress": ["sdd"], "application/vnd.stardivision.math": ["smf"], "application/vnd.stardivision.writer": ["sdw", "vor"], "application/vnd.stardivision.writer-global": ["sgl"], "application/vnd.stepmania.package": ["smzip"], "application/vnd.stepmania.stepchart": ["sm"], "application/vnd.sun.wadl+xml": ["wadl"], "application/vnd.sun.xml.calc": ["sxc"], "application/vnd.sun.xml.calc.template": ["stc"], "application/vnd.sun.xml.draw": ["sxd"], "application/vnd.sun.xml.draw.template": ["std"], "application/vnd.sun.xml.impress": ["sxi"], "application/vnd.sun.xml.impress.template": ["sti"], "application/vnd.sun.xml.math": ["sxm"], "application/vnd.sun.xml.writer": ["sxw"], "application/vnd.sun.xml.writer.global": ["sxg"], "application/vnd.sun.xml.writer.template": ["stw"], "application/vnd.sus-calendar": ["sus", "susp"], "application/vnd.svd": ["svd"], "application/vnd.symbian.install": ["sis", "sisx"], "application/vnd.syncml+xml": ["xsm"], "application/vnd.syncml.dm+wbxml": ["bdm"], "application/vnd.syncml.dm+xml": ["xdm"], "application/vnd.tao.intent-module-archive": ["tao"], "application/vnd.tcpdump.pcap": ["pcap", "cap", "dmp"], "application/vnd.tmobile-livetv": ["tmo"], "application/vnd.trid.tpt": ["tpt"], "application/vnd.triscape.mxs": ["mxs"], "application/vnd.trueapp": ["tra"], "application/vnd.ufdl": ["ufd", "ufdl"], "application/vnd.uiq.theme": ["utz"], "application/vnd.umajin": ["umj"], "application/vnd.unity": ["unityweb"], "application/vnd.uoml+xml": ["uoml"], "application/vnd.vcx": ["vcx"], "application/vnd.visio": ["vsd", "vst", "vss", "vsw"], "application/vnd.visionary": ["vis"], "application/vnd.vsf": ["vsf"], "application/vnd.wap.wbxml": ["wbxml"], "application/vnd.wap.wmlc": ["wmlc"], "application/vnd.wap.wmlscriptc": ["wmlsc"], "application/vnd.webturbo": ["wtb"], "application/vnd.wolfram.player": ["nbp"], "application/vnd.wordperfect": ["wpd"], "application/vnd.wqd": ["wqd"], "application/vnd.wt.stf": ["stf"], "application/vnd.xara": ["xar"], "application/vnd.xfdl": ["xfdl"], "application/vnd.yamaha.hv-dic": ["hvd"], "application/vnd.yamaha.hv-script": ["hvs"], "application/vnd.yamaha.hv-voice": ["hvp"], "application/vnd.yamaha.openscoreformat": ["osf"], "application/vnd.yamaha.openscoreformat.osfpvg+xml": ["osfpvg"], "application/vnd.yamaha.smaf-audio": ["saf"], "application/vnd.yamaha.smaf-phrase": ["spf"], "application/vnd.yellowriver-custom-menu": ["cmp"], "application/vnd.zul": ["zir", "zirz"], "application/vnd.zzazz.deck+xml": ["zaz"], "application/voicexml+xml": ["vxml"], "application/wasm": ["wasm"], "application/widget": ["wgt"], "application/winhlp": ["hlp"], "application/wsdl+xml": ["wsdl"], "application/wspolicy+xml": ["wspolicy"], "application/x-7z-compressed": ["7z"], "application/x-abiword": ["abw"], "application/x-ace-compressed": ["ace"], "application/x-apple-diskimage": [], "application/x-arj": ["arj"], "application/x-authorware-bin": ["aab", "x32", "u32", "vox"], "application/x-authorware-map": ["aam"], "application/x-authorware-seg": ["aas"], "application/x-bcpio": ["bcpio"], "application/x-bdoc": [], "application/x-bittorrent": ["torrent"], "application/x-blorb": ["blb", "blorb"], "application/x-bzip": ["bz"], "application/x-bzip2": ["bz2", "boz"], "application/x-cbr": ["cbr", "cba", "cbt", "cbz", "cb7"], "application/x-cdlink": ["vcd"], "application/x-cfs-compressed": ["cfs"], "application/x-chat": ["chat"], "application/x-chess-pgn": ["pgn"], "application/x-chrome-extension": ["crx"], "application/x-cocoa": ["cco"], "application/x-conference": ["nsc"], "application/x-cpio": ["cpio"], "application/x-csh": ["csh"], "application/x-debian-package": ["udeb"], "application/x-dgc-compressed": ["dgc"], "application/x-director": ["dir", "dcr", "dxr", "cst", "cct", "cxt", "w3d", "fgd", "swa"], "application/x-doom": ["wad"], "application/x-dtbncx+xml": ["ncx"], "application/x-dtbook+xml": ["dtb"], "application/x-dtbresource+xml": ["res"], "application/x-dvi": ["dvi"], "application/x-envoy": ["evy"], "application/x-eva": ["eva"], "application/x-font-bdf": ["bdf"], "application/x-font-ghostscript": ["gsf"], "application/x-font-linux-psf": ["psf"], "application/x-font-pcf": ["pcf"], "application/x-font-snf": ["snf"], "application/x-font-type1": ["pfa", "pfb", "pfm", "afm"], "application/x-freearc": ["arc"], "application/x-futuresplash": ["spl"], "application/x-gca-compressed": ["gca"], "application/x-glulx": ["ulx"], "application/x-gnumeric": ["gnumeric"], "application/x-gramps-xml": ["gramps"], "application/x-gtar": ["gtar"], "application/x-hdf": ["hdf"], "application/x-httpd-php": ["php"], "application/x-install-instructions": ["install"], "application/x-iso9660-image": [], "application/x-java-archive-diff": ["jardiff"], "application/x-java-jnlp-file": ["jnlp"], "application/x-latex": ["latex"], "application/x-lua-bytecode": ["luac"], "application/x-lzh-compressed": ["lzh", "lha"], "application/x-makeself": ["run"], "application/x-mie": ["mie"], "application/x-mobipocket-ebook": ["prc", "mobi"], "application/x-ms-application": ["application"], "application/x-ms-shortcut": ["lnk"], "application/x-ms-wmd": ["wmd"], "application/x-ms-wmz": ["wmz"], "application/x-ms-xbap": ["xbap"], "application/x-msaccess": ["mdb"], "application/x-msbinder": ["obd"], "application/x-mscardfile": ["crd"], "application/x-msclip": ["clp"], "application/x-msdos-program": [], "application/x-msdownload": ["com", "bat"], "application/x-msmediaview": ["mvb", "m13", "m14"], "application/x-msmetafile": ["wmf", "emf", "emz"], "application/x-msmoney": ["mny"], "application/x-mspublisher": ["pub"], "application/x-msschedule": ["scd"], "application/x-msterminal": ["trm"], "application/x-mswrite": ["wri"], "application/x-netcdf": ["nc", "cdf"], "application/x-ns-proxy-autoconfig": ["pac"], "application/x-nzb": ["nzb"], "application/x-perl": ["pl", "pm"], "application/x-pilot": [], "application/x-pkcs12": ["p12", "pfx"], "application/x-pkcs7-certificates": ["p7b", "spc"], "application/x-pkcs7-certreqresp": ["p7r"], "application/x-rar-compressed": ["rar"], "application/x-redhat-package-manager": ["rpm"], "application/x-research-info-systems": ["ris"], "application/x-sea": ["sea"], "application/x-sh": ["sh"], "application/x-shar": ["shar"], "application/x-shockwave-flash": ["swf"], "application/x-silverlight-app": ["xap"], "application/x-sql": ["sql"], "application/x-stuffit": ["sit"], "application/x-stuffitx": ["sitx"], "application/x-subrip": ["srt"], "application/x-sv4cpio": ["sv4cpio"], "application/x-sv4crc": ["sv4crc"], "application/x-t3vm-image": ["t3"], "application/x-tads": ["gam"], "application/x-tar": ["tar"], "application/x-tcl": ["tcl", "tk"], "application/x-tex": ["tex"], "application/x-tex-tfm": ["tfm"], "application/x-texinfo": ["texinfo", "texi"], "application/x-tgif": ["obj"], "application/x-ustar": ["ustar"], "application/x-virtualbox-hdd": ["hdd"], "application/x-virtualbox-ova": ["ova"], "application/x-virtualbox-ovf": ["ovf"], "application/x-virtualbox-vbox": ["vbox"], "application/x-virtualbox-vbox-extpack": ["vbox-extpack"], "application/x-virtualbox-vdi": ["vdi"], "application/x-virtualbox-vhd": ["vhd"], "application/x-virtualbox-vmdk": ["vmdk"], "application/x-wais-source": ["src"], "application/x-web-app-manifest+json": ["webapp"], "application/x-x509-ca-cert": ["der", "crt", "pem"], "application/x-xfig": ["fig"], "application/x-xliff+xml": ["xlf"], "application/x-xpinstall": ["xpi"], "application/x-xz": ["xz"], "application/x-zmachine": ["z1", "z2", "z3", "z4", "z5", "z6", "z7", "z8"], "application/xaml+xml": ["xaml"], "application/xcap-diff+xml": ["xdf"], "application/xenc+xml": ["xenc"], "application/xhtml+xml": ["xhtml", "xht"], "application/xml": ["xml", "xsl", "xsd", "rng"], "application/xml-dtd": ["dtd"], "application/xop+xml": ["xop"], "application/xproc+xml": ["xpl"], "application/xslt+xml": ["xslt"], "application/xspf+xml": ["xspf"], "application/xv+xml": ["mxml", "xhvml", "xvml", "xvm"], "application/yang": ["yang"], "application/yin+xml": ["yin"], "application/zip": ["zip"], "audio/3gpp": [], "audio/adpcm": ["adp"], "audio/basic": ["au", "snd"], "audio/midi": ["mid", "midi", "kar", "rmi"], "audio/mp3": [], "audio/mp4": ["m4a", "mp4a"], "audio/mpeg": ["mpga", "mp2", "mp2a", "mp3", "m2a", "m3a"], "audio/ogg": ["oga", "ogg", "spx"], "audio/s3m": ["s3m"], "audio/silk": ["sil"], "audio/vnd.dece.audio": ["uva", "uvva"], "audio/vnd.digital-winds": ["eol"], "audio/vnd.dra": ["dra"], "audio/vnd.dts": ["dts"], "audio/vnd.dts.hd": ["dtshd"], "audio/vnd.lucent.voice": ["lvp"], "audio/vnd.ms-playready.media.pya": ["pya"], "audio/vnd.nuera.ecelp4800": ["ecelp4800"], "audio/vnd.nuera.ecelp7470": ["ecelp7470"], "audio/vnd.nuera.ecelp9600": ["ecelp9600"], "audio/vnd.rip": ["rip"], "audio/wav": ["wav"], "audio/wave": [], "audio/webm": ["weba"], "audio/x-aac": ["aac"], "audio/x-aiff": ["aif", "aiff", "aifc"], "audio/x-caf": ["caf"], "audio/x-flac": ["flac"], "audio/x-m4a": [], "audio/x-matroska": ["mka"], "audio/x-mpegurl": ["m3u"], "audio/x-ms-wax": ["wax"], "audio/x-ms-wma": ["wma"], "audio/x-pn-realaudio": ["ram", "ra"], "audio/x-pn-realaudio-plugin": ["rmp"], "audio/x-realaudio": [], "audio/x-wav": [], "audio/xm": ["xm"], "chemical/x-cdx": ["cdx"], "chemical/x-cif": ["cif"], "chemical/x-cmdf": ["cmdf"], "chemical/x-cml": ["cml"], "chemical/x-csml": ["csml"], "chemical/x-xyz": ["xyz"], "font/collection": ["ttc"], "font/otf": ["otf"], "font/ttf": ["ttf"], "font/woff": ["woff"], "font/woff2": ["woff2"], "image/apng": ["apng"], "image/bmp": ["bmp"], "image/cgm": ["cgm"], "image/g3fax": ["g3"], "image/gif": ["gif"], "image/ief": ["ief"], "image/jp2": ["jp2", "jpg2"], "image/jpeg": ["jpeg", "jpg", "jpe"], "image/jpm": ["jpm"], "image/jpx": ["jpx", "jpf"], "image/ktx": ["ktx"], "image/png": ["png"], "image/prs.btif": ["btif"], "image/sgi": ["sgi"], "image/svg+xml": ["svg", "svgz"], "image/tiff": ["tiff", "tif"], "image/vnd.adobe.photoshop": ["psd"], "image/vnd.dece.graphic": ["uvi", "uvvi", "uvg", "uvvg"], "image/vnd.djvu": ["djvu", "djv"], "image/vnd.dvb.subtitle": [], "image/vnd.dwg": ["dwg"], "image/vnd.dxf": ["dxf"], "image/vnd.fastbidsheet": ["fbs"], "image/vnd.fpx": ["fpx"], "image/vnd.fst": ["fst"], "image/vnd.fujixerox.edmics-mmr": ["mmr"], "image/vnd.fujixerox.edmics-rlc": ["rlc"], "image/vnd.ms-modi": ["mdi"], "image/vnd.ms-photo": ["wdp"], "image/vnd.net-fpx": ["npx"], "image/vnd.wap.wbmp": ["wbmp"], "image/vnd.xiff": ["xif"], "image/webp": ["webp"], "image/x-3ds": ["3ds"], "image/x-cmu-raster": ["ras"], "image/x-cmx": ["cmx"], "image/x-freehand": ["fh", "fhc", "fh4", "fh5", "fh7"], "image/x-icon": ["ico"], "image/x-jng": ["jng"], "image/x-mrsid-image": ["sid"], "image/x-ms-bmp": [], "image/x-pcx": ["pcx"], "image/x-pict": ["pic", "pct"], "image/x-portable-anymap": ["pnm"], "image/x-portable-bitmap": ["pbm"], "image/x-portable-graymap": ["pgm"], "image/x-portable-pixmap": ["ppm"], "image/x-rgb": ["rgb"], "image/x-tga": ["tga"], "image/x-xbitmap": ["xbm"], "image/x-xpixmap": ["xpm"], "image/x-xwindowdump": ["xwd"], "message/rfc822": ["eml", "mime"], "model/gltf+json": ["gltf"], "model/gltf-binary": ["glb"], "model/iges": ["igs", "iges"], "model/mesh": ["msh", "mesh", "silo"], "model/vnd.collada+xml": ["dae"], "model/vnd.dwf": ["dwf"], "model/vnd.gdl": ["gdl"], "model/vnd.gtw": ["gtw"], "model/vnd.mts": ["mts"], "model/vnd.vtu": ["vtu"], "model/vrml": ["wrl", "vrml"], "model/x3d+binary": ["x3db", "x3dbz"], "model/x3d+vrml": ["x3dv", "x3dvz"], "model/x3d+xml": ["x3d", "x3dz"], "text/cache-manifest": ["appcache", "manifest"], "text/calendar": ["ics", "ifb"], "text/coffeescript": ["coffee", "litcoffee"], "text/css": ["css"], "text/csv": ["csv"], "text/hjson": ["hjson"], "text/html": ["html", "htm", "shtml"], "text/jade": ["jade"], "text/jsx": ["jsx"], "text/less": ["less"], "text/markdown": ["markdown", "md"], "text/mathml": ["mml"], "text/n3": ["n3"], "text/plain": ["txt", "text", "conf", "def", "list", "log", "in", "ini"], "text/prs.lines.tag": ["dsc"], "text/richtext": ["rtx"], "text/rtf": [], "text/sgml": ["sgml", "sgm"], "text/slim": ["slim", "slm"], "text/stylus": ["stylus", "styl"], "text/tab-separated-values": ["tsv"], "text/troff": ["t", "tr", "roff", "man", "me", "ms"], "text/turtle": ["ttl"], "text/uri-list": ["uri", "uris", "urls"], "text/vcard": ["vcard"], "text/vnd.curl": ["curl"], "text/vnd.curl.dcurl": ["dcurl"], "text/vnd.curl.mcurl": ["mcurl"], "text/vnd.curl.scurl": ["scurl"], "text/vnd.dvb.subtitle": ["sub"], "text/vnd.fly": ["fly"], "text/vnd.fmi.flexstor": ["flx"], "text/vnd.graphviz": ["gv"], "text/vnd.in3d.3dml": ["3dml"], "text/vnd.in3d.spot": ["spot"], "text/vnd.sun.j2me.app-descriptor": ["jad"], "text/vnd.wap.wml": ["wml"], "text/vnd.wap.wmlscript": ["wmls"], "text/vtt": ["vtt"], "text/x-asm": ["s", "asm"], "text/x-c": ["c", "cc", "cxx", "cpp", "h", "hh", "dic"], "text/x-component": ["htc"], "text/x-fortran": ["f", "for", "f77", "f90"], "text/x-handlebars-template": ["hbs"], "text/x-java-source": ["java"], "text/x-lua": ["lua"], "text/x-markdown": ["mkd"], "text/x-nfo": ["nfo"], "text/x-opml": ["opml"], "text/x-org": [], "text/x-pascal": ["p", "pas"], "text/x-processing": ["pde"], "text/x-sass": ["sass"], "text/x-scss": ["scss"], "text/x-setext": ["etx"], "text/x-sfv": ["sfv"], "text/x-suse-ymp": ["ymp"], "text/x-uuencode": ["uu"], "text/x-vcalendar": ["vcs"], "text/x-vcard": ["vcf"], "text/xml": [], "text/yaml": ["yaml", "yml"], "video/3gpp": ["3gp", "3gpp"], "video/3gpp2": ["3g2"], "video/h261": ["h261"], "video/h263": ["h263"], "video/h264": ["h264"], "video/jpeg": ["jpgv"], "video/jpm": ["jpgm"], "video/mj2": ["mj2", "mjp2"], "video/mp2t": ["ts"], "video/mp4": ["mp4", "mp4v", "mpg4"], "video/mpeg": ["mpeg", "mpg", "mpe", "m1v", "m2v"], "video/ogg": ["ogv"], "video/quicktime": ["qt", "mov"], "video/vnd.dece.hd": ["uvh", "uvvh"], "video/vnd.dece.mobile": ["uvm", "uvvm"], "video/vnd.dece.pd": ["uvp", "uvvp"], "video/vnd.dece.sd": ["uvs", "uvvs"], "video/vnd.dece.video": ["uvv", "uvvv"], "video/vnd.dvb.file": ["dvb"], "video/vnd.fvt": ["fvt"], "video/vnd.mpegurl": ["mxu", "m4u"], "video/vnd.ms-playready.media.pyv": ["pyv"], "video/vnd.uvvu.mp4": ["uvu", "uvvu"], "video/vnd.vivo": ["viv"], "video/webm": ["webm"], "video/x-f4v": ["f4v"], "video/x-fli": ["fli"], "video/x-flv": ["flv"], "video/x-m4v": ["m4v"], "video/x-matroska": ["mkv", "mk3d", "mks"], "video/x-mng": ["mng"], "video/x-ms-asf": ["asf", "asx"], "video/x-ms-vob": ["vob"], "video/x-ms-wm": ["wm"], "video/x-ms-wmv": ["wmv"], "video/x-ms-wmx": ["wmx"], "video/x-ms-wvx": ["wvx"], "video/x-msvideo": ["avi"], "video/x-sgi-movie": ["movie"], "video/x-smv": ["smv"], "x-conference/x-cooltalk": ["ice"] };
   }
 });
 
-// server/node_modules/mime/mime.js
+// ../../server/node_modules/mime/mime.js
 var require_mime = __commonJS({
-  "server/node_modules/mime/mime.js"(exports2, module2) {
+  "../../server/node_modules/mime/mime.js"(exports2, module2) {
     var path6 = require("path");
     var fs6 = require("fs");
     function Mime() {
@@ -19360,9 +19360,9 @@ var require_mime = __commonJS({
   }
 });
 
-// server/node_modules/send/node_modules/ms/index.js
+// ../../server/node_modules/send/node_modules/ms/index.js
 var require_ms2 = __commonJS({
-  "server/node_modules/send/node_modules/ms/index.js"(exports2, module2) {
+  "../../server/node_modules/send/node_modules/ms/index.js"(exports2, module2) {
     var s = 1e3;
     var m = s * 60;
     var h = m * 60;
@@ -19476,9 +19476,9 @@ var require_ms2 = __commonJS({
   }
 });
 
-// server/node_modules/range-parser/index.js
+// ../../server/node_modules/range-parser/index.js
 var require_range_parser = __commonJS({
-  "server/node_modules/range-parser/index.js"(exports2, module2) {
+  "../../server/node_modules/range-parser/index.js"(exports2, module2) {
     "use strict";
     module2.exports = rangeParser;
     function rangeParser(size, str4, options) {
@@ -19557,9 +19557,9 @@ var require_range_parser = __commonJS({
   }
 });
 
-// server/node_modules/send/index.js
+// ../../server/node_modules/send/index.js
 var require_send = __commonJS({
-  "server/node_modules/send/index.js"(exports2, module2) {
+  "../../server/node_modules/send/index.js"(exports2, module2) {
     "use strict";
     var createError = require_http_errors();
     var debug = require_src()("send");
@@ -19755,7 +19755,7 @@ var require_send = __commonJS({
       var lastModified = this.res.getHeader("Last-Modified");
       return parseHttpDate(lastModified) <= parseHttpDate(ifRange);
     };
-    SendStream.prototype.redirect = function redirect(path7) {
+    SendStream.prototype.redirect = function redirect2(path7) {
       var res = this.res;
       if (hasListeners(this, "directory")) {
         this.emit("directory", res, path7);
@@ -20102,9 +20102,9 @@ var require_send = __commonJS({
   }
 });
 
-// server/node_modules/forwarded/index.js
+// ../../server/node_modules/forwarded/index.js
 var require_forwarded = __commonJS({
-  "server/node_modules/forwarded/index.js"(exports2, module2) {
+  "../../server/node_modules/forwarded/index.js"(exports2, module2) {
     "use strict";
     module2.exports = forwarded;
     function forwarded(req) {
@@ -20149,9 +20149,9 @@ var require_forwarded = __commonJS({
   }
 });
 
-// server/node_modules/ipaddr.js/lib/ipaddr.js
+// ../../server/node_modules/ipaddr.js/lib/ipaddr.js
 var require_ipaddr = __commonJS({
-  "server/node_modules/ipaddr.js/lib/ipaddr.js"(exports2, module2) {
+  "../../server/node_modules/ipaddr.js/lib/ipaddr.js"(exports2, module2) {
     (function() {
       var expandIPv6, ipaddr, ipv4Part, ipv4Regexes, ipv6Part, ipv6Regexes, matchCIDR, root, zoneIndex;
       ipaddr = {};
@@ -20771,9 +20771,9 @@ var require_ipaddr = __commonJS({
   }
 });
 
-// server/node_modules/proxy-addr/index.js
+// ../../server/node_modules/proxy-addr/index.js
 var require_proxy_addr = __commonJS({
-  "server/node_modules/proxy-addr/index.js"(exports2, module2) {
+  "../../server/node_modules/proxy-addr/index.js"(exports2, module2) {
     "use strict";
     module2.exports = proxyaddr;
     module2.exports.all = alladdrs;
@@ -20930,9 +20930,9 @@ var require_proxy_addr = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/utils.js
+// ../../server/node_modules/express/lib/utils.js
 var require_utils2 = __commonJS({
-  "server/node_modules/express/lib/utils.js"(exports2) {
+  "../../server/node_modules/express/lib/utils.js"(exports2) {
     "use strict";
     var Buffer3 = require_safe_buffer().Buffer;
     var contentDisposition = require_content_disposition();
@@ -21068,12 +21068,12 @@ var require_utils2 = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/application.js
+// ../../server/node_modules/express/lib/application.js
 var require_application = __commonJS({
-  "server/node_modules/express/lib/application.js"(exports2, module2) {
+  "../../server/node_modules/express/lib/application.js"(exports2, module2) {
     "use strict";
     var finalhandler = require_finalhandler();
-    var Router19 = require_router();
+    var Router20 = require_router();
     var methods = require_methods();
     var middleware = require_init();
     var query = require_query();
@@ -21138,7 +21138,7 @@ var require_application = __commonJS({
     };
     app2.lazyrouter = function lazyrouter() {
       if (!this._router) {
-        this._router = new Router19({
+        this._router = new Router20({
           caseSensitive: this.enabled("case sensitive routing"),
           strict: this.enabled("strict routing")
         });
@@ -21344,9 +21344,9 @@ var require_application = __commonJS({
   }
 });
 
-// server/node_modules/negotiator/lib/charset.js
+// ../../server/node_modules/negotiator/lib/charset.js
 var require_charset = __commonJS({
-  "server/node_modules/negotiator/lib/charset.js"(exports2, module2) {
+  "../../server/node_modules/negotiator/lib/charset.js"(exports2, module2) {
     "use strict";
     module2.exports = preferredCharsets;
     module2.exports.preferredCharsets = preferredCharsets;
@@ -21431,9 +21431,9 @@ var require_charset = __commonJS({
   }
 });
 
-// server/node_modules/negotiator/lib/encoding.js
+// ../../server/node_modules/negotiator/lib/encoding.js
 var require_encoding = __commonJS({
-  "server/node_modules/negotiator/lib/encoding.js"(exports2, module2) {
+  "../../server/node_modules/negotiator/lib/encoding.js"(exports2, module2) {
     "use strict";
     module2.exports = preferredEncodings;
     module2.exports.preferredEncodings = preferredEncodings;
@@ -21529,9 +21529,9 @@ var require_encoding = __commonJS({
   }
 });
 
-// server/node_modules/negotiator/lib/language.js
+// ../../server/node_modules/negotiator/lib/language.js
 var require_language = __commonJS({
-  "server/node_modules/negotiator/lib/language.js"(exports2, module2) {
+  "../../server/node_modules/negotiator/lib/language.js"(exports2, module2) {
     "use strict";
     module2.exports = preferredLanguages;
     module2.exports.preferredLanguages = preferredLanguages;
@@ -21624,9 +21624,9 @@ var require_language = __commonJS({
   }
 });
 
-// server/node_modules/negotiator/lib/mediaType.js
+// ../../server/node_modules/negotiator/lib/mediaType.js
 var require_mediaType = __commonJS({
-  "server/node_modules/negotiator/lib/mediaType.js"(exports2, module2) {
+  "../../server/node_modules/negotiator/lib/mediaType.js"(exports2, module2) {
     "use strict";
     module2.exports = preferredMediaTypes;
     module2.exports.preferredMediaTypes = preferredMediaTypes;
@@ -21786,9 +21786,9 @@ var require_mediaType = __commonJS({
   }
 });
 
-// server/node_modules/negotiator/index.js
+// ../../server/node_modules/negotiator/index.js
 var require_negotiator = __commonJS({
-  "server/node_modules/negotiator/index.js"(exports2, module2) {
+  "../../server/node_modules/negotiator/index.js"(exports2, module2) {
     "use strict";
     var preferredCharsets = require_charset();
     var preferredEncodings = require_encoding();
@@ -21820,7 +21820,7 @@ var require_negotiator = __commonJS({
       var set = this.languages(available);
       return set && set[0];
     };
-    Negotiator.prototype.languages = function languages(available) {
+    Negotiator.prototype.languages = function languages2(available) {
       return preferredLanguages(this.request.headers["accept-language"], available);
     };
     Negotiator.prototype.mediaType = function mediaType(available) {
@@ -21841,9 +21841,9 @@ var require_negotiator = __commonJS({
   }
 });
 
-// server/node_modules/accepts/index.js
+// ../../server/node_modules/accepts/index.js
 var require_accepts = __commonJS({
-  "server/node_modules/accepts/index.js"(exports2, module2) {
+  "../../server/node_modules/accepts/index.js"(exports2, module2) {
     "use strict";
     var Negotiator = require_negotiator();
     var mime = require_mime_types();
@@ -21901,17 +21901,17 @@ var require_accepts = __commonJS({
       return this.negotiator.charsets(charsets)[0] || false;
     };
     Accepts.prototype.lang = Accepts.prototype.langs = Accepts.prototype.language = Accepts.prototype.languages = function(languages_) {
-      var languages = languages_;
-      if (languages && !Array.isArray(languages)) {
-        languages = new Array(arguments.length);
-        for (var i = 0; i < languages.length; i++) {
-          languages[i] = arguments[i];
+      var languages2 = languages_;
+      if (languages2 && !Array.isArray(languages2)) {
+        languages2 = new Array(arguments.length);
+        for (var i = 0; i < languages2.length; i++) {
+          languages2[i] = arguments[i];
         }
       }
-      if (!languages || languages.length === 0) {
+      if (!languages2 || languages2.length === 0) {
         return this.negotiator.languages();
       }
-      return this.negotiator.languages(languages)[0] || false;
+      return this.negotiator.languages(languages2)[0] || false;
     };
     function extToMime(type) {
       return type.indexOf("/") === -1 ? mime.lookup(type) : type;
@@ -21922,9 +21922,9 @@ var require_accepts = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/request.js
+// ../../server/node_modules/express/lib/request.js
 var require_request = __commonJS({
-  "server/node_modules/express/lib/request.js"(exports2, module2) {
+  "../../server/node_modules/express/lib/request.js"(exports2, module2) {
     "use strict";
     var accepts = require_accepts();
     var deprecate = require_depd()("express");
@@ -22086,9 +22086,9 @@ var require_request = __commonJS({
   }
 });
 
-// server/node_modules/cookie-signature/index.js
+// ../../server/node_modules/cookie-signature/index.js
 var require_cookie_signature = __commonJS({
-  "server/node_modules/cookie-signature/index.js"(exports2) {
+  "../../server/node_modules/cookie-signature/index.js"(exports2) {
     var crypto10 = require("crypto");
     exports2.sign = function(val, secret2) {
       if ("string" !== typeof val) throw new TypeError("Cookie value must be provided as a string.");
@@ -22107,9 +22107,9 @@ var require_cookie_signature = __commonJS({
   }
 });
 
-// server/node_modules/cookie/index.js
+// ../../server/node_modules/cookie/index.js
 var require_cookie = __commonJS({
-  "server/node_modules/cookie/index.js"(exports2) {
+  "../../server/node_modules/cookie/index.js"(exports2) {
     "use strict";
     exports2.parse = parse2;
     exports2.serialize = serialize;
@@ -22273,9 +22273,9 @@ var require_cookie = __commonJS({
   }
 });
 
-// server/node_modules/vary/index.js
+// ../../server/node_modules/vary/index.js
 var require_vary = __commonJS({
-  "server/node_modules/vary/index.js"(exports2, module2) {
+  "../../server/node_modules/vary/index.js"(exports2, module2) {
     "use strict";
     module2.exports = vary;
     module2.exports.append = append;
@@ -22346,9 +22346,9 @@ var require_vary = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/response.js
+// ../../server/node_modules/express/lib/response.js
 var require_response = __commonJS({
-  "server/node_modules/express/lib/response.js"(exports2, module2) {
+  "../../server/node_modules/express/lib/response.js"(exports2, module2) {
     "use strict";
     var Buffer3 = require_safe_buffer().Buffer;
     var contentDisposition = require_content_disposition();
@@ -22741,7 +22741,7 @@ var require_response = __commonJS({
       }
       return this.set("Location", encodeUrl(loc));
     };
-    res.redirect = function redirect(url) {
+    res.redirect = function redirect2(url) {
       var address = url;
       var body;
       var status = 302;
@@ -22886,9 +22886,9 @@ var require_response = __commonJS({
   }
 });
 
-// server/node_modules/serve-static/index.js
+// ../../server/node_modules/serve-static/index.js
 var require_serve_static = __commonJS({
-  "server/node_modules/serve-static/index.js"(exports2, module2) {
+  "../../server/node_modules/serve-static/index.js"(exports2, module2) {
     "use strict";
     var encodeUrl = require_encodeurl();
     var escapeHtml = require_escape_html();
@@ -22907,14 +22907,14 @@ var require_serve_static = __commonJS({
       }
       var opts = Object.create(options || null);
       var fallthrough = opts.fallthrough !== false;
-      var redirect = opts.redirect !== false;
+      var redirect2 = opts.redirect !== false;
       var setHeaders = opts.setHeaders;
       if (setHeaders && typeof setHeaders !== "function") {
         throw new TypeError("option setHeaders must be function");
       }
       opts.maxage = opts.maxage || opts.maxAge || 0;
       opts.root = resolve2(root);
-      var onDirectory = redirect ? createRedirectDirectoryListener() : createNotFoundDirectoryListener();
+      var onDirectory = redirect2 ? createRedirectDirectoryListener() : createNotFoundDirectoryListener();
       return function serveStatic2(req, res, next) {
         if (req.method !== "GET" && req.method !== "HEAD") {
           if (fallthrough) {
@@ -22969,7 +22969,7 @@ var require_serve_static = __commonJS({
       };
     }
     function createRedirectDirectoryListener() {
-      return function redirect(res) {
+      return function redirect2(res) {
         if (this.hasTrailingSlash()) {
           this.error(404);
           return;
@@ -22991,16 +22991,16 @@ var require_serve_static = __commonJS({
   }
 });
 
-// server/node_modules/express/lib/express.js
+// ../../server/node_modules/express/lib/express.js
 var require_express = __commonJS({
-  "server/node_modules/express/lib/express.js"(exports2, module2) {
+  "../../server/node_modules/express/lib/express.js"(exports2, module2) {
     "use strict";
     var bodyParser = require_body_parser();
     var EventEmitter = require("events").EventEmitter;
     var mixin = require_merge_descriptors();
     var proto = require_application();
     var Route = require_route();
-    var Router19 = require_router();
+    var Router20 = require_router();
     var req = require_request();
     var res = require_response();
     exports2 = module2.exports = createApplication;
@@ -23023,7 +23023,7 @@ var require_express = __commonJS({
     exports2.request = req;
     exports2.response = res;
     exports2.Route = Route;
-    exports2.Router = Router19;
+    exports2.Router = Router20;
     exports2.json = bodyParser.json;
     exports2.query = require_query();
     exports2.raw = bodyParser.raw;
@@ -23060,17 +23060,17 @@ var require_express = __commonJS({
   }
 });
 
-// server/node_modules/express/index.js
+// ../../server/node_modules/express/index.js
 var require_express2 = __commonJS({
-  "server/node_modules/express/index.js"(exports2, module2) {
+  "../../server/node_modules/express/index.js"(exports2, module2) {
     "use strict";
     module2.exports = require_express();
   }
 });
 
-// server/node_modules/ip-address/dist/address-error.js
+// ../../server/node_modules/ip-address/dist/address-error.js
 var require_address_error = __commonJS({
-  "server/node_modules/ip-address/dist/address-error.js"(exports2) {
+  "../../server/node_modules/ip-address/dist/address-error.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.AddressError = void 0;
@@ -23085,9 +23085,9 @@ var require_address_error = __commonJS({
   }
 });
 
-// server/node_modules/ip-address/dist/common.js
+// ../../server/node_modules/ip-address/dist/common.js
 var require_common = __commonJS({
-  "server/node_modules/ip-address/dist/common.js"(exports2) {
+  "../../server/node_modules/ip-address/dist/common.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.isInSubnet = isInSubnet;
@@ -23148,9 +23148,9 @@ var require_common = __commonJS({
   }
 });
 
-// server/node_modules/ip-address/dist/v4/constants.js
+// ../../server/node_modules/ip-address/dist/v4/constants.js
 var require_constants = __commonJS({
-  "server/node_modules/ip-address/dist/v4/constants.js"(exports2) {
+  "../../server/node_modules/ip-address/dist/v4/constants.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.RE_SUBNET_STRING = exports2.RE_ADDRESS = exports2.GROUPS = exports2.BITS = void 0;
@@ -23161,9 +23161,9 @@ var require_constants = __commonJS({
   }
 });
 
-// server/node_modules/ip-address/dist/ipv4.js
+// ../../server/node_modules/ip-address/dist/ipv4.js
 var require_ipv4 = __commonJS({
-  "server/node_modules/ip-address/dist/ipv4.js"(exports2) {
+  "../../server/node_modules/ip-address/dist/ipv4.js"(exports2) {
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -23632,9 +23632,9 @@ var require_ipv4 = __commonJS({
   }
 });
 
-// server/node_modules/ip-address/dist/v6/constants.js
+// ../../server/node_modules/ip-address/dist/v6/constants.js
 var require_constants2 = __commonJS({
-  "server/node_modules/ip-address/dist/v6/constants.js"(exports2) {
+  "../../server/node_modules/ip-address/dist/v6/constants.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.RE_URL_WITH_PORT = exports2.RE_URL = exports2.RE_ZONE_STRING = exports2.RE_SUBNET_STRING = exports2.RE_BAD_ADDRESS = exports2.RE_BAD_CHARACTERS = exports2.TYPES = exports2.SCOPES = exports2.GROUPS = exports2.BITS = void 0;
@@ -23688,9 +23688,9 @@ var require_constants2 = __commonJS({
   }
 });
 
-// server/node_modules/ip-address/dist/v6/helpers.js
+// ../../server/node_modules/ip-address/dist/v6/helpers.js
 var require_helpers = __commonJS({
-  "server/node_modules/ip-address/dist/v6/helpers.js"(exports2) {
+  "../../server/node_modules/ip-address/dist/v6/helpers.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.escapeHtml = escapeHtml;
@@ -23727,9 +23727,9 @@ var require_helpers = __commonJS({
   }
 });
 
-// server/node_modules/ip-address/dist/v6/regular-expressions.js
+// ../../server/node_modules/ip-address/dist/v6/regular-expressions.js
 var require_regular_expressions = __commonJS({
-  "server/node_modules/ip-address/dist/v6/regular-expressions.js"(exports2) {
+  "../../server/node_modules/ip-address/dist/v6/regular-expressions.js"(exports2) {
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -23819,9 +23819,9 @@ var require_regular_expressions = __commonJS({
   }
 });
 
-// server/node_modules/ip-address/dist/ipv6.js
+// ../../server/node_modules/ip-address/dist/ipv6.js
 var require_ipv6 = __commonJS({
-  "server/node_modules/ip-address/dist/ipv6.js"(exports2) {
+  "../../server/node_modules/ip-address/dist/ipv6.js"(exports2) {
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -24936,9 +24936,9 @@ var require_ipv6 = __commonJS({
   }
 });
 
-// server/node_modules/ip-address/dist/ip-address.js
+// ../../server/node_modules/ip-address/dist/ip-address.js
 var require_ip_address = __commonJS({
-  "server/node_modules/ip-address/dist/ip-address.js"(exports2) {
+  "../../server/node_modules/ip-address/dist/ip-address.js"(exports2) {
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -24986,9 +24986,9 @@ var require_ip_address = __commonJS({
   }
 });
 
-// server/node_modules/express-rate-limit/node_modules/ms/index.js
+// ../../server/node_modules/express-rate-limit/node_modules/ms/index.js
 var require_ms3 = __commonJS({
-  "server/node_modules/express-rate-limit/node_modules/ms/index.js"(exports2, module2) {
+  "../../server/node_modules/express-rate-limit/node_modules/ms/index.js"(exports2, module2) {
     var s = 1e3;
     var m = s * 60;
     var h = m * 60;
@@ -25102,9 +25102,9 @@ var require_ms3 = __commonJS({
   }
 });
 
-// server/node_modules/express-rate-limit/node_modules/debug/src/common.js
+// ../../server/node_modules/express-rate-limit/node_modules/debug/src/common.js
 var require_common2 = __commonJS({
-  "server/node_modules/express-rate-limit/node_modules/debug/src/common.js"(exports2, module2) {
+  "../../server/node_modules/express-rate-limit/node_modules/debug/src/common.js"(exports2, module2) {
     function setup(env) {
       createDebug.debug = createDebug;
       createDebug.default = createDebug;
@@ -25279,9 +25279,9 @@ var require_common2 = __commonJS({
   }
 });
 
-// server/node_modules/express-rate-limit/node_modules/debug/src/browser.js
+// ../../server/node_modules/express-rate-limit/node_modules/debug/src/browser.js
 var require_browser2 = __commonJS({
-  "server/node_modules/express-rate-limit/node_modules/debug/src/browser.js"(exports2, module2) {
+  "../../server/node_modules/express-rate-limit/node_modules/debug/src/browser.js"(exports2, module2) {
     exports2.formatArgs = formatArgs;
     exports2.save = save;
     exports2.load = load;
@@ -25449,9 +25449,9 @@ var require_browser2 = __commonJS({
   }
 });
 
-// node_modules/has-flag/index.js
+// ../../node_modules/has-flag/index.js
 var require_has_flag = __commonJS({
-  "node_modules/has-flag/index.js"(exports2, module2) {
+  "../../node_modules/has-flag/index.js"(exports2, module2) {
     "use strict";
     module2.exports = (flag, argv = process.argv) => {
       const prefix = flag.startsWith("-") ? "" : flag.length === 1 ? "-" : "--";
@@ -25462,9 +25462,9 @@ var require_has_flag = __commonJS({
   }
 });
 
-// node_modules/supports-color/index.js
+// ../../node_modules/supports-color/index.js
 var require_supports_color = __commonJS({
-  "node_modules/supports-color/index.js"(exports2, module2) {
+  "../../node_modules/supports-color/index.js"(exports2, module2) {
     "use strict";
     var os3 = require("os");
     var tty = require("tty");
@@ -25564,9 +25564,9 @@ var require_supports_color = __commonJS({
   }
 });
 
-// server/node_modules/express-rate-limit/node_modules/debug/src/node.js
+// ../../server/node_modules/express-rate-limit/node_modules/debug/src/node.js
 var require_node2 = __commonJS({
-  "server/node_modules/express-rate-limit/node_modules/debug/src/node.js"(exports2, module2) {
+  "../../server/node_modules/express-rate-limit/node_modules/debug/src/node.js"(exports2, module2) {
     var tty = require("tty");
     var util = require("util");
     exports2.init = init;
@@ -25738,9 +25738,9 @@ var require_node2 = __commonJS({
   }
 });
 
-// server/node_modules/express-rate-limit/node_modules/debug/src/index.js
+// ../../server/node_modules/express-rate-limit/node_modules/debug/src/index.js
 var require_src2 = __commonJS({
-  "server/node_modules/express-rate-limit/node_modules/debug/src/index.js"(exports2, module2) {
+  "../../server/node_modules/express-rate-limit/node_modules/debug/src/index.js"(exports2, module2) {
     if (typeof process === "undefined" || process.type === "renderer" || process.browser === true || process.__nwjs) {
       module2.exports = require_browser2();
     } else {
@@ -25763,9 +25763,9 @@ var init_db = __esm({
   }
 });
 
-// server/node_modules/jws/lib/data-stream.js
+// ../../server/node_modules/jws/lib/data-stream.js
 var require_data_stream = __commonJS({
-  "server/node_modules/jws/lib/data-stream.js"(exports2, module2) {
+  "../../server/node_modules/jws/lib/data-stream.js"(exports2, module2) {
     var Buffer3 = require_safe_buffer().Buffer;
     var Stream2 = require("stream");
     var util = require("util");
@@ -25811,9 +25811,9 @@ var require_data_stream = __commonJS({
   }
 });
 
-// server/node_modules/ecdsa-sig-formatter/src/param-bytes-for-alg.js
+// ../../server/node_modules/ecdsa-sig-formatter/src/param-bytes-for-alg.js
 var require_param_bytes_for_alg = __commonJS({
-  "server/node_modules/ecdsa-sig-formatter/src/param-bytes-for-alg.js"(exports2, module2) {
+  "../../server/node_modules/ecdsa-sig-formatter/src/param-bytes-for-alg.js"(exports2, module2) {
     "use strict";
     function getParamSize(keySize) {
       var result = (keySize / 8 | 0) + (keySize % 8 === 0 ? 0 : 1);
@@ -25835,9 +25835,9 @@ var require_param_bytes_for_alg = __commonJS({
   }
 });
 
-// server/node_modules/ecdsa-sig-formatter/src/ecdsa-sig-formatter.js
+// ../../server/node_modules/ecdsa-sig-formatter/src/ecdsa-sig-formatter.js
 var require_ecdsa_sig_formatter = __commonJS({
-  "server/node_modules/ecdsa-sig-formatter/src/ecdsa-sig-formatter.js"(exports2, module2) {
+  "../../server/node_modules/ecdsa-sig-formatter/src/ecdsa-sig-formatter.js"(exports2, module2) {
     "use strict";
     var Buffer3 = require_safe_buffer().Buffer;
     var getParamBytesForAlg = require_param_bytes_for_alg();
@@ -25975,9 +25975,9 @@ var require_ecdsa_sig_formatter = __commonJS({
   }
 });
 
-// server/node_modules/buffer-equal-constant-time/index.js
+// ../../server/node_modules/buffer-equal-constant-time/index.js
 var require_buffer_equal_constant_time = __commonJS({
-  "server/node_modules/buffer-equal-constant-time/index.js"(exports2, module2) {
+  "../../server/node_modules/buffer-equal-constant-time/index.js"(exports2, module2) {
     "use strict";
     var Buffer3 = require("buffer").Buffer;
     var SlowBuffer = require("buffer").SlowBuffer;
@@ -26009,9 +26009,9 @@ var require_buffer_equal_constant_time = __commonJS({
   }
 });
 
-// server/node_modules/jwa/index.js
+// ../../server/node_modules/jwa/index.js
 var require_jwa = __commonJS({
-  "server/node_modules/jwa/index.js"(exports2, module2) {
+  "../../server/node_modules/jwa/index.js"(exports2, module2) {
     var Buffer3 = require_safe_buffer().Buffer;
     var crypto10 = require("crypto");
     var formatEcdsa = require_ecdsa_sig_formatter();
@@ -26233,9 +26233,9 @@ var require_jwa = __commonJS({
   }
 });
 
-// server/node_modules/jws/lib/tostring.js
+// ../../server/node_modules/jws/lib/tostring.js
 var require_tostring = __commonJS({
-  "server/node_modules/jws/lib/tostring.js"(exports2, module2) {
+  "../../server/node_modules/jws/lib/tostring.js"(exports2, module2) {
     var Buffer3 = require("buffer").Buffer;
     module2.exports = function toString(obj) {
       if (typeof obj === "string")
@@ -26247,9 +26247,9 @@ var require_tostring = __commonJS({
   }
 });
 
-// server/node_modules/jws/lib/sign-stream.js
+// ../../server/node_modules/jws/lib/sign-stream.js
 var require_sign_stream = __commonJS({
-  "server/node_modules/jws/lib/sign-stream.js"(exports2, module2) {
+  "../../server/node_modules/jws/lib/sign-stream.js"(exports2, module2) {
     var Buffer3 = require_safe_buffer().Buffer;
     var DataStream = require_data_stream();
     var jwa = require_jwa();
@@ -26322,9 +26322,9 @@ var require_sign_stream = __commonJS({
   }
 });
 
-// server/node_modules/jws/lib/verify-stream.js
+// ../../server/node_modules/jws/lib/verify-stream.js
 var require_verify_stream = __commonJS({
-  "server/node_modules/jws/lib/verify-stream.js"(exports2, module2) {
+  "../../server/node_modules/jws/lib/verify-stream.js"(exports2, module2) {
     var Buffer3 = require_safe_buffer().Buffer;
     var DataStream = require_data_stream();
     var jwa = require_jwa();
@@ -26437,9 +26437,9 @@ var require_verify_stream = __commonJS({
   }
 });
 
-// server/node_modules/jws/index.js
+// ../../server/node_modules/jws/index.js
 var require_jws = __commonJS({
-  "server/node_modules/jws/index.js"(exports2) {
+  "../../server/node_modules/jws/index.js"(exports2) {
     var SignStream = require_sign_stream();
     var VerifyStream = require_verify_stream();
     var ALGORITHMS = [
@@ -26470,9 +26470,9 @@ var require_jws = __commonJS({
   }
 });
 
-// server/node_modules/jsonwebtoken/decode.js
+// ../../server/node_modules/jsonwebtoken/decode.js
 var require_decode = __commonJS({
-  "server/node_modules/jsonwebtoken/decode.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/decode.js"(exports2, module2) {
     var jws = require_jws();
     module2.exports = function(jwt3, options) {
       options = options || {};
@@ -26502,9 +26502,9 @@ var require_decode = __commonJS({
   }
 });
 
-// server/node_modules/jsonwebtoken/lib/JsonWebTokenError.js
+// ../../server/node_modules/jsonwebtoken/lib/JsonWebTokenError.js
 var require_JsonWebTokenError = __commonJS({
-  "server/node_modules/jsonwebtoken/lib/JsonWebTokenError.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/lib/JsonWebTokenError.js"(exports2, module2) {
     var JsonWebTokenError = function(message, error) {
       Error.call(this, message);
       if (Error.captureStackTrace) {
@@ -26520,9 +26520,9 @@ var require_JsonWebTokenError = __commonJS({
   }
 });
 
-// server/node_modules/jsonwebtoken/lib/NotBeforeError.js
+// ../../server/node_modules/jsonwebtoken/lib/NotBeforeError.js
 var require_NotBeforeError = __commonJS({
-  "server/node_modules/jsonwebtoken/lib/NotBeforeError.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/lib/NotBeforeError.js"(exports2, module2) {
     var JsonWebTokenError = require_JsonWebTokenError();
     var NotBeforeError = function(message, date) {
       JsonWebTokenError.call(this, message);
@@ -26535,9 +26535,9 @@ var require_NotBeforeError = __commonJS({
   }
 });
 
-// server/node_modules/jsonwebtoken/lib/TokenExpiredError.js
+// ../../server/node_modules/jsonwebtoken/lib/TokenExpiredError.js
 var require_TokenExpiredError = __commonJS({
-  "server/node_modules/jsonwebtoken/lib/TokenExpiredError.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/lib/TokenExpiredError.js"(exports2, module2) {
     var JsonWebTokenError = require_JsonWebTokenError();
     var TokenExpiredError = function(message, expiredAt) {
       JsonWebTokenError.call(this, message);
@@ -26550,9 +26550,9 @@ var require_TokenExpiredError = __commonJS({
   }
 });
 
-// server/node_modules/jsonwebtoken/node_modules/ms/index.js
+// ../../server/node_modules/jsonwebtoken/node_modules/ms/index.js
 var require_ms4 = __commonJS({
-  "server/node_modules/jsonwebtoken/node_modules/ms/index.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/node_modules/ms/index.js"(exports2, module2) {
     var s = 1e3;
     var m = s * 60;
     var h = m * 60;
@@ -26666,9 +26666,9 @@ var require_ms4 = __commonJS({
   }
 });
 
-// server/node_modules/jsonwebtoken/lib/timespan.js
+// ../../server/node_modules/jsonwebtoken/lib/timespan.js
 var require_timespan = __commonJS({
-  "server/node_modules/jsonwebtoken/lib/timespan.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/lib/timespan.js"(exports2, module2) {
     var ms = require_ms4();
     module2.exports = function(time, iat) {
       var timestamp = iat || Math.floor(Date.now() / 1e3);
@@ -26687,9 +26687,9 @@ var require_timespan = __commonJS({
   }
 });
 
-// server/node_modules/semver/internal/constants.js
+// ../../server/node_modules/semver/internal/constants.js
 var require_constants3 = __commonJS({
-  "server/node_modules/semver/internal/constants.js"(exports2, module2) {
+  "../../server/node_modules/semver/internal/constants.js"(exports2, module2) {
     "use strict";
     var SEMVER_SPEC_VERSION = "2.0.0";
     var MAX_LENGTH = 256;
@@ -26719,9 +26719,9 @@ var require_constants3 = __commonJS({
   }
 });
 
-// server/node_modules/semver/internal/debug.js
+// ../../server/node_modules/semver/internal/debug.js
 var require_debug2 = __commonJS({
-  "server/node_modules/semver/internal/debug.js"(exports2, module2) {
+  "../../server/node_modules/semver/internal/debug.js"(exports2, module2) {
     "use strict";
     var debug = typeof process === "object" && process.env && process.env.NODE_DEBUG && /\bsemver\b/i.test(process.env.NODE_DEBUG) ? (...args) => console.error("SEMVER", ...args) : () => {
     };
@@ -26729,9 +26729,9 @@ var require_debug2 = __commonJS({
   }
 });
 
-// server/node_modules/semver/internal/re.js
+// ../../server/node_modules/semver/internal/re.js
 var require_re = __commonJS({
-  "server/node_modules/semver/internal/re.js"(exports2, module2) {
+  "../../server/node_modules/semver/internal/re.js"(exports2, module2) {
     "use strict";
     var {
       MAX_SAFE_COMPONENT_LENGTH,
@@ -26817,9 +26817,9 @@ var require_re = __commonJS({
   }
 });
 
-// server/node_modules/semver/internal/parse-options.js
+// ../../server/node_modules/semver/internal/parse-options.js
 var require_parse_options = __commonJS({
-  "server/node_modules/semver/internal/parse-options.js"(exports2, module2) {
+  "../../server/node_modules/semver/internal/parse-options.js"(exports2, module2) {
     "use strict";
     var looseOption = Object.freeze({ loose: true });
     var emptyOpts = Object.freeze({});
@@ -26836,9 +26836,9 @@ var require_parse_options = __commonJS({
   }
 });
 
-// server/node_modules/semver/internal/identifiers.js
+// ../../server/node_modules/semver/internal/identifiers.js
 var require_identifiers = __commonJS({
-  "server/node_modules/semver/internal/identifiers.js"(exports2, module2) {
+  "../../server/node_modules/semver/internal/identifiers.js"(exports2, module2) {
     "use strict";
     var numeric = /^[0-9]+$/;
     var compareIdentifiers = (a, b) => {
@@ -26861,9 +26861,9 @@ var require_identifiers = __commonJS({
   }
 });
 
-// server/node_modules/semver/classes/semver.js
+// ../../server/node_modules/semver/classes/semver.js
 var require_semver = __commonJS({
-  "server/node_modules/semver/classes/semver.js"(exports2, module2) {
+  "../../server/node_modules/semver/classes/semver.js"(exports2, module2) {
     "use strict";
     var debug = require_debug2();
     var { MAX_LENGTH, MAX_SAFE_INTEGER } = require_constants3();
@@ -27149,9 +27149,9 @@ var require_semver = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/parse.js
+// ../../server/node_modules/semver/functions/parse.js
 var require_parse2 = __commonJS({
-  "server/node_modules/semver/functions/parse.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/parse.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var parse2 = (version2, options, throwErrors = false) => {
@@ -27171,9 +27171,9 @@ var require_parse2 = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/valid.js
+// ../../server/node_modules/semver/functions/valid.js
 var require_valid = __commonJS({
-  "server/node_modules/semver/functions/valid.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/valid.js"(exports2, module2) {
     "use strict";
     var parse2 = require_parse2();
     var valid = (version2, options) => {
@@ -27184,9 +27184,9 @@ var require_valid = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/clean.js
+// ../../server/node_modules/semver/functions/clean.js
 var require_clean = __commonJS({
-  "server/node_modules/semver/functions/clean.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/clean.js"(exports2, module2) {
     "use strict";
     var parse2 = require_parse2();
     var clean = (version2, options) => {
@@ -27197,9 +27197,9 @@ var require_clean = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/inc.js
+// ../../server/node_modules/semver/functions/inc.js
 var require_inc = __commonJS({
-  "server/node_modules/semver/functions/inc.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/inc.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var inc = (version2, release, options, identifier, identifierBase) => {
@@ -27221,9 +27221,9 @@ var require_inc = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/diff.js
+// ../../server/node_modules/semver/functions/diff.js
 var require_diff = __commonJS({
-  "server/node_modules/semver/functions/diff.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/diff.js"(exports2, module2) {
     "use strict";
     var parse2 = require_parse2();
     var diff = (version1, version2) => {
@@ -27265,9 +27265,9 @@ var require_diff = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/major.js
+// ../../server/node_modules/semver/functions/major.js
 var require_major = __commonJS({
-  "server/node_modules/semver/functions/major.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/major.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var major = (a, loose) => new SemVer(a, loose).major;
@@ -27275,9 +27275,9 @@ var require_major = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/minor.js
+// ../../server/node_modules/semver/functions/minor.js
 var require_minor = __commonJS({
-  "server/node_modules/semver/functions/minor.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/minor.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var minor = (a, loose) => new SemVer(a, loose).minor;
@@ -27285,9 +27285,9 @@ var require_minor = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/patch.js
+// ../../server/node_modules/semver/functions/patch.js
 var require_patch = __commonJS({
-  "server/node_modules/semver/functions/patch.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/patch.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var patch = (a, loose) => new SemVer(a, loose).patch;
@@ -27295,9 +27295,9 @@ var require_patch = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/prerelease.js
+// ../../server/node_modules/semver/functions/prerelease.js
 var require_prerelease = __commonJS({
-  "server/node_modules/semver/functions/prerelease.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/prerelease.js"(exports2, module2) {
     "use strict";
     var parse2 = require_parse2();
     var prerelease = (version2, options) => {
@@ -27308,9 +27308,9 @@ var require_prerelease = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/compare.js
+// ../../server/node_modules/semver/functions/compare.js
 var require_compare = __commonJS({
-  "server/node_modules/semver/functions/compare.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/compare.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var compare = (a, b, loose) => new SemVer(a, loose).compare(new SemVer(b, loose));
@@ -27318,9 +27318,9 @@ var require_compare = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/rcompare.js
+// ../../server/node_modules/semver/functions/rcompare.js
 var require_rcompare = __commonJS({
-  "server/node_modules/semver/functions/rcompare.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/rcompare.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var rcompare = (a, b, loose) => compare(b, a, loose);
@@ -27328,9 +27328,9 @@ var require_rcompare = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/compare-loose.js
+// ../../server/node_modules/semver/functions/compare-loose.js
 var require_compare_loose = __commonJS({
-  "server/node_modules/semver/functions/compare-loose.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/compare-loose.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var compareLoose = (a, b) => compare(a, b, true);
@@ -27338,9 +27338,9 @@ var require_compare_loose = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/compare-build.js
+// ../../server/node_modules/semver/functions/compare-build.js
 var require_compare_build = __commonJS({
-  "server/node_modules/semver/functions/compare-build.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/compare-build.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var compareBuild = (a, b, loose) => {
@@ -27352,9 +27352,9 @@ var require_compare_build = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/sort.js
+// ../../server/node_modules/semver/functions/sort.js
 var require_sort = __commonJS({
-  "server/node_modules/semver/functions/sort.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/sort.js"(exports2, module2) {
     "use strict";
     var compareBuild = require_compare_build();
     var sort = (list, loose) => list.sort((a, b) => compareBuild(a, b, loose));
@@ -27362,9 +27362,9 @@ var require_sort = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/rsort.js
+// ../../server/node_modules/semver/functions/rsort.js
 var require_rsort = __commonJS({
-  "server/node_modules/semver/functions/rsort.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/rsort.js"(exports2, module2) {
     "use strict";
     var compareBuild = require_compare_build();
     var rsort = (list, loose) => list.sort((a, b) => compareBuild(b, a, loose));
@@ -27372,9 +27372,9 @@ var require_rsort = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/gt.js
+// ../../server/node_modules/semver/functions/gt.js
 var require_gt = __commonJS({
-  "server/node_modules/semver/functions/gt.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/gt.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var gt = (a, b, loose) => compare(a, b, loose) > 0;
@@ -27382,9 +27382,9 @@ var require_gt = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/lt.js
+// ../../server/node_modules/semver/functions/lt.js
 var require_lt = __commonJS({
-  "server/node_modules/semver/functions/lt.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/lt.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var lt = (a, b, loose) => compare(a, b, loose) < 0;
@@ -27392,9 +27392,9 @@ var require_lt = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/eq.js
+// ../../server/node_modules/semver/functions/eq.js
 var require_eq = __commonJS({
-  "server/node_modules/semver/functions/eq.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/eq.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var eq = (a, b, loose) => compare(a, b, loose) === 0;
@@ -27402,9 +27402,9 @@ var require_eq = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/neq.js
+// ../../server/node_modules/semver/functions/neq.js
 var require_neq = __commonJS({
-  "server/node_modules/semver/functions/neq.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/neq.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var neq = (a, b, loose) => compare(a, b, loose) !== 0;
@@ -27412,9 +27412,9 @@ var require_neq = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/gte.js
+// ../../server/node_modules/semver/functions/gte.js
 var require_gte = __commonJS({
-  "server/node_modules/semver/functions/gte.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/gte.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var gte = (a, b, loose) => compare(a, b, loose) >= 0;
@@ -27422,9 +27422,9 @@ var require_gte = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/lte.js
+// ../../server/node_modules/semver/functions/lte.js
 var require_lte = __commonJS({
-  "server/node_modules/semver/functions/lte.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/lte.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var lte = (a, b, loose) => compare(a, b, loose) <= 0;
@@ -27432,9 +27432,9 @@ var require_lte = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/cmp.js
+// ../../server/node_modules/semver/functions/cmp.js
 var require_cmp = __commonJS({
-  "server/node_modules/semver/functions/cmp.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/cmp.js"(exports2, module2) {
     "use strict";
     var eq = require_eq();
     var neq = require_neq();
@@ -27482,9 +27482,9 @@ var require_cmp = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/coerce.js
+// ../../server/node_modules/semver/functions/coerce.js
 var require_coerce = __commonJS({
-  "server/node_modules/semver/functions/coerce.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/coerce.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var parse2 = require_parse2();
@@ -27528,9 +27528,9 @@ var require_coerce = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/truncate.js
+// ../../server/node_modules/semver/functions/truncate.js
 var require_truncate = __commonJS({
-  "server/node_modules/semver/functions/truncate.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/truncate.js"(exports2, module2) {
     "use strict";
     var parse2 = require_parse2();
     var constants = require_constants3();
@@ -27569,9 +27569,9 @@ var require_truncate = __commonJS({
   }
 });
 
-// server/node_modules/semver/internal/lrucache.js
+// ../../server/node_modules/semver/internal/lrucache.js
 var require_lrucache = __commonJS({
-  "server/node_modules/semver/internal/lrucache.js"(exports2, module2) {
+  "../../server/node_modules/semver/internal/lrucache.js"(exports2, module2) {
     "use strict";
     var LRUCache = class {
       constructor() {
@@ -27607,9 +27607,9 @@ var require_lrucache = __commonJS({
   }
 });
 
-// server/node_modules/semver/classes/range.js
+// ../../server/node_modules/semver/classes/range.js
 var require_range2 = __commonJS({
-  "server/node_modules/semver/classes/range.js"(exports2, module2) {
+  "../../server/node_modules/semver/classes/range.js"(exports2, module2) {
     "use strict";
     var SPACE_CHARACTERS = /\s+/g;
     var Range = class _Range {
@@ -27992,9 +27992,9 @@ var require_range2 = __commonJS({
   }
 });
 
-// server/node_modules/semver/classes/comparator.js
+// ../../server/node_modules/semver/classes/comparator.js
 var require_comparator = __commonJS({
-  "server/node_modules/semver/classes/comparator.js"(exports2, module2) {
+  "../../server/node_modules/semver/classes/comparator.js"(exports2, module2) {
     "use strict";
     var ANY = Symbol("SemVer ANY");
     var Comparator = class _Comparator {
@@ -28105,9 +28105,9 @@ var require_comparator = __commonJS({
   }
 });
 
-// server/node_modules/semver/functions/satisfies.js
+// ../../server/node_modules/semver/functions/satisfies.js
 var require_satisfies = __commonJS({
-  "server/node_modules/semver/functions/satisfies.js"(exports2, module2) {
+  "../../server/node_modules/semver/functions/satisfies.js"(exports2, module2) {
     "use strict";
     var Range = require_range2();
     var satisfies = (version2, range, options) => {
@@ -28122,9 +28122,9 @@ var require_satisfies = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/to-comparators.js
+// ../../server/node_modules/semver/ranges/to-comparators.js
 var require_to_comparators = __commonJS({
-  "server/node_modules/semver/ranges/to-comparators.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/to-comparators.js"(exports2, module2) {
     "use strict";
     var Range = require_range2();
     var toComparators = (range, options) => new Range(range, options).set.map((comp) => comp.map((c) => c.value).join(" ").trim().split(" "));
@@ -28132,9 +28132,9 @@ var require_to_comparators = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/max-satisfying.js
+// ../../server/node_modules/semver/ranges/max-satisfying.js
 var require_max_satisfying = __commonJS({
-  "server/node_modules/semver/ranges/max-satisfying.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/max-satisfying.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var Range = require_range2();
@@ -28161,9 +28161,9 @@ var require_max_satisfying = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/min-satisfying.js
+// ../../server/node_modules/semver/ranges/min-satisfying.js
 var require_min_satisfying = __commonJS({
-  "server/node_modules/semver/ranges/min-satisfying.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/min-satisfying.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var Range = require_range2();
@@ -28190,9 +28190,9 @@ var require_min_satisfying = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/min-version.js
+// ../../server/node_modules/semver/ranges/min-version.js
 var require_min_version = __commonJS({
-  "server/node_modules/semver/ranges/min-version.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/min-version.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var Range = require_range2();
@@ -28247,9 +28247,9 @@ var require_min_version = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/valid.js
+// ../../server/node_modules/semver/ranges/valid.js
 var require_valid2 = __commonJS({
-  "server/node_modules/semver/ranges/valid.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/valid.js"(exports2, module2) {
     "use strict";
     var Range = require_range2();
     var validRange = (range, options) => {
@@ -28263,9 +28263,9 @@ var require_valid2 = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/outside.js
+// ../../server/node_modules/semver/ranges/outside.js
 var require_outside = __commonJS({
-  "server/node_modules/semver/ranges/outside.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/outside.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var Comparator = require_comparator();
@@ -28332,9 +28332,9 @@ var require_outside = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/gtr.js
+// ../../server/node_modules/semver/ranges/gtr.js
 var require_gtr = __commonJS({
-  "server/node_modules/semver/ranges/gtr.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/gtr.js"(exports2, module2) {
     "use strict";
     var outside = require_outside();
     var gtr = (version2, range, options) => outside(version2, range, ">", options);
@@ -28342,9 +28342,9 @@ var require_gtr = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/ltr.js
+// ../../server/node_modules/semver/ranges/ltr.js
 var require_ltr = __commonJS({
-  "server/node_modules/semver/ranges/ltr.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/ltr.js"(exports2, module2) {
     "use strict";
     var outside = require_outside();
     var ltr = (version2, range, options) => outside(version2, range, "<", options);
@@ -28352,9 +28352,9 @@ var require_ltr = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/intersects.js
+// ../../server/node_modules/semver/ranges/intersects.js
 var require_intersects = __commonJS({
-  "server/node_modules/semver/ranges/intersects.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/intersects.js"(exports2, module2) {
     "use strict";
     var Range = require_range2();
     var intersects = (r1, r2, options) => {
@@ -28366,9 +28366,9 @@ var require_intersects = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/simplify.js
+// ../../server/node_modules/semver/ranges/simplify.js
 var require_simplify = __commonJS({
-  "server/node_modules/semver/ranges/simplify.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/simplify.js"(exports2, module2) {
     "use strict";
     var satisfies = require_satisfies();
     var compare = require_compare();
@@ -28416,9 +28416,9 @@ var require_simplify = __commonJS({
   }
 });
 
-// server/node_modules/semver/ranges/subset.js
+// ../../server/node_modules/semver/ranges/subset.js
 var require_subset = __commonJS({
-  "server/node_modules/semver/ranges/subset.js"(exports2, module2) {
+  "../../server/node_modules/semver/ranges/subset.js"(exports2, module2) {
     "use strict";
     var Range = require_range2();
     var Comparator = require_comparator();
@@ -28578,9 +28578,9 @@ var require_subset = __commonJS({
   }
 });
 
-// server/node_modules/semver/index.js
+// ../../server/node_modules/semver/index.js
 var require_semver2 = __commonJS({
-  "server/node_modules/semver/index.js"(exports2, module2) {
+  "../../server/node_modules/semver/index.js"(exports2, module2) {
     "use strict";
     var internalRe = require_re();
     var constants = require_constants3();
@@ -28675,25 +28675,25 @@ var require_semver2 = __commonJS({
   }
 });
 
-// server/node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js
+// ../../server/node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js
 var require_asymmetricKeyDetailsSupported = __commonJS({
-  "server/node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js"(exports2, module2) {
     var semver = require_semver2();
     module2.exports = semver.satisfies(process.version, ">=15.7.0");
   }
 });
 
-// server/node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js
+// ../../server/node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js
 var require_rsaPssKeyDetailsSupported = __commonJS({
-  "server/node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js"(exports2, module2) {
     var semver = require_semver2();
     module2.exports = semver.satisfies(process.version, ">=16.9.0");
   }
 });
 
-// server/node_modules/jsonwebtoken/lib/validateAsymmetricKey.js
+// ../../server/node_modules/jsonwebtoken/lib/validateAsymmetricKey.js
 var require_validateAsymmetricKey = __commonJS({
-  "server/node_modules/jsonwebtoken/lib/validateAsymmetricKey.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/lib/validateAsymmetricKey.js"(exports2, module2) {
     var ASYMMETRIC_KEY_DETAILS_SUPPORTED = require_asymmetricKeyDetailsSupported();
     var RSA_PSS_KEY_DETAILS_SUPPORTED = require_rsaPssKeyDetailsSupported();
     var allowedAlgorithmsForKeys = {
@@ -28744,17 +28744,17 @@ var require_validateAsymmetricKey = __commonJS({
   }
 });
 
-// server/node_modules/jsonwebtoken/lib/psSupported.js
+// ../../server/node_modules/jsonwebtoken/lib/psSupported.js
 var require_psSupported = __commonJS({
-  "server/node_modules/jsonwebtoken/lib/psSupported.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/lib/psSupported.js"(exports2, module2) {
     var semver = require_semver2();
     module2.exports = semver.satisfies(process.version, "^6.12.0 || >=8.0.0");
   }
 });
 
-// server/node_modules/jsonwebtoken/verify.js
+// ../../server/node_modules/jsonwebtoken/verify.js
 var require_verify = __commonJS({
-  "server/node_modules/jsonwebtoken/verify.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/verify.js"(exports2, module2) {
     var JsonWebTokenError = require_JsonWebTokenError();
     var NotBeforeError = require_NotBeforeError();
     var TokenExpiredError = require_TokenExpiredError();
@@ -28967,9 +28967,9 @@ var require_verify = __commonJS({
   }
 });
 
-// server/node_modules/lodash.includes/index.js
+// ../../server/node_modules/lodash.includes/index.js
 var require_lodash = __commonJS({
-  "server/node_modules/lodash.includes/index.js"(exports2, module2) {
+  "../../server/node_modules/lodash.includes/index.js"(exports2, module2) {
     var INFINITY2 = 1 / 0;
     var MAX_SAFE_INTEGER = 9007199254740991;
     var MAX_INTEGER = 17976931348623157e292;
@@ -29151,9 +29151,9 @@ var require_lodash = __commonJS({
   }
 });
 
-// server/node_modules/lodash.isboolean/index.js
+// ../../server/node_modules/lodash.isboolean/index.js
 var require_lodash2 = __commonJS({
-  "server/node_modules/lodash.isboolean/index.js"(exports2, module2) {
+  "../../server/node_modules/lodash.isboolean/index.js"(exports2, module2) {
     var boolTag = "[object Boolean]";
     var objectProto = Object.prototype;
     var objectToString = objectProto.toString;
@@ -29167,9 +29167,9 @@ var require_lodash2 = __commonJS({
   }
 });
 
-// server/node_modules/lodash.isinteger/index.js
+// ../../server/node_modules/lodash.isinteger/index.js
 var require_lodash3 = __commonJS({
-  "server/node_modules/lodash.isinteger/index.js"(exports2, module2) {
+  "../../server/node_modules/lodash.isinteger/index.js"(exports2, module2) {
     var INFINITY2 = 1 / 0;
     var MAX_INTEGER = 17976931348623157e292;
     var NAN2 = 0 / 0;
@@ -29231,9 +29231,9 @@ var require_lodash3 = __commonJS({
   }
 });
 
-// server/node_modules/lodash.isnumber/index.js
+// ../../server/node_modules/lodash.isnumber/index.js
 var require_lodash4 = __commonJS({
-  "server/node_modules/lodash.isnumber/index.js"(exports2, module2) {
+  "../../server/node_modules/lodash.isnumber/index.js"(exports2, module2) {
     var numberTag = "[object Number]";
     var objectProto = Object.prototype;
     var objectToString = objectProto.toString;
@@ -29247,9 +29247,9 @@ var require_lodash4 = __commonJS({
   }
 });
 
-// server/node_modules/lodash.isplainobject/index.js
+// ../../server/node_modules/lodash.isplainobject/index.js
 var require_lodash5 = __commonJS({
-  "server/node_modules/lodash.isplainobject/index.js"(exports2, module2) {
+  "../../server/node_modules/lodash.isplainobject/index.js"(exports2, module2) {
     var objectTag = "[object Object]";
     function isHostObject(value) {
       var result = false;
@@ -29291,9 +29291,9 @@ var require_lodash5 = __commonJS({
   }
 });
 
-// server/node_modules/lodash.isstring/index.js
+// ../../server/node_modules/lodash.isstring/index.js
 var require_lodash6 = __commonJS({
-  "server/node_modules/lodash.isstring/index.js"(exports2, module2) {
+  "../../server/node_modules/lodash.isstring/index.js"(exports2, module2) {
     var stringTag = "[object String]";
     var objectProto = Object.prototype;
     var objectToString = objectProto.toString;
@@ -29308,9 +29308,9 @@ var require_lodash6 = __commonJS({
   }
 });
 
-// server/node_modules/lodash.once/index.js
+// ../../server/node_modules/lodash.once/index.js
 var require_lodash7 = __commonJS({
-  "server/node_modules/lodash.once/index.js"(exports2, module2) {
+  "../../server/node_modules/lodash.once/index.js"(exports2, module2) {
     var FUNC_ERROR_TEXT = "Expected a function";
     var INFINITY2 = 1 / 0;
     var MAX_INTEGER = 17976931348623157e292;
@@ -29389,9 +29389,9 @@ var require_lodash7 = __commonJS({
   }
 });
 
-// server/node_modules/jsonwebtoken/sign.js
+// ../../server/node_modules/jsonwebtoken/sign.js
 var require_sign2 = __commonJS({
-  "server/node_modules/jsonwebtoken/sign.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/sign.js"(exports2, module2) {
     var timespan = require_timespan();
     var PS_SUPPORTED = require_psSupported();
     var validateAsymmetricKey = require_validateAsymmetricKey();
@@ -29614,9 +29614,9 @@ var require_sign2 = __commonJS({
   }
 });
 
-// server/node_modules/jsonwebtoken/index.js
+// ../../server/node_modules/jsonwebtoken/index.js
 var require_jsonwebtoken = __commonJS({
-  "server/node_modules/jsonwebtoken/index.js"(exports2, module2) {
+  "../../server/node_modules/jsonwebtoken/index.js"(exports2, module2) {
     module2.exports = {
       decode: require_decode(),
       verify: require_verify(),
@@ -29628,9 +29628,9 @@ var require_jsonwebtoken = __commonJS({
   }
 });
 
-// server/node_modules/bcryptjs/dist/bcrypt.js
+// ../../server/node_modules/bcryptjs/dist/bcrypt.js
 var require_bcrypt = __commonJS({
-  "server/node_modules/bcryptjs/dist/bcrypt.js"(exports2, module2) {
+  "../../server/node_modules/bcryptjs/dist/bcrypt.js"(exports2, module2) {
     (function(global2, factory) {
       if (typeof define === "function" && define["amd"])
         define([], factory);
@@ -31439,10 +31439,3693 @@ var require_bcrypt = __commonJS({
   }
 });
 
-// server/node_modules/bcryptjs/index.js
+// ../../server/node_modules/bcryptjs/index.js
 var require_bcryptjs = __commonJS({
-  "server/node_modules/bcryptjs/index.js"(exports2, module2) {
+  "../../server/node_modules/bcryptjs/index.js"(exports2, module2) {
     module2.exports = require_bcrypt();
+  }
+});
+
+// ../../server/node_modules/ws/lib/constants.js
+var require_constants4 = __commonJS({
+  "../../server/node_modules/ws/lib/constants.js"(exports2, module2) {
+    "use strict";
+    var BINARY_TYPES = ["nodebuffer", "arraybuffer", "fragments"];
+    var hasBlob = typeof Blob !== "undefined";
+    if (hasBlob) BINARY_TYPES.push("blob");
+    module2.exports = {
+      BINARY_TYPES,
+      CLOSE_TIMEOUT: 3e4,
+      EMPTY_BUFFER: Buffer.alloc(0),
+      GUID: "258EAFA5-E914-47DA-95CA-C5AB0DC85B11",
+      hasBlob,
+      kForOnEventAttribute: Symbol("kIsForOnEventAttribute"),
+      kListener: Symbol("kListener"),
+      kStatusCode: Symbol("status-code"),
+      kWebSocket: Symbol("websocket"),
+      NOOP: () => {
+      }
+    };
+  }
+});
+
+// ../../server/node_modules/ws/lib/buffer-util.js
+var require_buffer_util = __commonJS({
+  "../../server/node_modules/ws/lib/buffer-util.js"(exports2, module2) {
+    "use strict";
+    var { EMPTY_BUFFER } = require_constants4();
+    var FastBuffer = Buffer[Symbol.species];
+    function concat(list, totalLength) {
+      if (list.length === 0) return EMPTY_BUFFER;
+      if (list.length === 1) return list[0];
+      const target = Buffer.allocUnsafe(totalLength);
+      let offset = 0;
+      for (let i = 0; i < list.length; i++) {
+        const buf = list[i];
+        target.set(buf, offset);
+        offset += buf.length;
+      }
+      if (offset < totalLength) {
+        return new FastBuffer(target.buffer, target.byteOffset, offset);
+      }
+      return target;
+    }
+    function _mask(source, mask, output, offset, length) {
+      for (let i = 0; i < length; i++) {
+        output[offset + i] = source[i] ^ mask[i & 3];
+      }
+    }
+    function _unmask(buffer, mask) {
+      for (let i = 0; i < buffer.length; i++) {
+        buffer[i] ^= mask[i & 3];
+      }
+    }
+    function toArrayBuffer(buf) {
+      if (buf.length === buf.buffer.byteLength) {
+        return buf.buffer;
+      }
+      return buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.length);
+    }
+    function toBuffer(data) {
+      toBuffer.readOnly = true;
+      if (Buffer.isBuffer(data)) return data;
+      let buf;
+      if (data instanceof ArrayBuffer) {
+        buf = new FastBuffer(data);
+      } else if (ArrayBuffer.isView(data)) {
+        buf = new FastBuffer(data.buffer, data.byteOffset, data.byteLength);
+      } else {
+        buf = Buffer.from(data);
+        toBuffer.readOnly = false;
+      }
+      return buf;
+    }
+    module2.exports = {
+      concat,
+      mask: _mask,
+      toArrayBuffer,
+      toBuffer,
+      unmask: _unmask
+    };
+    if (!process.env.WS_NO_BUFFER_UTIL) {
+      try {
+        const bufferUtil = require("bufferutil");
+        module2.exports.mask = function(source, mask, output, offset, length) {
+          if (length < 48) _mask(source, mask, output, offset, length);
+          else bufferUtil.mask(source, mask, output, offset, length);
+        };
+        module2.exports.unmask = function(buffer, mask) {
+          if (buffer.length < 32) _unmask(buffer, mask);
+          else bufferUtil.unmask(buffer, mask);
+        };
+      } catch (e) {
+      }
+    }
+  }
+});
+
+// ../../server/node_modules/ws/lib/limiter.js
+var require_limiter = __commonJS({
+  "../../server/node_modules/ws/lib/limiter.js"(exports2, module2) {
+    "use strict";
+    var kDone = Symbol("kDone");
+    var kRun = Symbol("kRun");
+    var Limiter = class {
+      /**
+       * Creates a new `Limiter`.
+       *
+       * @param {Number} [concurrency=Infinity] The maximum number of jobs allowed
+       *     to run concurrently
+       */
+      constructor(concurrency) {
+        this[kDone] = () => {
+          this.pending--;
+          this[kRun]();
+        };
+        this.concurrency = concurrency || Infinity;
+        this.jobs = [];
+        this.pending = 0;
+      }
+      /**
+       * Adds a job to the queue.
+       *
+       * @param {Function} job The job to run
+       * @public
+       */
+      add(job) {
+        this.jobs.push(job);
+        this[kRun]();
+      }
+      /**
+       * Removes a job from the queue and runs it if possible.
+       *
+       * @private
+       */
+      [kRun]() {
+        if (this.pending === this.concurrency) return;
+        if (this.jobs.length) {
+          const job = this.jobs.shift();
+          this.pending++;
+          job(this[kDone]);
+        }
+      }
+    };
+    module2.exports = Limiter;
+  }
+});
+
+// ../../server/node_modules/ws/lib/permessage-deflate.js
+var require_permessage_deflate = __commonJS({
+  "../../server/node_modules/ws/lib/permessage-deflate.js"(exports2, module2) {
+    "use strict";
+    var zlib = require("zlib");
+    var bufferUtil = require_buffer_util();
+    var Limiter = require_limiter();
+    var { kStatusCode } = require_constants4();
+    var FastBuffer = Buffer[Symbol.species];
+    var TRAILER = Buffer.from([0, 0, 255, 255]);
+    var kPerMessageDeflate = Symbol("permessage-deflate");
+    var kTotalLength = Symbol("total-length");
+    var kCallback = Symbol("callback");
+    var kBuffers = Symbol("buffers");
+    var kError = Symbol("error");
+    var zlibLimiter;
+    var PerMessageDeflate2 = class {
+      /**
+       * Creates a PerMessageDeflate instance.
+       *
+       * @param {Object} [options] Configuration options
+       * @param {(Boolean|Number)} [options.clientMaxWindowBits] Advertise support
+       *     for, or request, a custom client window size
+       * @param {Boolean} [options.clientNoContextTakeover=false] Advertise/
+       *     acknowledge disabling of client context takeover
+       * @param {Number} [options.concurrencyLimit=10] The number of concurrent
+       *     calls to zlib
+       * @param {Boolean} [options.isServer=false] Create the instance in either
+       *     server or client mode
+       * @param {Number} [options.maxPayload=0] The maximum allowed message length
+       * @param {(Boolean|Number)} [options.serverMaxWindowBits] Request/confirm the
+       *     use of a custom server window size
+       * @param {Boolean} [options.serverNoContextTakeover=false] Request/accept
+       *     disabling of server context takeover
+       * @param {Number} [options.threshold=1024] Size (in bytes) below which
+       *     messages should not be compressed if context takeover is disabled
+       * @param {Object} [options.zlibDeflateOptions] Options to pass to zlib on
+       *     deflate
+       * @param {Object} [options.zlibInflateOptions] Options to pass to zlib on
+       *     inflate
+       */
+      constructor(options) {
+        this._options = options || {};
+        this._threshold = this._options.threshold !== void 0 ? this._options.threshold : 1024;
+        this._maxPayload = this._options.maxPayload | 0;
+        this._isServer = !!this._options.isServer;
+        this._deflate = null;
+        this._inflate = null;
+        this.params = null;
+        if (!zlibLimiter) {
+          const concurrency = this._options.concurrencyLimit !== void 0 ? this._options.concurrencyLimit : 10;
+          zlibLimiter = new Limiter(concurrency);
+        }
+      }
+      /**
+       * @type {String}
+       */
+      static get extensionName() {
+        return "permessage-deflate";
+      }
+      /**
+       * Create an extension negotiation offer.
+       *
+       * @return {Object} Extension parameters
+       * @public
+       */
+      offer() {
+        const params = {};
+        if (this._options.serverNoContextTakeover) {
+          params.server_no_context_takeover = true;
+        }
+        if (this._options.clientNoContextTakeover) {
+          params.client_no_context_takeover = true;
+        }
+        if (this._options.serverMaxWindowBits) {
+          params.server_max_window_bits = this._options.serverMaxWindowBits;
+        }
+        if (this._options.clientMaxWindowBits) {
+          params.client_max_window_bits = this._options.clientMaxWindowBits;
+        } else if (this._options.clientMaxWindowBits == null) {
+          params.client_max_window_bits = true;
+        }
+        return params;
+      }
+      /**
+       * Accept an extension negotiation offer/response.
+       *
+       * @param {Array} configurations The extension negotiation offers/reponse
+       * @return {Object} Accepted configuration
+       * @public
+       */
+      accept(configurations) {
+        configurations = this.normalizeParams(configurations);
+        this.params = this._isServer ? this.acceptAsServer(configurations) : this.acceptAsClient(configurations);
+        return this.params;
+      }
+      /**
+       * Releases all resources used by the extension.
+       *
+       * @public
+       */
+      cleanup() {
+        if (this._inflate) {
+          this._inflate.close();
+          this._inflate = null;
+        }
+        if (this._deflate) {
+          const callback = this._deflate[kCallback];
+          this._deflate.close();
+          this._deflate = null;
+          if (callback) {
+            callback(
+              new Error(
+                "The deflate stream was closed while data was being processed"
+              )
+            );
+          }
+        }
+      }
+      /**
+       *  Accept an extension negotiation offer.
+       *
+       * @param {Array} offers The extension negotiation offers
+       * @return {Object} Accepted configuration
+       * @private
+       */
+      acceptAsServer(offers) {
+        const opts = this._options;
+        const accepted = offers.find((params) => {
+          if (opts.serverNoContextTakeover === false && params.server_no_context_takeover || params.server_max_window_bits && (opts.serverMaxWindowBits === false || typeof opts.serverMaxWindowBits === "number" && opts.serverMaxWindowBits > params.server_max_window_bits) || typeof opts.clientMaxWindowBits === "number" && (typeof params.client_max_window_bits === "number" ? opts.clientMaxWindowBits > params.client_max_window_bits : !params.client_max_window_bits)) {
+            return false;
+          }
+          return true;
+        });
+        if (!accepted) {
+          throw new Error("None of the extension offers can be accepted");
+        }
+        if (opts.serverNoContextTakeover) {
+          accepted.server_no_context_takeover = true;
+        }
+        if (opts.clientNoContextTakeover) {
+          accepted.client_no_context_takeover = true;
+        }
+        if (typeof opts.serverMaxWindowBits === "number") {
+          accepted.server_max_window_bits = opts.serverMaxWindowBits;
+        }
+        if (typeof opts.clientMaxWindowBits === "number") {
+          accepted.client_max_window_bits = opts.clientMaxWindowBits;
+        } else if (accepted.client_max_window_bits === true || opts.clientMaxWindowBits === false) {
+          delete accepted.client_max_window_bits;
+        }
+        return accepted;
+      }
+      /**
+       * Accept the extension negotiation response.
+       *
+       * @param {Array} response The extension negotiation response
+       * @return {Object} Accepted configuration
+       * @private
+       */
+      acceptAsClient(response) {
+        const params = response[0];
+        if (this._options.clientNoContextTakeover === false && params.client_no_context_takeover) {
+          throw new Error('Unexpected parameter "client_no_context_takeover"');
+        }
+        if (!params.client_max_window_bits) {
+          if (typeof this._options.clientMaxWindowBits === "number") {
+            params.client_max_window_bits = this._options.clientMaxWindowBits;
+          }
+        } else if (this._options.clientMaxWindowBits === false || typeof this._options.clientMaxWindowBits === "number" && params.client_max_window_bits > this._options.clientMaxWindowBits) {
+          throw new Error(
+            'Unexpected or invalid parameter "client_max_window_bits"'
+          );
+        }
+        return params;
+      }
+      /**
+       * Normalize parameters.
+       *
+       * @param {Array} configurations The extension negotiation offers/reponse
+       * @return {Array} The offers/response with normalized parameters
+       * @private
+       */
+      normalizeParams(configurations) {
+        configurations.forEach((params) => {
+          Object.keys(params).forEach((key) => {
+            let value = params[key];
+            if (value.length > 1) {
+              throw new Error(`Parameter "${key}" must have only a single value`);
+            }
+            value = value[0];
+            if (key === "client_max_window_bits") {
+              if (value !== true) {
+                const num4 = +value;
+                if (!Number.isInteger(num4) || num4 < 8 || num4 > 15) {
+                  throw new TypeError(
+                    `Invalid value for parameter "${key}": ${value}`
+                  );
+                }
+                value = num4;
+              } else if (!this._isServer) {
+                throw new TypeError(
+                  `Invalid value for parameter "${key}": ${value}`
+                );
+              }
+            } else if (key === "server_max_window_bits") {
+              const num4 = +value;
+              if (!Number.isInteger(num4) || num4 < 8 || num4 > 15) {
+                throw new TypeError(
+                  `Invalid value for parameter "${key}": ${value}`
+                );
+              }
+              value = num4;
+            } else if (key === "client_no_context_takeover" || key === "server_no_context_takeover") {
+              if (value !== true) {
+                throw new TypeError(
+                  `Invalid value for parameter "${key}": ${value}`
+                );
+              }
+            } else {
+              throw new Error(`Unknown parameter "${key}"`);
+            }
+            params[key] = value;
+          });
+        });
+        return configurations;
+      }
+      /**
+       * Decompress data. Concurrency limited.
+       *
+       * @param {Buffer} data Compressed data
+       * @param {Boolean} fin Specifies whether or not this is the last fragment
+       * @param {Function} callback Callback
+       * @public
+       */
+      decompress(data, fin, callback) {
+        zlibLimiter.add((done) => {
+          this._decompress(data, fin, (err, result) => {
+            done();
+            callback(err, result);
+          });
+        });
+      }
+      /**
+       * Compress data. Concurrency limited.
+       *
+       * @param {(Buffer|String)} data Data to compress
+       * @param {Boolean} fin Specifies whether or not this is the last fragment
+       * @param {Function} callback Callback
+       * @public
+       */
+      compress(data, fin, callback) {
+        zlibLimiter.add((done) => {
+          this._compress(data, fin, (err, result) => {
+            done();
+            callback(err, result);
+          });
+        });
+      }
+      /**
+       * Decompress data.
+       *
+       * @param {Buffer} data Compressed data
+       * @param {Boolean} fin Specifies whether or not this is the last fragment
+       * @param {Function} callback Callback
+       * @private
+       */
+      _decompress(data, fin, callback) {
+        const endpoint = this._isServer ? "client" : "server";
+        if (!this._inflate) {
+          const key = `${endpoint}_max_window_bits`;
+          const windowBits = typeof this.params[key] !== "number" ? zlib.Z_DEFAULT_WINDOWBITS : this.params[key];
+          this._inflate = zlib.createInflateRaw({
+            ...this._options.zlibInflateOptions,
+            windowBits
+          });
+          this._inflate[kPerMessageDeflate] = this;
+          this._inflate[kTotalLength] = 0;
+          this._inflate[kBuffers] = [];
+          this._inflate.on("error", inflateOnError);
+          this._inflate.on("data", inflateOnData);
+        }
+        this._inflate[kCallback] = callback;
+        this._inflate.write(data);
+        if (fin) this._inflate.write(TRAILER);
+        this._inflate.flush(() => {
+          const err = this._inflate[kError];
+          if (err) {
+            this._inflate.close();
+            this._inflate = null;
+            callback(err);
+            return;
+          }
+          const data2 = bufferUtil.concat(
+            this._inflate[kBuffers],
+            this._inflate[kTotalLength]
+          );
+          if (this._inflate._readableState.endEmitted) {
+            this._inflate.close();
+            this._inflate = null;
+          } else {
+            this._inflate[kTotalLength] = 0;
+            this._inflate[kBuffers] = [];
+            if (fin && this.params[`${endpoint}_no_context_takeover`]) {
+              this._inflate.reset();
+            }
+          }
+          callback(null, data2);
+        });
+      }
+      /**
+       * Compress data.
+       *
+       * @param {(Buffer|String)} data Data to compress
+       * @param {Boolean} fin Specifies whether or not this is the last fragment
+       * @param {Function} callback Callback
+       * @private
+       */
+      _compress(data, fin, callback) {
+        const endpoint = this._isServer ? "server" : "client";
+        if (!this._deflate) {
+          const key = `${endpoint}_max_window_bits`;
+          const windowBits = typeof this.params[key] !== "number" ? zlib.Z_DEFAULT_WINDOWBITS : this.params[key];
+          this._deflate = zlib.createDeflateRaw({
+            ...this._options.zlibDeflateOptions,
+            windowBits
+          });
+          this._deflate[kTotalLength] = 0;
+          this._deflate[kBuffers] = [];
+          this._deflate.on("data", deflateOnData);
+        }
+        this._deflate[kCallback] = callback;
+        this._deflate.write(data);
+        this._deflate.flush(zlib.Z_SYNC_FLUSH, () => {
+          if (!this._deflate) {
+            return;
+          }
+          let data2 = bufferUtil.concat(
+            this._deflate[kBuffers],
+            this._deflate[kTotalLength]
+          );
+          if (fin) {
+            data2 = new FastBuffer(data2.buffer, data2.byteOffset, data2.length - 4);
+          }
+          this._deflate[kCallback] = null;
+          this._deflate[kTotalLength] = 0;
+          this._deflate[kBuffers] = [];
+          if (fin && this.params[`${endpoint}_no_context_takeover`]) {
+            this._deflate.reset();
+          }
+          callback(null, data2);
+        });
+      }
+    };
+    module2.exports = PerMessageDeflate2;
+    function deflateOnData(chunk) {
+      this[kBuffers].push(chunk);
+      this[kTotalLength] += chunk.length;
+    }
+    function inflateOnData(chunk) {
+      this[kTotalLength] += chunk.length;
+      if (this[kPerMessageDeflate]._maxPayload < 1 || this[kTotalLength] <= this[kPerMessageDeflate]._maxPayload) {
+        this[kBuffers].push(chunk);
+        return;
+      }
+      this[kError] = new RangeError("Max payload size exceeded");
+      this[kError].code = "WS_ERR_UNSUPPORTED_MESSAGE_LENGTH";
+      this[kError][kStatusCode] = 1009;
+      this.removeListener("data", inflateOnData);
+      this.reset();
+    }
+    function inflateOnError(err) {
+      this[kPerMessageDeflate]._inflate = null;
+      if (this[kError]) {
+        this[kCallback](this[kError]);
+        return;
+      }
+      err[kStatusCode] = 1007;
+      this[kCallback](err);
+    }
+  }
+});
+
+// ../../server/node_modules/ws/lib/validation.js
+var require_validation = __commonJS({
+  "../../server/node_modules/ws/lib/validation.js"(exports2, module2) {
+    "use strict";
+    var { isUtf8 } = require("buffer");
+    var { hasBlob } = require_constants4();
+    var tokenChars = [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      // 0 - 15
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      // 16 - 31
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      // 32 - 47
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      // 48 - 63
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      // 64 - 79
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      // 80 - 95
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      // 96 - 111
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+      // 112 - 127
+    ];
+    function isValidStatusCode(code) {
+      return code >= 1e3 && code <= 1014 && code !== 1004 && code !== 1005 && code !== 1006 || code >= 3e3 && code <= 4999;
+    }
+    function _isValidUTF8(buf) {
+      const len = buf.length;
+      let i = 0;
+      while (i < len) {
+        if ((buf[i] & 128) === 0) {
+          i++;
+        } else if ((buf[i] & 224) === 192) {
+          if (i + 1 === len || (buf[i + 1] & 192) !== 128 || (buf[i] & 254) === 192) {
+            return false;
+          }
+          i += 2;
+        } else if ((buf[i] & 240) === 224) {
+          if (i + 2 >= len || (buf[i + 1] & 192) !== 128 || (buf[i + 2] & 192) !== 128 || buf[i] === 224 && (buf[i + 1] & 224) === 128 || // Overlong
+          buf[i] === 237 && (buf[i + 1] & 224) === 160) {
+            return false;
+          }
+          i += 3;
+        } else if ((buf[i] & 248) === 240) {
+          if (i + 3 >= len || (buf[i + 1] & 192) !== 128 || (buf[i + 2] & 192) !== 128 || (buf[i + 3] & 192) !== 128 || buf[i] === 240 && (buf[i + 1] & 240) === 128 || // Overlong
+          buf[i] === 244 && buf[i + 1] > 143 || buf[i] > 244) {
+            return false;
+          }
+          i += 4;
+        } else {
+          return false;
+        }
+      }
+      return true;
+    }
+    function isBlob(value) {
+      return hasBlob && typeof value === "object" && typeof value.arrayBuffer === "function" && typeof value.type === "string" && typeof value.stream === "function" && (value[Symbol.toStringTag] === "Blob" || value[Symbol.toStringTag] === "File");
+    }
+    module2.exports = {
+      isBlob,
+      isValidStatusCode,
+      isValidUTF8: _isValidUTF8,
+      tokenChars
+    };
+    if (isUtf8) {
+      module2.exports.isValidUTF8 = function(buf) {
+        return buf.length < 24 ? _isValidUTF8(buf) : isUtf8(buf);
+      };
+    } else if (!process.env.WS_NO_UTF_8_VALIDATE) {
+      try {
+        const isValidUTF8 = require("utf-8-validate");
+        module2.exports.isValidUTF8 = function(buf) {
+          return buf.length < 32 ? _isValidUTF8(buf) : isValidUTF8(buf);
+        };
+      } catch (e) {
+      }
+    }
+  }
+});
+
+// ../../server/node_modules/ws/lib/receiver.js
+var require_receiver = __commonJS({
+  "../../server/node_modules/ws/lib/receiver.js"(exports2, module2) {
+    "use strict";
+    var { Writable } = require("stream");
+    var PerMessageDeflate2 = require_permessage_deflate();
+    var {
+      BINARY_TYPES,
+      EMPTY_BUFFER,
+      kStatusCode,
+      kWebSocket
+    } = require_constants4();
+    var { concat, toArrayBuffer, unmask } = require_buffer_util();
+    var { isValidStatusCode, isValidUTF8 } = require_validation();
+    var FastBuffer = Buffer[Symbol.species];
+    var GET_INFO = 0;
+    var GET_PAYLOAD_LENGTH_16 = 1;
+    var GET_PAYLOAD_LENGTH_64 = 2;
+    var GET_MASK = 3;
+    var GET_DATA = 4;
+    var INFLATING = 5;
+    var DEFER_EVENT = 6;
+    var Receiver2 = class extends Writable {
+      /**
+       * Creates a Receiver instance.
+       *
+       * @param {Object} [options] Options object
+       * @param {Boolean} [options.allowSynchronousEvents=true] Specifies whether
+       *     any of the `'message'`, `'ping'`, and `'pong'` events can be emitted
+       *     multiple times in the same tick
+       * @param {String} [options.binaryType=nodebuffer] The type for binary data
+       * @param {Object} [options.extensions] An object containing the negotiated
+       *     extensions
+       * @param {Boolean} [options.isServer=false] Specifies whether to operate in
+       *     client or server mode
+       * @param {Number} [options.maxBufferedChunks=0] The maximum number of
+       *     buffered data chunks
+       * @param {Number} [options.maxFragments=0] The maximum number of message
+       *     fragments
+       * @param {Number} [options.maxPayload=0] The maximum allowed message length
+       * @param {Boolean} [options.skipUTF8Validation=false] Specifies whether or
+       *     not to skip UTF-8 validation for text and close messages
+       */
+      constructor(options = {}) {
+        super();
+        this._allowSynchronousEvents = options.allowSynchronousEvents !== void 0 ? options.allowSynchronousEvents : true;
+        this._binaryType = options.binaryType || BINARY_TYPES[0];
+        this._extensions = options.extensions || {};
+        this._isServer = !!options.isServer;
+        this._maxBufferedChunks = options.maxBufferedChunks | 0;
+        this._maxFragments = options.maxFragments | 0;
+        this._maxPayload = options.maxPayload | 0;
+        this._skipUTF8Validation = !!options.skipUTF8Validation;
+        this[kWebSocket] = void 0;
+        this._bufferedBytes = 0;
+        this._buffers = [];
+        this._compressed = false;
+        this._payloadLength = 0;
+        this._mask = void 0;
+        this._fragmented = 0;
+        this._masked = false;
+        this._fin = false;
+        this._opcode = 0;
+        this._totalPayloadLength = 0;
+        this._messageLength = 0;
+        this._numFragments = 0;
+        this._fragments = [];
+        this._errored = false;
+        this._loop = false;
+        this._state = GET_INFO;
+      }
+      /**
+       * Implements `Writable.prototype._write()`.
+       *
+       * @param {Buffer} chunk The chunk of data to write
+       * @param {String} encoding The character encoding of `chunk`
+       * @param {Function} cb Callback
+       * @private
+       */
+      _write(chunk, encoding, cb) {
+        if (this._opcode === 8 && this._state == GET_INFO) return cb();
+        if (this._maxBufferedChunks > 0 && this._buffers.length >= this._maxBufferedChunks) {
+          cb(
+            this.createError(
+              RangeError,
+              "Too many buffered chunks",
+              false,
+              1008,
+              "WS_ERR_TOO_MANY_BUFFERED_PARTS"
+            )
+          );
+          return;
+        }
+        this._bufferedBytes += chunk.length;
+        this._buffers.push(chunk);
+        this.startLoop(cb);
+      }
+      /**
+       * Consumes `n` bytes from the buffered data.
+       *
+       * @param {Number} n The number of bytes to consume
+       * @return {Buffer} The consumed bytes
+       * @private
+       */
+      consume(n) {
+        this._bufferedBytes -= n;
+        if (n === this._buffers[0].length) return this._buffers.shift();
+        if (n < this._buffers[0].length) {
+          const buf = this._buffers[0];
+          this._buffers[0] = new FastBuffer(
+            buf.buffer,
+            buf.byteOffset + n,
+            buf.length - n
+          );
+          return new FastBuffer(buf.buffer, buf.byteOffset, n);
+        }
+        const dst = Buffer.allocUnsafe(n);
+        do {
+          const buf = this._buffers[0];
+          const offset = dst.length - n;
+          if (n >= buf.length) {
+            dst.set(this._buffers.shift(), offset);
+          } else {
+            dst.set(new Uint8Array(buf.buffer, buf.byteOffset, n), offset);
+            this._buffers[0] = new FastBuffer(
+              buf.buffer,
+              buf.byteOffset + n,
+              buf.length - n
+            );
+          }
+          n -= buf.length;
+        } while (n > 0);
+        return dst;
+      }
+      /**
+       * Starts the parsing loop.
+       *
+       * @param {Function} cb Callback
+       * @private
+       */
+      startLoop(cb) {
+        this._loop = true;
+        do {
+          switch (this._state) {
+            case GET_INFO:
+              this.getInfo(cb);
+              break;
+            case GET_PAYLOAD_LENGTH_16:
+              this.getPayloadLength16(cb);
+              break;
+            case GET_PAYLOAD_LENGTH_64:
+              this.getPayloadLength64(cb);
+              break;
+            case GET_MASK:
+              this.getMask();
+              break;
+            case GET_DATA:
+              this.getData(cb);
+              break;
+            case INFLATING:
+            case DEFER_EVENT:
+              this._loop = false;
+              return;
+          }
+        } while (this._loop);
+        if (!this._errored) cb();
+      }
+      /**
+       * Reads the first two bytes of a frame.
+       *
+       * @param {Function} cb Callback
+       * @private
+       */
+      getInfo(cb) {
+        if (this._bufferedBytes < 2) {
+          this._loop = false;
+          return;
+        }
+        const buf = this.consume(2);
+        if ((buf[0] & 48) !== 0) {
+          const error = this.createError(
+            RangeError,
+            "RSV2 and RSV3 must be clear",
+            true,
+            1002,
+            "WS_ERR_UNEXPECTED_RSV_2_3"
+          );
+          cb(error);
+          return;
+        }
+        const compressed = (buf[0] & 64) === 64;
+        if (compressed && !this._extensions[PerMessageDeflate2.extensionName]) {
+          const error = this.createError(
+            RangeError,
+            "RSV1 must be clear",
+            true,
+            1002,
+            "WS_ERR_UNEXPECTED_RSV_1"
+          );
+          cb(error);
+          return;
+        }
+        this._fin = (buf[0] & 128) === 128;
+        this._opcode = buf[0] & 15;
+        this._payloadLength = buf[1] & 127;
+        if (this._opcode === 0) {
+          if (compressed) {
+            const error = this.createError(
+              RangeError,
+              "RSV1 must be clear",
+              true,
+              1002,
+              "WS_ERR_UNEXPECTED_RSV_1"
+            );
+            cb(error);
+            return;
+          }
+          if (!this._fragmented) {
+            const error = this.createError(
+              RangeError,
+              "invalid opcode 0",
+              true,
+              1002,
+              "WS_ERR_INVALID_OPCODE"
+            );
+            cb(error);
+            return;
+          }
+          this._opcode = this._fragmented;
+        } else if (this._opcode === 1 || this._opcode === 2) {
+          if (this._fragmented) {
+            const error = this.createError(
+              RangeError,
+              `invalid opcode ${this._opcode}`,
+              true,
+              1002,
+              "WS_ERR_INVALID_OPCODE"
+            );
+            cb(error);
+            return;
+          }
+          this._compressed = compressed;
+        } else if (this._opcode > 7 && this._opcode < 11) {
+          if (!this._fin) {
+            const error = this.createError(
+              RangeError,
+              "FIN must be set",
+              true,
+              1002,
+              "WS_ERR_EXPECTED_FIN"
+            );
+            cb(error);
+            return;
+          }
+          if (compressed) {
+            const error = this.createError(
+              RangeError,
+              "RSV1 must be clear",
+              true,
+              1002,
+              "WS_ERR_UNEXPECTED_RSV_1"
+            );
+            cb(error);
+            return;
+          }
+          if (this._payloadLength > 125 || this._opcode === 8 && this._payloadLength === 1) {
+            const error = this.createError(
+              RangeError,
+              `invalid payload length ${this._payloadLength}`,
+              true,
+              1002,
+              "WS_ERR_INVALID_CONTROL_PAYLOAD_LENGTH"
+            );
+            cb(error);
+            return;
+          }
+        } else {
+          const error = this.createError(
+            RangeError,
+            `invalid opcode ${this._opcode}`,
+            true,
+            1002,
+            "WS_ERR_INVALID_OPCODE"
+          );
+          cb(error);
+          return;
+        }
+        if (!this._fin && !this._fragmented) this._fragmented = this._opcode;
+        this._masked = (buf[1] & 128) === 128;
+        if (this._isServer) {
+          if (!this._masked) {
+            const error = this.createError(
+              RangeError,
+              "MASK must be set",
+              true,
+              1002,
+              "WS_ERR_EXPECTED_MASK"
+            );
+            cb(error);
+            return;
+          }
+        } else if (this._masked) {
+          const error = this.createError(
+            RangeError,
+            "MASK must be clear",
+            true,
+            1002,
+            "WS_ERR_UNEXPECTED_MASK"
+          );
+          cb(error);
+          return;
+        }
+        if (this._payloadLength === 126) this._state = GET_PAYLOAD_LENGTH_16;
+        else if (this._payloadLength === 127) this._state = GET_PAYLOAD_LENGTH_64;
+        else this.haveLength(cb);
+      }
+      /**
+       * Gets extended payload length (7+16).
+       *
+       * @param {Function} cb Callback
+       * @private
+       */
+      getPayloadLength16(cb) {
+        if (this._bufferedBytes < 2) {
+          this._loop = false;
+          return;
+        }
+        this._payloadLength = this.consume(2).readUInt16BE(0);
+        this.haveLength(cb);
+      }
+      /**
+       * Gets extended payload length (7+64).
+       *
+       * @param {Function} cb Callback
+       * @private
+       */
+      getPayloadLength64(cb) {
+        if (this._bufferedBytes < 8) {
+          this._loop = false;
+          return;
+        }
+        const buf = this.consume(8);
+        const num4 = buf.readUInt32BE(0);
+        if (num4 > Math.pow(2, 53 - 32) - 1) {
+          const error = this.createError(
+            RangeError,
+            "Unsupported WebSocket frame: payload length > 2^53 - 1",
+            false,
+            1009,
+            "WS_ERR_UNSUPPORTED_DATA_PAYLOAD_LENGTH"
+          );
+          cb(error);
+          return;
+        }
+        this._payloadLength = num4 * Math.pow(2, 32) + buf.readUInt32BE(4);
+        this.haveLength(cb);
+      }
+      /**
+       * Payload length has been read.
+       *
+       * @param {Function} cb Callback
+       * @private
+       */
+      haveLength(cb) {
+        if (this._payloadLength && this._opcode < 8) {
+          this._totalPayloadLength += this._payloadLength;
+          if (this._totalPayloadLength > this._maxPayload && this._maxPayload > 0) {
+            const error = this.createError(
+              RangeError,
+              "Max payload size exceeded",
+              false,
+              1009,
+              "WS_ERR_UNSUPPORTED_MESSAGE_LENGTH"
+            );
+            cb(error);
+            return;
+          }
+        }
+        if (this._masked) this._state = GET_MASK;
+        else this._state = GET_DATA;
+      }
+      /**
+       * Reads mask bytes.
+       *
+       * @private
+       */
+      getMask() {
+        if (this._bufferedBytes < 4) {
+          this._loop = false;
+          return;
+        }
+        this._mask = this.consume(4);
+        this._state = GET_DATA;
+      }
+      /**
+       * Reads data bytes.
+       *
+       * @param {Function} cb Callback
+       * @private
+       */
+      getData(cb) {
+        let data = EMPTY_BUFFER;
+        if (this._payloadLength) {
+          if (this._bufferedBytes < this._payloadLength) {
+            this._loop = false;
+            return;
+          }
+          data = this.consume(this._payloadLength);
+          if (this._masked && (this._mask[0] | this._mask[1] | this._mask[2] | this._mask[3]) !== 0) {
+            unmask(data, this._mask);
+          }
+        }
+        if (this._opcode > 7) {
+          this.controlMessage(data, cb);
+          return;
+        }
+        if (this._maxFragments > 0 && ++this._numFragments > this._maxFragments) {
+          const error = this.createError(
+            RangeError,
+            "Too many message fragments",
+            false,
+            1008,
+            "WS_ERR_TOO_MANY_BUFFERED_PARTS"
+          );
+          cb(error);
+          return;
+        }
+        if (this._compressed) {
+          this._state = INFLATING;
+          this.decompress(data, cb);
+          return;
+        }
+        if (data.length) {
+          this._messageLength = this._totalPayloadLength;
+          this._fragments.push(data);
+        }
+        this.dataMessage(cb);
+      }
+      /**
+       * Decompresses data.
+       *
+       * @param {Buffer} data Compressed data
+       * @param {Function} cb Callback
+       * @private
+       */
+      decompress(data, cb) {
+        const perMessageDeflate = this._extensions[PerMessageDeflate2.extensionName];
+        perMessageDeflate.decompress(data, this._fin, (err, buf) => {
+          if (err) return cb(err);
+          if (buf.length) {
+            this._messageLength += buf.length;
+            if (this._messageLength > this._maxPayload && this._maxPayload > 0) {
+              const error = this.createError(
+                RangeError,
+                "Max payload size exceeded",
+                false,
+                1009,
+                "WS_ERR_UNSUPPORTED_MESSAGE_LENGTH"
+              );
+              cb(error);
+              return;
+            }
+            this._fragments.push(buf);
+          }
+          this.dataMessage(cb);
+          if (this._state === GET_INFO) this.startLoop(cb);
+        });
+      }
+      /**
+       * Handles a data message.
+       *
+       * @param {Function} cb Callback
+       * @private
+       */
+      dataMessage(cb) {
+        if (!this._fin) {
+          this._state = GET_INFO;
+          return;
+        }
+        const messageLength = this._messageLength;
+        const fragments = this._fragments;
+        this._totalPayloadLength = 0;
+        this._messageLength = 0;
+        this._fragmented = 0;
+        this._numFragments = 0;
+        this._fragments = [];
+        if (this._opcode === 2) {
+          let data;
+          if (this._binaryType === "nodebuffer") {
+            data = concat(fragments, messageLength);
+          } else if (this._binaryType === "arraybuffer") {
+            data = toArrayBuffer(concat(fragments, messageLength));
+          } else if (this._binaryType === "blob") {
+            data = new Blob(fragments);
+          } else {
+            data = fragments;
+          }
+          if (this._allowSynchronousEvents) {
+            this.emit("message", data, true);
+            this._state = GET_INFO;
+          } else {
+            this._state = DEFER_EVENT;
+            setImmediate(() => {
+              this.emit("message", data, true);
+              this._state = GET_INFO;
+              this.startLoop(cb);
+            });
+          }
+        } else {
+          const buf = concat(fragments, messageLength);
+          if (!this._skipUTF8Validation && !isValidUTF8(buf)) {
+            const error = this.createError(
+              Error,
+              "invalid UTF-8 sequence",
+              true,
+              1007,
+              "WS_ERR_INVALID_UTF8"
+            );
+            cb(error);
+            return;
+          }
+          if (this._state === INFLATING || this._allowSynchronousEvents) {
+            this.emit("message", buf, false);
+            this._state = GET_INFO;
+          } else {
+            this._state = DEFER_EVENT;
+            setImmediate(() => {
+              this.emit("message", buf, false);
+              this._state = GET_INFO;
+              this.startLoop(cb);
+            });
+          }
+        }
+      }
+      /**
+       * Handles a control message.
+       *
+       * @param {Buffer} data Data to handle
+       * @return {(Error|RangeError|undefined)} A possible error
+       * @private
+       */
+      controlMessage(data, cb) {
+        if (this._opcode === 8) {
+          if (data.length === 0) {
+            this._loop = false;
+            this.emit("conclude", 1005, EMPTY_BUFFER);
+            this.end();
+          } else {
+            const code = data.readUInt16BE(0);
+            if (!isValidStatusCode(code)) {
+              const error = this.createError(
+                RangeError,
+                `invalid status code ${code}`,
+                true,
+                1002,
+                "WS_ERR_INVALID_CLOSE_CODE"
+              );
+              cb(error);
+              return;
+            }
+            const buf = new FastBuffer(
+              data.buffer,
+              data.byteOffset + 2,
+              data.length - 2
+            );
+            if (!this._skipUTF8Validation && !isValidUTF8(buf)) {
+              const error = this.createError(
+                Error,
+                "invalid UTF-8 sequence",
+                true,
+                1007,
+                "WS_ERR_INVALID_UTF8"
+              );
+              cb(error);
+              return;
+            }
+            this._loop = false;
+            this.emit("conclude", code, buf);
+            this.end();
+          }
+          this._state = GET_INFO;
+          return;
+        }
+        if (this._allowSynchronousEvents) {
+          this.emit(this._opcode === 9 ? "ping" : "pong", data);
+          this._state = GET_INFO;
+        } else {
+          this._state = DEFER_EVENT;
+          setImmediate(() => {
+            this.emit(this._opcode === 9 ? "ping" : "pong", data);
+            this._state = GET_INFO;
+            this.startLoop(cb);
+          });
+        }
+      }
+      /**
+       * Builds an error object.
+       *
+       * @param {function(new:Error|RangeError)} ErrorCtor The error constructor
+       * @param {String} message The error message
+       * @param {Boolean} prefix Specifies whether or not to add a default prefix to
+       *     `message`
+       * @param {Number} statusCode The status code
+       * @param {String} errorCode The exposed error code
+       * @return {(Error|RangeError)} The error
+       * @private
+       */
+      createError(ErrorCtor, message, prefix, statusCode, errorCode) {
+        this._loop = false;
+        this._errored = true;
+        const err = new ErrorCtor(
+          prefix ? `Invalid WebSocket frame: ${message}` : message
+        );
+        Error.captureStackTrace(err, this.createError);
+        err.code = errorCode;
+        err[kStatusCode] = statusCode;
+        return err;
+      }
+    };
+    module2.exports = Receiver2;
+  }
+});
+
+// ../../server/node_modules/ws/lib/sender.js
+var require_sender = __commonJS({
+  "../../server/node_modules/ws/lib/sender.js"(exports2, module2) {
+    "use strict";
+    var { Duplex } = require("stream");
+    var { randomFillSync } = require("crypto");
+    var {
+      types: { isUint8Array }
+    } = require("util");
+    var PerMessageDeflate2 = require_permessage_deflate();
+    var { EMPTY_BUFFER, kWebSocket, NOOP } = require_constants4();
+    var { isBlob, isValidStatusCode } = require_validation();
+    var { mask: applyMask, toBuffer } = require_buffer_util();
+    var kByteLength = Symbol("kByteLength");
+    var maskBuffer = Buffer.alloc(4);
+    var RANDOM_POOL_SIZE = 8 * 1024;
+    var randomPool;
+    var randomPoolPointer = RANDOM_POOL_SIZE;
+    var DEFAULT = 0;
+    var DEFLATING = 1;
+    var GET_BLOB_DATA = 2;
+    var Sender2 = class _Sender {
+      /**
+       * Creates a Sender instance.
+       *
+       * @param {Duplex} socket The connection socket
+       * @param {Object} [extensions] An object containing the negotiated extensions
+       * @param {Function} [generateMask] The function used to generate the masking
+       *     key
+       */
+      constructor(socket, extensions, generateMask) {
+        this._extensions = extensions || {};
+        if (generateMask) {
+          this._generateMask = generateMask;
+          this._maskBuffer = Buffer.alloc(4);
+        }
+        this._socket = socket;
+        this._firstFragment = true;
+        this._compress = false;
+        this._bufferedBytes = 0;
+        this._queue = [];
+        this._state = DEFAULT;
+        this.onerror = NOOP;
+        this[kWebSocket] = void 0;
+      }
+      /**
+       * Frames a piece of data according to the HyBi WebSocket protocol.
+       *
+       * @param {(Buffer|String)} data The data to frame
+       * @param {Object} options Options object
+       * @param {Boolean} [options.fin=false] Specifies whether or not to set the
+       *     FIN bit
+       * @param {Function} [options.generateMask] The function used to generate the
+       *     masking key
+       * @param {Boolean} [options.mask=false] Specifies whether or not to mask
+       *     `data`
+       * @param {Buffer} [options.maskBuffer] The buffer used to store the masking
+       *     key
+       * @param {Number} options.opcode The opcode
+       * @param {Boolean} [options.readOnly=false] Specifies whether `data` can be
+       *     modified
+       * @param {Boolean} [options.rsv1=false] Specifies whether or not to set the
+       *     RSV1 bit
+       * @return {(Buffer|String)[]} The framed data
+       * @public
+       */
+      static frame(data, options) {
+        let mask;
+        let merge = false;
+        let offset = 2;
+        let skipMasking = false;
+        if (options.mask) {
+          mask = options.maskBuffer || maskBuffer;
+          if (options.generateMask) {
+            options.generateMask(mask);
+          } else {
+            if (randomPoolPointer === RANDOM_POOL_SIZE) {
+              if (randomPool === void 0) {
+                randomPool = Buffer.alloc(RANDOM_POOL_SIZE);
+              }
+              randomFillSync(randomPool, 0, RANDOM_POOL_SIZE);
+              randomPoolPointer = 0;
+            }
+            mask[0] = randomPool[randomPoolPointer++];
+            mask[1] = randomPool[randomPoolPointer++];
+            mask[2] = randomPool[randomPoolPointer++];
+            mask[3] = randomPool[randomPoolPointer++];
+          }
+          skipMasking = (mask[0] | mask[1] | mask[2] | mask[3]) === 0;
+          offset = 6;
+        }
+        let dataLength;
+        if (typeof data === "string") {
+          if ((!options.mask || skipMasking) && options[kByteLength] !== void 0) {
+            dataLength = options[kByteLength];
+          } else {
+            data = Buffer.from(data);
+            dataLength = data.length;
+          }
+        } else {
+          dataLength = data.length;
+          merge = options.mask && options.readOnly && !skipMasking;
+        }
+        let payloadLength = dataLength;
+        if (dataLength >= 65536) {
+          offset += 8;
+          payloadLength = 127;
+        } else if (dataLength > 125) {
+          offset += 2;
+          payloadLength = 126;
+        }
+        const target = Buffer.allocUnsafe(merge ? dataLength + offset : offset);
+        target[0] = options.fin ? options.opcode | 128 : options.opcode;
+        if (options.rsv1) target[0] |= 64;
+        target[1] = payloadLength;
+        if (payloadLength === 126) {
+          target.writeUInt16BE(dataLength, 2);
+        } else if (payloadLength === 127) {
+          target[2] = target[3] = 0;
+          target.writeUIntBE(dataLength, 4, 6);
+        }
+        if (!options.mask) return [target, data];
+        target[1] |= 128;
+        target[offset - 4] = mask[0];
+        target[offset - 3] = mask[1];
+        target[offset - 2] = mask[2];
+        target[offset - 1] = mask[3];
+        if (skipMasking) return [target, data];
+        if (merge) {
+          applyMask(data, mask, target, offset, dataLength);
+          return [target];
+        }
+        applyMask(data, mask, data, 0, dataLength);
+        return [target, data];
+      }
+      /**
+       * Sends a close message to the other peer.
+       *
+       * @param {Number} [code] The status code component of the body
+       * @param {(String|Buffer)} [data] The message component of the body
+       * @param {Boolean} [mask=false] Specifies whether or not to mask the message
+       * @param {Function} [cb] Callback
+       * @public
+       */
+      close(code, data, mask, cb) {
+        let buf;
+        if (code === void 0) {
+          buf = EMPTY_BUFFER;
+        } else if (typeof code !== "number" || !isValidStatusCode(code)) {
+          throw new TypeError("First argument must be a valid error code number");
+        } else if (data === void 0 || !data.length) {
+          buf = Buffer.allocUnsafe(2);
+          buf.writeUInt16BE(code, 0);
+        } else {
+          const length = Buffer.byteLength(data);
+          if (length > 123) {
+            throw new RangeError("The message must not be greater than 123 bytes");
+          }
+          buf = Buffer.allocUnsafe(2 + length);
+          buf.writeUInt16BE(code, 0);
+          if (typeof data === "string") {
+            buf.write(data, 2);
+          } else if (isUint8Array(data)) {
+            buf.set(data, 2);
+          } else {
+            throw new TypeError("Second argument must be a string or a Uint8Array");
+          }
+        }
+        const options = {
+          [kByteLength]: buf.length,
+          fin: true,
+          generateMask: this._generateMask,
+          mask,
+          maskBuffer: this._maskBuffer,
+          opcode: 8,
+          readOnly: false,
+          rsv1: false
+        };
+        if (this._state !== DEFAULT) {
+          this.enqueue([this.dispatch, buf, false, options, cb]);
+        } else {
+          this.sendFrame(_Sender.frame(buf, options), cb);
+        }
+      }
+      /**
+       * Sends a ping message to the other peer.
+       *
+       * @param {*} data The message to send
+       * @param {Boolean} [mask=false] Specifies whether or not to mask `data`
+       * @param {Function} [cb] Callback
+       * @public
+       */
+      ping(data, mask, cb) {
+        let byteLength;
+        let readOnly;
+        if (typeof data === "string") {
+          byteLength = Buffer.byteLength(data);
+          readOnly = false;
+        } else if (isBlob(data)) {
+          byteLength = data.size;
+          readOnly = false;
+        } else {
+          data = toBuffer(data);
+          byteLength = data.length;
+          readOnly = toBuffer.readOnly;
+        }
+        if (byteLength > 125) {
+          throw new RangeError("The data size must not be greater than 125 bytes");
+        }
+        const options = {
+          [kByteLength]: byteLength,
+          fin: true,
+          generateMask: this._generateMask,
+          mask,
+          maskBuffer: this._maskBuffer,
+          opcode: 9,
+          readOnly,
+          rsv1: false
+        };
+        if (isBlob(data)) {
+          if (this._state !== DEFAULT) {
+            this.enqueue([this.getBlobData, data, false, options, cb]);
+          } else {
+            this.getBlobData(data, false, options, cb);
+          }
+        } else if (this._state !== DEFAULT) {
+          this.enqueue([this.dispatch, data, false, options, cb]);
+        } else {
+          this.sendFrame(_Sender.frame(data, options), cb);
+        }
+      }
+      /**
+       * Sends a pong message to the other peer.
+       *
+       * @param {*} data The message to send
+       * @param {Boolean} [mask=false] Specifies whether or not to mask `data`
+       * @param {Function} [cb] Callback
+       * @public
+       */
+      pong(data, mask, cb) {
+        let byteLength;
+        let readOnly;
+        if (typeof data === "string") {
+          byteLength = Buffer.byteLength(data);
+          readOnly = false;
+        } else if (isBlob(data)) {
+          byteLength = data.size;
+          readOnly = false;
+        } else {
+          data = toBuffer(data);
+          byteLength = data.length;
+          readOnly = toBuffer.readOnly;
+        }
+        if (byteLength > 125) {
+          throw new RangeError("The data size must not be greater than 125 bytes");
+        }
+        const options = {
+          [kByteLength]: byteLength,
+          fin: true,
+          generateMask: this._generateMask,
+          mask,
+          maskBuffer: this._maskBuffer,
+          opcode: 10,
+          readOnly,
+          rsv1: false
+        };
+        if (isBlob(data)) {
+          if (this._state !== DEFAULT) {
+            this.enqueue([this.getBlobData, data, false, options, cb]);
+          } else {
+            this.getBlobData(data, false, options, cb);
+          }
+        } else if (this._state !== DEFAULT) {
+          this.enqueue([this.dispatch, data, false, options, cb]);
+        } else {
+          this.sendFrame(_Sender.frame(data, options), cb);
+        }
+      }
+      /**
+       * Sends a data message to the other peer.
+       *
+       * @param {*} data The message to send
+       * @param {Object} options Options object
+       * @param {Boolean} [options.binary=false] Specifies whether `data` is binary
+       *     or text
+       * @param {Boolean} [options.compress=false] Specifies whether or not to
+       *     compress `data`
+       * @param {Boolean} [options.fin=false] Specifies whether the fragment is the
+       *     last one
+       * @param {Boolean} [options.mask=false] Specifies whether or not to mask
+       *     `data`
+       * @param {Function} [cb] Callback
+       * @public
+       */
+      send(data, options, cb) {
+        const perMessageDeflate = this._extensions[PerMessageDeflate2.extensionName];
+        let opcode = options.binary ? 2 : 1;
+        let rsv1 = options.compress;
+        let byteLength;
+        let readOnly;
+        if (typeof data === "string") {
+          byteLength = Buffer.byteLength(data);
+          readOnly = false;
+        } else if (isBlob(data)) {
+          byteLength = data.size;
+          readOnly = false;
+        } else {
+          data = toBuffer(data);
+          byteLength = data.length;
+          readOnly = toBuffer.readOnly;
+        }
+        if (this._firstFragment) {
+          this._firstFragment = false;
+          if (rsv1 && perMessageDeflate && perMessageDeflate.params[perMessageDeflate._isServer ? "server_no_context_takeover" : "client_no_context_takeover"]) {
+            rsv1 = byteLength >= perMessageDeflate._threshold;
+          }
+          this._compress = rsv1;
+        } else {
+          rsv1 = false;
+          opcode = 0;
+        }
+        if (options.fin) this._firstFragment = true;
+        const opts = {
+          [kByteLength]: byteLength,
+          fin: options.fin,
+          generateMask: this._generateMask,
+          mask: options.mask,
+          maskBuffer: this._maskBuffer,
+          opcode,
+          readOnly,
+          rsv1
+        };
+        if (isBlob(data)) {
+          if (this._state !== DEFAULT) {
+            this.enqueue([this.getBlobData, data, this._compress, opts, cb]);
+          } else {
+            this.getBlobData(data, this._compress, opts, cb);
+          }
+        } else if (this._state !== DEFAULT) {
+          this.enqueue([this.dispatch, data, this._compress, opts, cb]);
+        } else {
+          this.dispatch(data, this._compress, opts, cb);
+        }
+      }
+      /**
+       * Gets the contents of a blob as binary data.
+       *
+       * @param {Blob} blob The blob
+       * @param {Boolean} [compress=false] Specifies whether or not to compress
+       *     the data
+       * @param {Object} options Options object
+       * @param {Boolean} [options.fin=false] Specifies whether or not to set the
+       *     FIN bit
+       * @param {Function} [options.generateMask] The function used to generate the
+       *     masking key
+       * @param {Boolean} [options.mask=false] Specifies whether or not to mask
+       *     `data`
+       * @param {Buffer} [options.maskBuffer] The buffer used to store the masking
+       *     key
+       * @param {Number} options.opcode The opcode
+       * @param {Boolean} [options.readOnly=false] Specifies whether `data` can be
+       *     modified
+       * @param {Boolean} [options.rsv1=false] Specifies whether or not to set the
+       *     RSV1 bit
+       * @param {Function} [cb] Callback
+       * @private
+       */
+      getBlobData(blob, compress, options, cb) {
+        this._bufferedBytes += options[kByteLength];
+        this._state = GET_BLOB_DATA;
+        blob.arrayBuffer().then((arrayBuffer) => {
+          if (this._socket.destroyed) {
+            const err = new Error(
+              "The socket was closed while the blob was being read"
+            );
+            process.nextTick(callCallbacks, this, err, cb);
+            return;
+          }
+          this._bufferedBytes -= options[kByteLength];
+          const data = toBuffer(arrayBuffer);
+          if (!compress) {
+            this._state = DEFAULT;
+            this.sendFrame(_Sender.frame(data, options), cb);
+            this.dequeue();
+          } else {
+            this.dispatch(data, compress, options, cb);
+          }
+        }).catch((err) => {
+          process.nextTick(onError, this, err, cb);
+        });
+      }
+      /**
+       * Dispatches a message.
+       *
+       * @param {(Buffer|String)} data The message to send
+       * @param {Boolean} [compress=false] Specifies whether or not to compress
+       *     `data`
+       * @param {Object} options Options object
+       * @param {Boolean} [options.fin=false] Specifies whether or not to set the
+       *     FIN bit
+       * @param {Function} [options.generateMask] The function used to generate the
+       *     masking key
+       * @param {Boolean} [options.mask=false] Specifies whether or not to mask
+       *     `data`
+       * @param {Buffer} [options.maskBuffer] The buffer used to store the masking
+       *     key
+       * @param {Number} options.opcode The opcode
+       * @param {Boolean} [options.readOnly=false] Specifies whether `data` can be
+       *     modified
+       * @param {Boolean} [options.rsv1=false] Specifies whether or not to set the
+       *     RSV1 bit
+       * @param {Function} [cb] Callback
+       * @private
+       */
+      dispatch(data, compress, options, cb) {
+        if (!compress) {
+          this.sendFrame(_Sender.frame(data, options), cb);
+          return;
+        }
+        const perMessageDeflate = this._extensions[PerMessageDeflate2.extensionName];
+        this._bufferedBytes += options[kByteLength];
+        this._state = DEFLATING;
+        perMessageDeflate.compress(data, options.fin, (_, buf) => {
+          if (this._socket.destroyed) {
+            const err = new Error(
+              "The socket was closed while data was being compressed"
+            );
+            callCallbacks(this, err, cb);
+            return;
+          }
+          this._bufferedBytes -= options[kByteLength];
+          this._state = DEFAULT;
+          options.readOnly = false;
+          this.sendFrame(_Sender.frame(buf, options), cb);
+          this.dequeue();
+        });
+      }
+      /**
+       * Executes queued send operations.
+       *
+       * @private
+       */
+      dequeue() {
+        while (this._state === DEFAULT && this._queue.length) {
+          const params = this._queue.shift();
+          this._bufferedBytes -= params[3][kByteLength];
+          Reflect.apply(params[0], this, params.slice(1));
+        }
+      }
+      /**
+       * Enqueues a send operation.
+       *
+       * @param {Array} params Send operation parameters.
+       * @private
+       */
+      enqueue(params) {
+        this._bufferedBytes += params[3][kByteLength];
+        this._queue.push(params);
+      }
+      /**
+       * Sends a frame.
+       *
+       * @param {(Buffer | String)[]} list The frame to send
+       * @param {Function} [cb] Callback
+       * @private
+       */
+      sendFrame(list, cb) {
+        if (list.length === 2) {
+          this._socket.cork();
+          this._socket.write(list[0]);
+          this._socket.write(list[1], cb);
+          this._socket.uncork();
+        } else {
+          this._socket.write(list[0], cb);
+        }
+      }
+    };
+    module2.exports = Sender2;
+    function callCallbacks(sender, err, cb) {
+      if (typeof cb === "function") cb(err);
+      for (let i = 0; i < sender._queue.length; i++) {
+        const params = sender._queue[i];
+        const callback = params[params.length - 1];
+        if (typeof callback === "function") callback(err);
+      }
+    }
+    function onError(sender, err, cb) {
+      callCallbacks(sender, err, cb);
+      sender.onerror(err);
+    }
+  }
+});
+
+// ../../server/node_modules/ws/lib/event-target.js
+var require_event_target = __commonJS({
+  "../../server/node_modules/ws/lib/event-target.js"(exports2, module2) {
+    "use strict";
+    var { kForOnEventAttribute, kListener } = require_constants4();
+    var kCode = Symbol("kCode");
+    var kData = Symbol("kData");
+    var kError = Symbol("kError");
+    var kMessage = Symbol("kMessage");
+    var kReason = Symbol("kReason");
+    var kTarget = Symbol("kTarget");
+    var kType = Symbol("kType");
+    var kWasClean = Symbol("kWasClean");
+    var Event = class {
+      /**
+       * Create a new `Event`.
+       *
+       * @param {String} type The name of the event
+       * @throws {TypeError} If the `type` argument is not specified
+       */
+      constructor(type) {
+        this[kTarget] = null;
+        this[kType] = type;
+      }
+      /**
+       * @type {*}
+       */
+      get target() {
+        return this[kTarget];
+      }
+      /**
+       * @type {String}
+       */
+      get type() {
+        return this[kType];
+      }
+    };
+    Object.defineProperty(Event.prototype, "target", { enumerable: true });
+    Object.defineProperty(Event.prototype, "type", { enumerable: true });
+    var CloseEvent = class extends Event {
+      /**
+       * Create a new `CloseEvent`.
+       *
+       * @param {String} type The name of the event
+       * @param {Object} [options] A dictionary object that allows for setting
+       *     attributes via object members of the same name
+       * @param {Number} [options.code=0] The status code explaining why the
+       *     connection was closed
+       * @param {String} [options.reason=''] A human-readable string explaining why
+       *     the connection was closed
+       * @param {Boolean} [options.wasClean=false] Indicates whether or not the
+       *     connection was cleanly closed
+       */
+      constructor(type, options = {}) {
+        super(type);
+        this[kCode] = options.code === void 0 ? 0 : options.code;
+        this[kReason] = options.reason === void 0 ? "" : options.reason;
+        this[kWasClean] = options.wasClean === void 0 ? false : options.wasClean;
+      }
+      /**
+       * @type {Number}
+       */
+      get code() {
+        return this[kCode];
+      }
+      /**
+       * @type {String}
+       */
+      get reason() {
+        return this[kReason];
+      }
+      /**
+       * @type {Boolean}
+       */
+      get wasClean() {
+        return this[kWasClean];
+      }
+    };
+    Object.defineProperty(CloseEvent.prototype, "code", { enumerable: true });
+    Object.defineProperty(CloseEvent.prototype, "reason", { enumerable: true });
+    Object.defineProperty(CloseEvent.prototype, "wasClean", { enumerable: true });
+    var ErrorEvent = class extends Event {
+      /**
+       * Create a new `ErrorEvent`.
+       *
+       * @param {String} type The name of the event
+       * @param {Object} [options] A dictionary object that allows for setting
+       *     attributes via object members of the same name
+       * @param {*} [options.error=null] The error that generated this event
+       * @param {String} [options.message=''] The error message
+       */
+      constructor(type, options = {}) {
+        super(type);
+        this[kError] = options.error === void 0 ? null : options.error;
+        this[kMessage] = options.message === void 0 ? "" : options.message;
+      }
+      /**
+       * @type {*}
+       */
+      get error() {
+        return this[kError];
+      }
+      /**
+       * @type {String}
+       */
+      get message() {
+        return this[kMessage];
+      }
+    };
+    Object.defineProperty(ErrorEvent.prototype, "error", { enumerable: true });
+    Object.defineProperty(ErrorEvent.prototype, "message", { enumerable: true });
+    var MessageEvent = class extends Event {
+      /**
+       * Create a new `MessageEvent`.
+       *
+       * @param {String} type The name of the event
+       * @param {Object} [options] A dictionary object that allows for setting
+       *     attributes via object members of the same name
+       * @param {*} [options.data=null] The message content
+       */
+      constructor(type, options = {}) {
+        super(type);
+        this[kData] = options.data === void 0 ? null : options.data;
+      }
+      /**
+       * @type {*}
+       */
+      get data() {
+        return this[kData];
+      }
+    };
+    Object.defineProperty(MessageEvent.prototype, "data", { enumerable: true });
+    var EventTarget = {
+      /**
+       * Register an event listener.
+       *
+       * @param {String} type A string representing the event type to listen for
+       * @param {(Function|Object)} handler The listener to add
+       * @param {Object} [options] An options object specifies characteristics about
+       *     the event listener
+       * @param {Boolean} [options.once=false] A `Boolean` indicating that the
+       *     listener should be invoked at most once after being added. If `true`,
+       *     the listener would be automatically removed when invoked.
+       * @public
+       */
+      addEventListener(type, handler, options = {}) {
+        for (const listener of this.listeners(type)) {
+          if (!options[kForOnEventAttribute] && listener[kListener] === handler && !listener[kForOnEventAttribute]) {
+            return;
+          }
+        }
+        let wrapper;
+        if (type === "message") {
+          wrapper = function onMessage(data, isBinary) {
+            const event = new MessageEvent("message", {
+              data: isBinary ? data : data.toString()
+            });
+            event[kTarget] = this;
+            callListener(handler, this, event);
+          };
+        } else if (type === "close") {
+          wrapper = function onClose(code, message) {
+            const event = new CloseEvent("close", {
+              code,
+              reason: message.toString(),
+              wasClean: this._closeFrameReceived && this._closeFrameSent
+            });
+            event[kTarget] = this;
+            callListener(handler, this, event);
+          };
+        } else if (type === "error") {
+          wrapper = function onError(error) {
+            const event = new ErrorEvent("error", {
+              error,
+              message: error.message
+            });
+            event[kTarget] = this;
+            callListener(handler, this, event);
+          };
+        } else if (type === "open") {
+          wrapper = function onOpen() {
+            const event = new Event("open");
+            event[kTarget] = this;
+            callListener(handler, this, event);
+          };
+        } else {
+          return;
+        }
+        wrapper[kForOnEventAttribute] = !!options[kForOnEventAttribute];
+        wrapper[kListener] = handler;
+        if (options.once) {
+          this.once(type, wrapper);
+        } else {
+          this.on(type, wrapper);
+        }
+      },
+      /**
+       * Remove an event listener.
+       *
+       * @param {String} type A string representing the event type to remove
+       * @param {(Function|Object)} handler The listener to remove
+       * @public
+       */
+      removeEventListener(type, handler) {
+        for (const listener of this.listeners(type)) {
+          if (listener[kListener] === handler && !listener[kForOnEventAttribute]) {
+            this.removeListener(type, listener);
+            break;
+          }
+        }
+      }
+    };
+    module2.exports = {
+      CloseEvent,
+      ErrorEvent,
+      Event,
+      EventTarget,
+      MessageEvent
+    };
+    function callListener(listener, thisArg, event) {
+      if (typeof listener === "object" && listener.handleEvent) {
+        listener.handleEvent.call(listener, event);
+      } else {
+        listener.call(thisArg, event);
+      }
+    }
+  }
+});
+
+// ../../server/node_modules/ws/lib/extension.js
+var require_extension = __commonJS({
+  "../../server/node_modules/ws/lib/extension.js"(exports2, module2) {
+    "use strict";
+    var { tokenChars } = require_validation();
+    function push(dest, name, elem) {
+      if (dest[name] === void 0) dest[name] = [elem];
+      else dest[name].push(elem);
+    }
+    function parse2(header) {
+      const offers = /* @__PURE__ */ Object.create(null);
+      let params = /* @__PURE__ */ Object.create(null);
+      let mustUnescape = false;
+      let isEscaping = false;
+      let inQuotes = false;
+      let extensionName;
+      let paramName;
+      let start2 = -1;
+      let code = -1;
+      let end = -1;
+      let i = 0;
+      for (; i < header.length; i++) {
+        code = header.charCodeAt(i);
+        if (extensionName === void 0) {
+          if (end === -1 && tokenChars[code] === 1) {
+            if (start2 === -1) start2 = i;
+          } else if (i !== 0 && (code === 32 || code === 9)) {
+            if (end === -1 && start2 !== -1) end = i;
+          } else if (code === 59 || code === 44) {
+            if (start2 === -1) {
+              throw new SyntaxError(`Unexpected character at index ${i}`);
+            }
+            if (end === -1) end = i;
+            const name = header.slice(start2, end);
+            if (code === 44) {
+              push(offers, name, params);
+              params = /* @__PURE__ */ Object.create(null);
+            } else {
+              extensionName = name;
+            }
+            start2 = end = -1;
+          } else {
+            throw new SyntaxError(`Unexpected character at index ${i}`);
+          }
+        } else if (paramName === void 0) {
+          if (end === -1 && tokenChars[code] === 1) {
+            if (start2 === -1) start2 = i;
+          } else if (code === 32 || code === 9) {
+            if (end === -1 && start2 !== -1) end = i;
+          } else if (code === 59 || code === 44) {
+            if (start2 === -1) {
+              throw new SyntaxError(`Unexpected character at index ${i}`);
+            }
+            if (end === -1) end = i;
+            push(params, header.slice(start2, end), true);
+            if (code === 44) {
+              push(offers, extensionName, params);
+              params = /* @__PURE__ */ Object.create(null);
+              extensionName = void 0;
+            }
+            start2 = end = -1;
+          } else if (code === 61 && start2 !== -1 && end === -1) {
+            paramName = header.slice(start2, i);
+            start2 = end = -1;
+          } else {
+            throw new SyntaxError(`Unexpected character at index ${i}`);
+          }
+        } else {
+          if (isEscaping) {
+            if (tokenChars[code] !== 1) {
+              throw new SyntaxError(`Unexpected character at index ${i}`);
+            }
+            if (start2 === -1) start2 = i;
+            else if (!mustUnescape) mustUnescape = true;
+            isEscaping = false;
+          } else if (inQuotes) {
+            if (tokenChars[code] === 1) {
+              if (start2 === -1) start2 = i;
+            } else if (code === 34 && start2 !== -1) {
+              inQuotes = false;
+              end = i;
+            } else if (code === 92) {
+              isEscaping = true;
+            } else {
+              throw new SyntaxError(`Unexpected character at index ${i}`);
+            }
+          } else if (code === 34 && header.charCodeAt(i - 1) === 61) {
+            inQuotes = true;
+          } else if (end === -1 && tokenChars[code] === 1) {
+            if (start2 === -1) start2 = i;
+          } else if (start2 !== -1 && (code === 32 || code === 9)) {
+            if (end === -1) end = i;
+          } else if (code === 59 || code === 44) {
+            if (start2 === -1) {
+              throw new SyntaxError(`Unexpected character at index ${i}`);
+            }
+            if (end === -1) end = i;
+            let value = header.slice(start2, end);
+            if (mustUnescape) {
+              value = value.replace(/\\/g, "");
+              mustUnescape = false;
+            }
+            push(params, paramName, value);
+            if (code === 44) {
+              push(offers, extensionName, params);
+              params = /* @__PURE__ */ Object.create(null);
+              extensionName = void 0;
+            }
+            paramName = void 0;
+            start2 = end = -1;
+          } else {
+            throw new SyntaxError(`Unexpected character at index ${i}`);
+          }
+        }
+      }
+      if (start2 === -1 || inQuotes || code === 32 || code === 9) {
+        throw new SyntaxError("Unexpected end of input");
+      }
+      if (end === -1) end = i;
+      const token = header.slice(start2, end);
+      if (extensionName === void 0) {
+        push(offers, token, params);
+      } else {
+        if (paramName === void 0) {
+          push(params, token, true);
+        } else if (mustUnescape) {
+          push(params, paramName, token.replace(/\\/g, ""));
+        } else {
+          push(params, paramName, token);
+        }
+        push(offers, extensionName, params);
+      }
+      return offers;
+    }
+    function format(extensions) {
+      return Object.keys(extensions).map((extension2) => {
+        let configurations = extensions[extension2];
+        if (!Array.isArray(configurations)) configurations = [configurations];
+        return configurations.map((params) => {
+          return [extension2].concat(
+            Object.keys(params).map((k) => {
+              let values = params[k];
+              if (!Array.isArray(values)) values = [values];
+              return values.map((v) => v === true ? k : `${k}=${v}`).join("; ");
+            })
+          ).join("; ");
+        }).join(", ");
+      }).join(", ");
+    }
+    module2.exports = { format, parse: parse2 };
+  }
+});
+
+// ../../server/node_modules/ws/lib/websocket.js
+var require_websocket = __commonJS({
+  "../../server/node_modules/ws/lib/websocket.js"(exports2, module2) {
+    "use strict";
+    var EventEmitter = require("events");
+    var https = require("https");
+    var http = require("http");
+    var net = require("net");
+    var tls = require("tls");
+    var { randomBytes, createHash: createHash2 } = require("crypto");
+    var { Duplex, Readable } = require("stream");
+    var { URL: URL3 } = require("url");
+    var PerMessageDeflate2 = require_permessage_deflate();
+    var Receiver2 = require_receiver();
+    var Sender2 = require_sender();
+    var { isBlob } = require_validation();
+    var {
+      BINARY_TYPES,
+      CLOSE_TIMEOUT,
+      EMPTY_BUFFER,
+      GUID,
+      kForOnEventAttribute,
+      kListener,
+      kStatusCode,
+      kWebSocket,
+      NOOP
+    } = require_constants4();
+    var {
+      EventTarget: { addEventListener, removeEventListener }
+    } = require_event_target();
+    var { format, parse: parse2 } = require_extension();
+    var { toBuffer } = require_buffer_util();
+    var kAborted = Symbol("kAborted");
+    var protocolVersions = [8, 13];
+    var readyStates = ["CONNECTING", "OPEN", "CLOSING", "CLOSED"];
+    var subprotocolRegex = /^[!#$%&'*+\-.0-9A-Z^_`|a-z~]+$/;
+    var WebSocket2 = class _WebSocket extends EventEmitter {
+      /**
+       * Create a new `WebSocket`.
+       *
+       * @param {(String|URL)} address The URL to which to connect
+       * @param {(String|String[])} [protocols] The subprotocols
+       * @param {Object} [options] Connection options
+       */
+      constructor(address, protocols, options) {
+        super();
+        this._binaryType = BINARY_TYPES[0];
+        this._closeCode = 1006;
+        this._closeFrameReceived = false;
+        this._closeFrameSent = false;
+        this._closeMessage = EMPTY_BUFFER;
+        this._closeTimer = null;
+        this._errorEmitted = false;
+        this._extensions = {};
+        this._paused = false;
+        this._protocol = "";
+        this._readyState = _WebSocket.CONNECTING;
+        this._receiver = null;
+        this._sender = null;
+        this._socket = null;
+        if (address !== null) {
+          this._bufferedAmount = 0;
+          this._isServer = false;
+          this._redirects = 0;
+          if (protocols === void 0) {
+            if (!options || options.protocols === void 0) {
+              protocols = [];
+            } else if (Array.isArray(options.protocols)) {
+              protocols = options.protocols;
+            } else {
+              protocols = [options.protocols];
+            }
+          } else if (!Array.isArray(protocols)) {
+            if (typeof protocols === "object" && protocols !== null) {
+              options = protocols;
+              if (options.protocols === void 0) {
+                protocols = [];
+              } else if (Array.isArray(options.protocols)) {
+                protocols = options.protocols;
+              } else {
+                protocols = [options.protocols];
+              }
+            } else {
+              protocols = [protocols];
+            }
+          }
+          initAsClient(this, address, protocols, options);
+        } else {
+          this._autoPong = options.autoPong;
+          this._closeTimeout = options.closeTimeout;
+          this._isServer = true;
+        }
+      }
+      /**
+       * For historical reasons, the custom "nodebuffer" type is used by the default
+       * instead of "blob".
+       *
+       * @type {String}
+       */
+      get binaryType() {
+        return this._binaryType;
+      }
+      set binaryType(type) {
+        if (!BINARY_TYPES.includes(type)) return;
+        this._binaryType = type;
+        if (this._receiver) this._receiver._binaryType = type;
+      }
+      /**
+       * @type {Number}
+       */
+      get bufferedAmount() {
+        if (!this._socket) return this._bufferedAmount;
+        return this._socket._writableState.length + this._sender._bufferedBytes;
+      }
+      /**
+       * @type {String}
+       */
+      get extensions() {
+        return Object.keys(this._extensions).join();
+      }
+      /**
+       * @type {Boolean}
+       */
+      get isPaused() {
+        return this._paused;
+      }
+      /**
+       * @type {Function}
+       */
+      /* istanbul ignore next */
+      get onclose() {
+        return null;
+      }
+      /**
+       * @type {Function}
+       */
+      /* istanbul ignore next */
+      get onerror() {
+        return null;
+      }
+      /**
+       * @type {Function}
+       */
+      /* istanbul ignore next */
+      get onopen() {
+        return null;
+      }
+      /**
+       * @type {Function}
+       */
+      /* istanbul ignore next */
+      get onmessage() {
+        return null;
+      }
+      /**
+       * @type {String}
+       */
+      get protocol() {
+        return this._protocol;
+      }
+      /**
+       * @type {Number}
+       */
+      get readyState() {
+        return this._readyState;
+      }
+      /**
+       * @type {String}
+       */
+      get url() {
+        return this._url;
+      }
+      /**
+       * Set up the socket and the internal resources.
+       *
+       * @param {Duplex} socket The network socket between the server and client
+       * @param {Buffer} head The first packet of the upgraded stream
+       * @param {Object} options Options object
+       * @param {Boolean} [options.allowSynchronousEvents=false] Specifies whether
+       *     any of the `'message'`, `'ping'`, and `'pong'` events can be emitted
+       *     multiple times in the same tick
+       * @param {Function} [options.generateMask] The function used to generate the
+       *     masking key
+       * @param {Number} [options.maxBufferedChunks=0] The maximum number of
+       *     buffered data chunks
+       * @param {Number} [options.maxFragments=0] The maximum number of message
+       *     fragments
+       * @param {Number} [options.maxPayload=0] The maximum allowed message size
+       * @param {Boolean} [options.skipUTF8Validation=false] Specifies whether or
+       *     not to skip UTF-8 validation for text and close messages
+       * @private
+       */
+      setSocket(socket, head, options) {
+        const receiver = new Receiver2({
+          allowSynchronousEvents: options.allowSynchronousEvents,
+          binaryType: this.binaryType,
+          extensions: this._extensions,
+          isServer: this._isServer,
+          maxBufferedChunks: options.maxBufferedChunks,
+          maxFragments: options.maxFragments,
+          maxPayload: options.maxPayload,
+          skipUTF8Validation: options.skipUTF8Validation
+        });
+        const sender = new Sender2(socket, this._extensions, options.generateMask);
+        this._receiver = receiver;
+        this._sender = sender;
+        this._socket = socket;
+        receiver[kWebSocket] = this;
+        sender[kWebSocket] = this;
+        socket[kWebSocket] = this;
+        receiver.on("conclude", receiverOnConclude);
+        receiver.on("drain", receiverOnDrain);
+        receiver.on("error", receiverOnError);
+        receiver.on("message", receiverOnMessage);
+        receiver.on("ping", receiverOnPing);
+        receiver.on("pong", receiverOnPong);
+        sender.onerror = senderOnError;
+        if (socket.setTimeout) socket.setTimeout(0);
+        if (socket.setNoDelay) socket.setNoDelay();
+        if (head.length > 0) socket.unshift(head);
+        socket.on("close", socketOnClose);
+        socket.on("data", socketOnData);
+        socket.on("end", socketOnEnd);
+        socket.on("error", socketOnError);
+        this._readyState = _WebSocket.OPEN;
+        this.emit("open");
+      }
+      /**
+       * Emit the `'close'` event.
+       *
+       * @private
+       */
+      emitClose() {
+        if (!this._socket) {
+          this._readyState = _WebSocket.CLOSED;
+          this.emit("close", this._closeCode, this._closeMessage);
+          return;
+        }
+        if (this._extensions[PerMessageDeflate2.extensionName]) {
+          this._extensions[PerMessageDeflate2.extensionName].cleanup();
+        }
+        this._receiver.removeAllListeners();
+        this._readyState = _WebSocket.CLOSED;
+        this.emit("close", this._closeCode, this._closeMessage);
+      }
+      /**
+       * Start a closing handshake.
+       *
+       *          +----------+   +-----------+   +----------+
+       *     - - -|ws.close()|-->|close frame|-->|ws.close()|- - -
+       *    |     +----------+   +-----------+   +----------+     |
+       *          +----------+   +-----------+         |
+       * CLOSING  |ws.close()|<--|close frame|<--+-----+       CLOSING
+       *          +----------+   +-----------+   |
+       *    |           |                        |   +---+        |
+       *                +------------------------+-->|fin| - - - -
+       *    |         +---+                      |   +---+
+       *     - - - - -|fin|<---------------------+
+       *              +---+
+       *
+       * @param {Number} [code] Status code explaining why the connection is closing
+       * @param {(String|Buffer)} [data] The reason why the connection is
+       *     closing
+       * @public
+       */
+      close(code, data) {
+        if (this.readyState === _WebSocket.CLOSED) return;
+        if (this.readyState === _WebSocket.CONNECTING) {
+          const msg = "WebSocket was closed before the connection was established";
+          abortHandshake(this, this._req, msg);
+          return;
+        }
+        if (this.readyState === _WebSocket.CLOSING) {
+          if (this._closeFrameSent && (this._closeFrameReceived || this._receiver._writableState.errorEmitted)) {
+            this._socket.end();
+          }
+          return;
+        }
+        this._sender.close(code, data, !this._isServer, (err) => {
+          if (err) return;
+          this._closeFrameSent = true;
+          if (this._closeFrameReceived || this._receiver._writableState.errorEmitted) {
+            this._socket.end();
+          }
+        });
+        this._readyState = _WebSocket.CLOSING;
+        setCloseTimer(this);
+      }
+      /**
+       * Pause the socket.
+       *
+       * @public
+       */
+      pause() {
+        if (this.readyState === _WebSocket.CONNECTING || this.readyState === _WebSocket.CLOSED) {
+          return;
+        }
+        this._paused = true;
+        this._socket.pause();
+      }
+      /**
+       * Send a ping.
+       *
+       * @param {*} [data] The data to send
+       * @param {Boolean} [mask] Indicates whether or not to mask `data`
+       * @param {Function} [cb] Callback which is executed when the ping is sent
+       * @public
+       */
+      ping(data, mask, cb) {
+        if (this.readyState === _WebSocket.CONNECTING) {
+          throw new Error("WebSocket is not open: readyState 0 (CONNECTING)");
+        }
+        if (typeof data === "function") {
+          cb = data;
+          data = mask = void 0;
+        } else if (typeof mask === "function") {
+          cb = mask;
+          mask = void 0;
+        }
+        if (typeof data === "number") data = data.toString();
+        if (this.readyState !== _WebSocket.OPEN) {
+          sendAfterClose(this, data, cb);
+          return;
+        }
+        if (mask === void 0) mask = !this._isServer;
+        this._sender.ping(data || EMPTY_BUFFER, mask, cb);
+      }
+      /**
+       * Send a pong.
+       *
+       * @param {*} [data] The data to send
+       * @param {Boolean} [mask] Indicates whether or not to mask `data`
+       * @param {Function} [cb] Callback which is executed when the pong is sent
+       * @public
+       */
+      pong(data, mask, cb) {
+        if (this.readyState === _WebSocket.CONNECTING) {
+          throw new Error("WebSocket is not open: readyState 0 (CONNECTING)");
+        }
+        if (typeof data === "function") {
+          cb = data;
+          data = mask = void 0;
+        } else if (typeof mask === "function") {
+          cb = mask;
+          mask = void 0;
+        }
+        if (typeof data === "number") data = data.toString();
+        if (this.readyState !== _WebSocket.OPEN) {
+          sendAfterClose(this, data, cb);
+          return;
+        }
+        if (mask === void 0) mask = !this._isServer;
+        this._sender.pong(data || EMPTY_BUFFER, mask, cb);
+      }
+      /**
+       * Resume the socket.
+       *
+       * @public
+       */
+      resume() {
+        if (this.readyState === _WebSocket.CONNECTING || this.readyState === _WebSocket.CLOSED) {
+          return;
+        }
+        this._paused = false;
+        if (!this._receiver._writableState.needDrain) this._socket.resume();
+      }
+      /**
+       * Send a data message.
+       *
+       * @param {*} data The message to send
+       * @param {Object} [options] Options object
+       * @param {Boolean} [options.binary] Specifies whether `data` is binary or
+       *     text
+       * @param {Boolean} [options.compress] Specifies whether or not to compress
+       *     `data`
+       * @param {Boolean} [options.fin=true] Specifies whether the fragment is the
+       *     last one
+       * @param {Boolean} [options.mask] Specifies whether or not to mask `data`
+       * @param {Function} [cb] Callback which is executed when data is written out
+       * @public
+       */
+      send(data, options, cb) {
+        if (this.readyState === _WebSocket.CONNECTING) {
+          throw new Error("WebSocket is not open: readyState 0 (CONNECTING)");
+        }
+        if (typeof options === "function") {
+          cb = options;
+          options = {};
+        }
+        if (typeof data === "number") data = data.toString();
+        if (this.readyState !== _WebSocket.OPEN) {
+          sendAfterClose(this, data, cb);
+          return;
+        }
+        const opts = {
+          binary: typeof data !== "string",
+          mask: !this._isServer,
+          compress: true,
+          fin: true,
+          ...options
+        };
+        if (!this._extensions[PerMessageDeflate2.extensionName]) {
+          opts.compress = false;
+        }
+        this._sender.send(data || EMPTY_BUFFER, opts, cb);
+      }
+      /**
+       * Forcibly close the connection.
+       *
+       * @public
+       */
+      terminate() {
+        if (this.readyState === _WebSocket.CLOSED) return;
+        if (this.readyState === _WebSocket.CONNECTING) {
+          const msg = "WebSocket was closed before the connection was established";
+          abortHandshake(this, this._req, msg);
+          return;
+        }
+        if (this._socket) {
+          this._readyState = _WebSocket.CLOSING;
+          this._socket.destroy();
+        }
+      }
+    };
+    Object.defineProperty(WebSocket2, "CONNECTING", {
+      enumerable: true,
+      value: readyStates.indexOf("CONNECTING")
+    });
+    Object.defineProperty(WebSocket2.prototype, "CONNECTING", {
+      enumerable: true,
+      value: readyStates.indexOf("CONNECTING")
+    });
+    Object.defineProperty(WebSocket2, "OPEN", {
+      enumerable: true,
+      value: readyStates.indexOf("OPEN")
+    });
+    Object.defineProperty(WebSocket2.prototype, "OPEN", {
+      enumerable: true,
+      value: readyStates.indexOf("OPEN")
+    });
+    Object.defineProperty(WebSocket2, "CLOSING", {
+      enumerable: true,
+      value: readyStates.indexOf("CLOSING")
+    });
+    Object.defineProperty(WebSocket2.prototype, "CLOSING", {
+      enumerable: true,
+      value: readyStates.indexOf("CLOSING")
+    });
+    Object.defineProperty(WebSocket2, "CLOSED", {
+      enumerable: true,
+      value: readyStates.indexOf("CLOSED")
+    });
+    Object.defineProperty(WebSocket2.prototype, "CLOSED", {
+      enumerable: true,
+      value: readyStates.indexOf("CLOSED")
+    });
+    [
+      "binaryType",
+      "bufferedAmount",
+      "extensions",
+      "isPaused",
+      "protocol",
+      "readyState",
+      "url"
+    ].forEach((property) => {
+      Object.defineProperty(WebSocket2.prototype, property, { enumerable: true });
+    });
+    ["open", "error", "close", "message"].forEach((method) => {
+      Object.defineProperty(WebSocket2.prototype, `on${method}`, {
+        enumerable: true,
+        get() {
+          for (const listener of this.listeners(method)) {
+            if (listener[kForOnEventAttribute]) return listener[kListener];
+          }
+          return null;
+        },
+        set(handler) {
+          for (const listener of this.listeners(method)) {
+            if (listener[kForOnEventAttribute]) {
+              this.removeListener(method, listener);
+              break;
+            }
+          }
+          if (typeof handler !== "function") return;
+          this.addEventListener(method, handler, {
+            [kForOnEventAttribute]: true
+          });
+        }
+      });
+    });
+    WebSocket2.prototype.addEventListener = addEventListener;
+    WebSocket2.prototype.removeEventListener = removeEventListener;
+    module2.exports = WebSocket2;
+    function initAsClient(websocket, address, protocols, options) {
+      const opts = {
+        allowSynchronousEvents: true,
+        autoPong: true,
+        closeTimeout: CLOSE_TIMEOUT,
+        protocolVersion: protocolVersions[1],
+        maxBufferedChunks: 256 * 1024,
+        maxFragments: 16 * 1024,
+        maxPayload: 100 * 1024 * 1024,
+        skipUTF8Validation: false,
+        perMessageDeflate: true,
+        followRedirects: false,
+        maxRedirects: 10,
+        ...options,
+        socketPath: void 0,
+        hostname: void 0,
+        protocol: void 0,
+        protocols: void 0,
+        timeout: void 0,
+        method: "GET",
+        host: void 0,
+        path: void 0,
+        port: void 0
+      };
+      websocket._autoPong = opts.autoPong;
+      websocket._closeTimeout = opts.closeTimeout;
+      if (!protocolVersions.includes(opts.protocolVersion)) {
+        throw new RangeError(
+          `Unsupported protocol version: ${opts.protocolVersion} (supported versions: ${protocolVersions.join(", ")})`
+        );
+      }
+      let parsedUrl;
+      if (address instanceof URL3) {
+        parsedUrl = address;
+      } else {
+        try {
+          parsedUrl = new URL3(address);
+        } catch {
+          throw new SyntaxError(`Invalid URL: ${address}`);
+        }
+      }
+      if (parsedUrl.protocol === "http:") {
+        parsedUrl.protocol = "ws:";
+      } else if (parsedUrl.protocol === "https:") {
+        parsedUrl.protocol = "wss:";
+      }
+      websocket._url = parsedUrl.href;
+      const isSecure = parsedUrl.protocol === "wss:";
+      const isIpcUrl = parsedUrl.protocol === "ws+unix:";
+      let invalidUrlMessage;
+      if (parsedUrl.protocol !== "ws:" && !isSecure && !isIpcUrl) {
+        invalidUrlMessage = `The URL's protocol must be one of "ws:", "wss:", "http:", "https:", or "ws+unix:"`;
+      } else if (isIpcUrl && !parsedUrl.pathname) {
+        invalidUrlMessage = "The URL's pathname is empty";
+      } else if (parsedUrl.hash) {
+        invalidUrlMessage = "The URL contains a fragment identifier";
+      }
+      if (invalidUrlMessage) {
+        const err = new SyntaxError(invalidUrlMessage);
+        if (websocket._redirects === 0) {
+          throw err;
+        } else {
+          emitErrorAndClose(websocket, err);
+          return;
+        }
+      }
+      const defaultPort2 = isSecure ? 443 : 80;
+      const key = randomBytes(16).toString("base64");
+      const request = isSecure ? https.request : http.request;
+      const protocolSet = /* @__PURE__ */ new Set();
+      let perMessageDeflate;
+      opts.createConnection = opts.createConnection || (isSecure ? tlsConnect : netConnect);
+      opts.defaultPort = opts.defaultPort || defaultPort2;
+      opts.port = parsedUrl.port || defaultPort2;
+      opts.host = parsedUrl.hostname.startsWith("[") ? parsedUrl.hostname.slice(1, -1) : parsedUrl.hostname;
+      opts.headers = {
+        ...opts.headers,
+        "Sec-WebSocket-Version": opts.protocolVersion,
+        "Sec-WebSocket-Key": key,
+        Connection: "Upgrade",
+        Upgrade: "websocket"
+      };
+      opts.path = parsedUrl.pathname + parsedUrl.search;
+      opts.timeout = opts.handshakeTimeout;
+      if (opts.perMessageDeflate) {
+        perMessageDeflate = new PerMessageDeflate2({
+          ...opts.perMessageDeflate,
+          isServer: false,
+          maxPayload: opts.maxPayload
+        });
+        opts.headers["Sec-WebSocket-Extensions"] = format({
+          [PerMessageDeflate2.extensionName]: perMessageDeflate.offer()
+        });
+      }
+      if (protocols.length) {
+        for (const protocol of protocols) {
+          if (typeof protocol !== "string" || !subprotocolRegex.test(protocol) || protocolSet.has(protocol)) {
+            throw new SyntaxError(
+              "An invalid or duplicated subprotocol was specified"
+            );
+          }
+          protocolSet.add(protocol);
+        }
+        opts.headers["Sec-WebSocket-Protocol"] = protocols.join(",");
+      }
+      if (opts.origin) {
+        if (opts.protocolVersion < 13) {
+          opts.headers["Sec-WebSocket-Origin"] = opts.origin;
+        } else {
+          opts.headers.Origin = opts.origin;
+        }
+      }
+      if (parsedUrl.username || parsedUrl.password) {
+        opts.auth = `${parsedUrl.username}:${parsedUrl.password}`;
+      }
+      if (isIpcUrl) {
+        const parts = opts.path.split(":");
+        opts.socketPath = parts[0];
+        opts.path = parts[1];
+      }
+      let req;
+      if (opts.followRedirects) {
+        if (websocket._redirects === 0) {
+          websocket._originalIpc = isIpcUrl;
+          websocket._originalSecure = isSecure;
+          websocket._originalHostOrSocketPath = isIpcUrl ? opts.socketPath : parsedUrl.host;
+          const headers = options && options.headers;
+          options = { ...options, headers: {} };
+          if (headers) {
+            for (const [key2, value] of Object.entries(headers)) {
+              options.headers[key2.toLowerCase()] = value;
+            }
+          }
+        } else if (websocket.listenerCount("redirect") === 0) {
+          const isSameHost = isIpcUrl ? websocket._originalIpc ? opts.socketPath === websocket._originalHostOrSocketPath : false : websocket._originalIpc ? false : parsedUrl.host === websocket._originalHostOrSocketPath;
+          if (!isSameHost || websocket._originalSecure && !isSecure) {
+            delete opts.headers.authorization;
+            delete opts.headers.cookie;
+            if (!isSameHost) delete opts.headers.host;
+            opts.auth = void 0;
+          }
+        }
+        if (opts.auth && !options.headers.authorization) {
+          options.headers.authorization = "Basic " + Buffer.from(opts.auth).toString("base64");
+        }
+        req = websocket._req = request(opts);
+        if (websocket._redirects) {
+          websocket.emit("redirect", websocket.url, req);
+        }
+      } else {
+        req = websocket._req = request(opts);
+      }
+      if (opts.timeout) {
+        req.on("timeout", () => {
+          abortHandshake(websocket, req, "Opening handshake has timed out");
+        });
+      }
+      req.on("error", (err) => {
+        if (req === null || req[kAborted]) return;
+        req = websocket._req = null;
+        emitErrorAndClose(websocket, err);
+      });
+      req.on("response", (res) => {
+        const location = res.headers.location;
+        const statusCode = res.statusCode;
+        if (location && opts.followRedirects && statusCode >= 300 && statusCode < 400) {
+          if (++websocket._redirects > opts.maxRedirects) {
+            abortHandshake(websocket, req, "Maximum redirects exceeded");
+            return;
+          }
+          req.abort();
+          let addr;
+          try {
+            addr = new URL3(location, address);
+          } catch (e) {
+            const err = new SyntaxError(`Invalid URL: ${location}`);
+            emitErrorAndClose(websocket, err);
+            return;
+          }
+          initAsClient(websocket, addr, protocols, options);
+        } else if (!websocket.emit("unexpected-response", req, res)) {
+          abortHandshake(
+            websocket,
+            req,
+            `Unexpected server response: ${res.statusCode}`
+          );
+        }
+      });
+      req.on("upgrade", (res, socket, head) => {
+        websocket.emit("upgrade", res);
+        if (websocket.readyState !== WebSocket2.CONNECTING) return;
+        req = websocket._req = null;
+        const upgrade = res.headers.upgrade;
+        if (upgrade === void 0 || upgrade.toLowerCase() !== "websocket") {
+          abortHandshake(websocket, socket, "Invalid Upgrade header");
+          return;
+        }
+        const digest = createHash2("sha1").update(key + GUID).digest("base64");
+        if (res.headers["sec-websocket-accept"] !== digest) {
+          abortHandshake(websocket, socket, "Invalid Sec-WebSocket-Accept header");
+          return;
+        }
+        const serverProt = res.headers["sec-websocket-protocol"];
+        let protError;
+        if (serverProt !== void 0) {
+          if (!protocolSet.size) {
+            protError = "Server sent a subprotocol but none was requested";
+          } else if (!protocolSet.has(serverProt)) {
+            protError = "Server sent an invalid subprotocol";
+          }
+        } else if (protocolSet.size) {
+          protError = "Server sent no subprotocol";
+        }
+        if (protError) {
+          abortHandshake(websocket, socket, protError);
+          return;
+        }
+        if (serverProt) websocket._protocol = serverProt;
+        const secWebSocketExtensions = res.headers["sec-websocket-extensions"];
+        if (secWebSocketExtensions !== void 0) {
+          if (!perMessageDeflate) {
+            const message = "Server sent a Sec-WebSocket-Extensions header but no extension was requested";
+            abortHandshake(websocket, socket, message);
+            return;
+          }
+          let extensions;
+          try {
+            extensions = parse2(secWebSocketExtensions);
+          } catch (err) {
+            const message = "Invalid Sec-WebSocket-Extensions header";
+            abortHandshake(websocket, socket, message);
+            return;
+          }
+          const extensionNames = Object.keys(extensions);
+          if (extensionNames.length !== 1 || extensionNames[0] !== PerMessageDeflate2.extensionName) {
+            const message = "Server indicated an extension that was not requested";
+            abortHandshake(websocket, socket, message);
+            return;
+          }
+          try {
+            perMessageDeflate.accept(extensions[PerMessageDeflate2.extensionName]);
+          } catch (err) {
+            const message = "Invalid Sec-WebSocket-Extensions header";
+            abortHandshake(websocket, socket, message);
+            return;
+          }
+          websocket._extensions[PerMessageDeflate2.extensionName] = perMessageDeflate;
+        }
+        websocket.setSocket(socket, head, {
+          allowSynchronousEvents: opts.allowSynchronousEvents,
+          generateMask: opts.generateMask,
+          maxBufferedChunks: opts.maxBufferedChunks,
+          maxFragments: opts.maxFragments,
+          maxPayload: opts.maxPayload,
+          skipUTF8Validation: opts.skipUTF8Validation
+        });
+      });
+      if (opts.finishRequest) {
+        opts.finishRequest(req, websocket);
+      } else {
+        req.end();
+      }
+    }
+    function emitErrorAndClose(websocket, err) {
+      websocket._readyState = WebSocket2.CLOSING;
+      websocket._errorEmitted = true;
+      websocket.emit("error", err);
+      websocket.emitClose();
+    }
+    function netConnect(options) {
+      options.path = options.socketPath;
+      return net.connect(options);
+    }
+    function tlsConnect(options) {
+      options.path = void 0;
+      if (!options.servername && options.servername !== "") {
+        options.servername = net.isIP(options.host) ? "" : options.host;
+      }
+      return tls.connect(options);
+    }
+    function abortHandshake(websocket, stream, message) {
+      websocket._readyState = WebSocket2.CLOSING;
+      const err = new Error(message);
+      Error.captureStackTrace(err, abortHandshake);
+      if (stream.setHeader) {
+        stream[kAborted] = true;
+        stream.abort();
+        if (stream.socket && !stream.socket.destroyed) {
+          stream.socket.destroy();
+        }
+        process.nextTick(emitErrorAndClose, websocket, err);
+      } else {
+        stream.destroy(err);
+        stream.once("error", websocket.emit.bind(websocket, "error"));
+        stream.once("close", websocket.emitClose.bind(websocket));
+      }
+    }
+    function sendAfterClose(websocket, data, cb) {
+      if (data) {
+        const length = isBlob(data) ? data.size : toBuffer(data).length;
+        if (websocket._socket) websocket._sender._bufferedBytes += length;
+        else websocket._bufferedAmount += length;
+      }
+      if (cb) {
+        const err = new Error(
+          `WebSocket is not open: readyState ${websocket.readyState} (${readyStates[websocket.readyState]})`
+        );
+        process.nextTick(cb, err);
+      }
+    }
+    function receiverOnConclude(code, reason) {
+      const websocket = this[kWebSocket];
+      websocket._closeFrameReceived = true;
+      websocket._closeMessage = reason;
+      websocket._closeCode = code;
+      if (websocket._socket[kWebSocket] === void 0) return;
+      websocket._socket.removeListener("data", socketOnData);
+      process.nextTick(resume, websocket._socket);
+      if (code === 1005) websocket.close();
+      else websocket.close(code, reason);
+    }
+    function receiverOnDrain() {
+      const websocket = this[kWebSocket];
+      if (!websocket.isPaused) websocket._socket.resume();
+    }
+    function receiverOnError(err) {
+      const websocket = this[kWebSocket];
+      if (websocket._socket[kWebSocket] !== void 0) {
+        websocket._socket.removeListener("data", socketOnData);
+        process.nextTick(resume, websocket._socket);
+        websocket.close(err[kStatusCode]);
+      }
+      if (!websocket._errorEmitted) {
+        websocket._errorEmitted = true;
+        websocket.emit("error", err);
+      }
+    }
+    function receiverOnFinish() {
+      this[kWebSocket].emitClose();
+    }
+    function receiverOnMessage(data, isBinary) {
+      this[kWebSocket].emit("message", data, isBinary);
+    }
+    function receiverOnPing(data) {
+      const websocket = this[kWebSocket];
+      if (websocket._autoPong) websocket.pong(data, !this._isServer, NOOP);
+      websocket.emit("ping", data);
+    }
+    function receiverOnPong(data) {
+      this[kWebSocket].emit("pong", data);
+    }
+    function resume(stream) {
+      stream.resume();
+    }
+    function senderOnError(err) {
+      const websocket = this[kWebSocket];
+      if (websocket.readyState === WebSocket2.CLOSED) return;
+      if (websocket.readyState === WebSocket2.OPEN) {
+        websocket._readyState = WebSocket2.CLOSING;
+        setCloseTimer(websocket);
+      }
+      this._socket.end();
+      if (!websocket._errorEmitted) {
+        websocket._errorEmitted = true;
+        websocket.emit("error", err);
+      }
+    }
+    function setCloseTimer(websocket) {
+      websocket._closeTimer = setTimeout(
+        websocket._socket.destroy.bind(websocket._socket),
+        websocket._closeTimeout
+      );
+    }
+    function socketOnClose() {
+      const websocket = this[kWebSocket];
+      this.removeListener("close", socketOnClose);
+      this.removeListener("data", socketOnData);
+      this.removeListener("end", socketOnEnd);
+      websocket._readyState = WebSocket2.CLOSING;
+      if (!this._readableState.endEmitted && !websocket._closeFrameReceived && !websocket._receiver._writableState.errorEmitted && this._readableState.length !== 0) {
+        const chunk = this.read(this._readableState.length);
+        websocket._receiver.write(chunk);
+      }
+      websocket._receiver.end();
+      this[kWebSocket] = void 0;
+      clearTimeout(websocket._closeTimer);
+      if (websocket._receiver._writableState.finished || websocket._receiver._writableState.errorEmitted) {
+        websocket.emitClose();
+      } else {
+        websocket._receiver.on("error", receiverOnFinish);
+        websocket._receiver.on("finish", receiverOnFinish);
+      }
+    }
+    function socketOnData(chunk) {
+      if (!this[kWebSocket]._receiver.write(chunk)) {
+        this.pause();
+      }
+    }
+    function socketOnEnd() {
+      const websocket = this[kWebSocket];
+      websocket._readyState = WebSocket2.CLOSING;
+      websocket._receiver.end();
+      this.end();
+    }
+    function socketOnError() {
+      const websocket = this[kWebSocket];
+      this.removeListener("error", socketOnError);
+      this.on("error", NOOP);
+      if (websocket) {
+        websocket._readyState = WebSocket2.CLOSING;
+        this.destroy();
+      }
+    }
+  }
+});
+
+// ../../server/node_modules/ws/lib/stream.js
+var require_stream = __commonJS({
+  "../../server/node_modules/ws/lib/stream.js"(exports2, module2) {
+    "use strict";
+    var WebSocket2 = require_websocket();
+    var { Duplex } = require("stream");
+    function emitClose(stream) {
+      stream.emit("close");
+    }
+    function duplexOnEnd() {
+      if (!this.destroyed && this._writableState.finished) {
+        this.destroy();
+      }
+    }
+    function duplexOnError(err) {
+      this.removeListener("error", duplexOnError);
+      this.destroy();
+      if (this.listenerCount("error") === 0) {
+        this.emit("error", err);
+      }
+    }
+    function createWebSocketStream2(ws, options) {
+      let terminateOnDestroy = true;
+      const duplex = new Duplex({
+        ...options,
+        autoDestroy: false,
+        emitClose: false,
+        objectMode: false,
+        writableObjectMode: false
+      });
+      ws.on("message", function message(msg, isBinary) {
+        const data = !isBinary && duplex._readableState.objectMode ? msg.toString() : msg;
+        if (!duplex.push(data)) ws.pause();
+      });
+      ws.once("error", function error(err) {
+        if (duplex.destroyed) return;
+        terminateOnDestroy = false;
+        duplex.destroy(err);
+      });
+      ws.once("close", function close() {
+        if (duplex.destroyed) return;
+        duplex.push(null);
+      });
+      duplex._destroy = function(err, callback) {
+        if (ws.readyState === ws.CLOSED) {
+          callback(err);
+          process.nextTick(emitClose, duplex);
+          return;
+        }
+        let called = false;
+        ws.once("error", function error(err2) {
+          called = true;
+          callback(err2);
+        });
+        ws.once("close", function close() {
+          if (!called) callback(err);
+          process.nextTick(emitClose, duplex);
+        });
+        if (terminateOnDestroy) ws.terminate();
+      };
+      duplex._final = function(callback) {
+        if (ws.readyState === ws.CONNECTING) {
+          ws.once("open", function open() {
+            duplex._final(callback);
+          });
+          return;
+        }
+        if (ws._socket === null) return;
+        if (ws._socket._writableState.finished) {
+          callback();
+          if (duplex._readableState.endEmitted) duplex.destroy();
+        } else {
+          ws._socket.once("finish", function finish() {
+            callback();
+          });
+          ws.close();
+        }
+      };
+      duplex._read = function() {
+        if (ws.isPaused) ws.resume();
+      };
+      duplex._write = function(chunk, encoding, callback) {
+        if (ws.readyState === ws.CONNECTING) {
+          ws.once("open", function open() {
+            duplex._write(chunk, encoding, callback);
+          });
+          return;
+        }
+        ws.send(chunk, callback);
+      };
+      duplex.on("end", duplexOnEnd);
+      duplex.on("error", duplexOnError);
+      return duplex;
+    }
+    module2.exports = createWebSocketStream2;
+  }
+});
+
+// ../../server/node_modules/ws/lib/subprotocol.js
+var require_subprotocol = __commonJS({
+  "../../server/node_modules/ws/lib/subprotocol.js"(exports2, module2) {
+    "use strict";
+    var { tokenChars } = require_validation();
+    function parse2(header) {
+      const protocols = /* @__PURE__ */ new Set();
+      let start2 = -1;
+      let end = -1;
+      let i = 0;
+      for (i; i < header.length; i++) {
+        const code = header.charCodeAt(i);
+        if (end === -1 && tokenChars[code] === 1) {
+          if (start2 === -1) start2 = i;
+        } else if (i !== 0 && (code === 32 || code === 9)) {
+          if (end === -1 && start2 !== -1) end = i;
+        } else if (code === 44) {
+          if (start2 === -1) {
+            throw new SyntaxError(`Unexpected character at index ${i}`);
+          }
+          if (end === -1) end = i;
+          const protocol2 = header.slice(start2, end);
+          if (protocols.has(protocol2)) {
+            throw new SyntaxError(`The "${protocol2}" subprotocol is duplicated`);
+          }
+          protocols.add(protocol2);
+          start2 = end = -1;
+        } else {
+          throw new SyntaxError(`Unexpected character at index ${i}`);
+        }
+      }
+      if (start2 === -1 || end !== -1) {
+        throw new SyntaxError("Unexpected end of input");
+      }
+      const protocol = header.slice(start2, i);
+      if (protocols.has(protocol)) {
+        throw new SyntaxError(`The "${protocol}" subprotocol is duplicated`);
+      }
+      protocols.add(protocol);
+      return protocols;
+    }
+    module2.exports = { parse: parse2 };
+  }
+});
+
+// ../../server/node_modules/ws/lib/websocket-server.js
+var require_websocket_server = __commonJS({
+  "../../server/node_modules/ws/lib/websocket-server.js"(exports2, module2) {
+    "use strict";
+    var EventEmitter = require("events");
+    var http = require("http");
+    var { Duplex } = require("stream");
+    var { createHash: createHash2 } = require("crypto");
+    var extension2 = require_extension();
+    var PerMessageDeflate2 = require_permessage_deflate();
+    var subprotocol2 = require_subprotocol();
+    var WebSocket2 = require_websocket();
+    var { CLOSE_TIMEOUT, GUID, kWebSocket } = require_constants4();
+    var keyRegex = /^[+/0-9A-Za-z]{22}==$/;
+    var RUNNING = 0;
+    var CLOSING = 1;
+    var CLOSED = 2;
+    var WebSocketServer2 = class extends EventEmitter {
+      /**
+       * Create a `WebSocketServer` instance.
+       *
+       * @param {Object} options Configuration options
+       * @param {Boolean} [options.allowSynchronousEvents=true] Specifies whether
+       *     any of the `'message'`, `'ping'`, and `'pong'` events can be emitted
+       *     multiple times in the same tick
+       * @param {Boolean} [options.autoPong=true] Specifies whether or not to
+       *     automatically send a pong in response to a ping
+       * @param {Number} [options.backlog=511] The maximum length of the queue of
+       *     pending connections
+       * @param {Boolean} [options.clientTracking=true] Specifies whether or not to
+       *     track clients
+       * @param {Number} [options.closeTimeout=30000] Duration in milliseconds to
+       *     wait for the closing handshake to finish after `websocket.close()` is
+       *     called
+       * @param {Function} [options.handleProtocols] A hook to handle protocols
+       * @param {String} [options.host] The hostname where to bind the server
+       * @param {Number} [options.maxBufferedChunks=262144] The maximum number of
+       *     buffered data chunks
+       * @param {Number} [options.maxFragments=16384] The maximum number of message
+       *     fragments
+       * @param {Number} [options.maxPayload=104857600] The maximum allowed message
+       *     size
+       * @param {Boolean} [options.noServer=false] Enable no server mode
+       * @param {String} [options.path] Accept only connections matching this path
+       * @param {(Boolean|Object)} [options.perMessageDeflate=false] Enable/disable
+       *     permessage-deflate
+       * @param {Number} [options.port] The port where to bind the server
+       * @param {(http.Server|https.Server)} [options.server] A pre-created HTTP/S
+       *     server to use
+       * @param {Boolean} [options.skipUTF8Validation=false] Specifies whether or
+       *     not to skip UTF-8 validation for text and close messages
+       * @param {Function} [options.verifyClient] A hook to reject connections
+       * @param {Function} [options.WebSocket=WebSocket] Specifies the `WebSocket`
+       *     class to use. It must be the `WebSocket` class or class that extends it
+       * @param {Function} [callback] A listener for the `listening` event
+       */
+      constructor(options, callback) {
+        super();
+        options = {
+          allowSynchronousEvents: true,
+          autoPong: true,
+          maxBufferedChunks: 256 * 1024,
+          maxFragments: 16 * 1024,
+          maxPayload: 100 * 1024 * 1024,
+          skipUTF8Validation: false,
+          perMessageDeflate: false,
+          handleProtocols: null,
+          clientTracking: true,
+          closeTimeout: CLOSE_TIMEOUT,
+          verifyClient: null,
+          noServer: false,
+          backlog: null,
+          // use default (511 as implemented in net.js)
+          server: null,
+          host: null,
+          path: null,
+          port: null,
+          WebSocket: WebSocket2,
+          ...options
+        };
+        if (options.port == null && !options.server && !options.noServer || options.port != null && (options.server || options.noServer) || options.server && options.noServer) {
+          throw new TypeError(
+            'One and only one of the "port", "server", or "noServer" options must be specified'
+          );
+        }
+        if (options.port != null) {
+          this._server = http.createServer((req, res) => {
+            const body = http.STATUS_CODES[426];
+            res.writeHead(426, {
+              "Content-Length": body.length,
+              "Content-Type": "text/plain"
+            });
+            res.end(body);
+          });
+          this._server.listen(
+            options.port,
+            options.host,
+            options.backlog,
+            callback
+          );
+        } else if (options.server) {
+          this._server = options.server;
+        }
+        if (this._server) {
+          const emitConnection = this.emit.bind(this, "connection");
+          this._removeListeners = addListeners(this._server, {
+            listening: this.emit.bind(this, "listening"),
+            error: this.emit.bind(this, "error"),
+            upgrade: (req, socket, head) => {
+              this.handleUpgrade(req, socket, head, emitConnection);
+            }
+          });
+        }
+        if (options.perMessageDeflate === true) options.perMessageDeflate = {};
+        if (options.clientTracking) {
+          this.clients = /* @__PURE__ */ new Set();
+          this._shouldEmitClose = false;
+        }
+        this.options = options;
+        this._state = RUNNING;
+      }
+      /**
+       * Returns the bound address, the address family name, and port of the server
+       * as reported by the operating system if listening on an IP socket.
+       * If the server is listening on a pipe or UNIX domain socket, the name is
+       * returned as a string.
+       *
+       * @return {(Object|String|null)} The address of the server
+       * @public
+       */
+      address() {
+        if (this.options.noServer) {
+          throw new Error('The server is operating in "noServer" mode');
+        }
+        if (!this._server) return null;
+        return this._server.address();
+      }
+      /**
+       * Stop the server from accepting new connections and emit the `'close'` event
+       * when all existing connections are closed.
+       *
+       * @param {Function} [cb] A one-time listener for the `'close'` event
+       * @public
+       */
+      close(cb) {
+        if (this._state === CLOSED) {
+          if (cb) {
+            this.once("close", () => {
+              cb(new Error("The server is not running"));
+            });
+          }
+          process.nextTick(emitClose, this);
+          return;
+        }
+        if (cb) this.once("close", cb);
+        if (this._state === CLOSING) return;
+        this._state = CLOSING;
+        if (this.options.noServer || this.options.server) {
+          if (this._server) {
+            this._removeListeners();
+            this._removeListeners = this._server = null;
+          }
+          if (this.clients) {
+            if (!this.clients.size) {
+              process.nextTick(emitClose, this);
+            } else {
+              this._shouldEmitClose = true;
+            }
+          } else {
+            process.nextTick(emitClose, this);
+          }
+        } else {
+          const server = this._server;
+          this._removeListeners();
+          this._removeListeners = this._server = null;
+          server.close(() => {
+            emitClose(this);
+          });
+        }
+      }
+      /**
+       * See if a given request should be handled by this server instance.
+       *
+       * @param {http.IncomingMessage} req Request object to inspect
+       * @return {Boolean} `true` if the request is valid, else `false`
+       * @public
+       */
+      shouldHandle(req) {
+        if (this.options.path) {
+          const index2 = req.url.indexOf("?");
+          const pathname = index2 !== -1 ? req.url.slice(0, index2) : req.url;
+          if (pathname !== this.options.path) return false;
+        }
+        return true;
+      }
+      /**
+       * Handle a HTTP Upgrade request.
+       *
+       * @param {http.IncomingMessage} req The request object
+       * @param {Duplex} socket The network socket between the server and client
+       * @param {Buffer} head The first packet of the upgraded stream
+       * @param {Function} cb Callback
+       * @public
+       */
+      handleUpgrade(req, socket, head, cb) {
+        socket.on("error", socketOnError);
+        const key = req.headers["sec-websocket-key"];
+        const upgrade = req.headers.upgrade;
+        const version2 = +req.headers["sec-websocket-version"];
+        if (req.method !== "GET") {
+          const message = "Invalid HTTP method";
+          abortHandshakeOrEmitwsClientError(this, req, socket, 405, message);
+          return;
+        }
+        if (upgrade === void 0 || upgrade.toLowerCase() !== "websocket") {
+          const message = "Invalid Upgrade header";
+          abortHandshakeOrEmitwsClientError(this, req, socket, 400, message);
+          return;
+        }
+        if (key === void 0 || !keyRegex.test(key)) {
+          const message = "Missing or invalid Sec-WebSocket-Key header";
+          abortHandshakeOrEmitwsClientError(this, req, socket, 400, message);
+          return;
+        }
+        if (version2 !== 13 && version2 !== 8) {
+          const message = "Missing or invalid Sec-WebSocket-Version header";
+          abortHandshakeOrEmitwsClientError(this, req, socket, 400, message, {
+            "Sec-WebSocket-Version": "13, 8"
+          });
+          return;
+        }
+        if (!this.shouldHandle(req)) {
+          abortHandshake(socket, 400);
+          return;
+        }
+        const secWebSocketProtocol = req.headers["sec-websocket-protocol"];
+        let protocols = /* @__PURE__ */ new Set();
+        if (secWebSocketProtocol !== void 0) {
+          try {
+            protocols = subprotocol2.parse(secWebSocketProtocol);
+          } catch (err) {
+            const message = "Invalid Sec-WebSocket-Protocol header";
+            abortHandshakeOrEmitwsClientError(this, req, socket, 400, message);
+            return;
+          }
+        }
+        const secWebSocketExtensions = req.headers["sec-websocket-extensions"];
+        const extensions = {};
+        if (this.options.perMessageDeflate && secWebSocketExtensions !== void 0) {
+          const perMessageDeflate = new PerMessageDeflate2({
+            ...this.options.perMessageDeflate,
+            isServer: true,
+            maxPayload: this.options.maxPayload
+          });
+          try {
+            const offers = extension2.parse(secWebSocketExtensions);
+            if (offers[PerMessageDeflate2.extensionName]) {
+              perMessageDeflate.accept(offers[PerMessageDeflate2.extensionName]);
+              extensions[PerMessageDeflate2.extensionName] = perMessageDeflate;
+            }
+          } catch (err) {
+            const message = "Invalid or unacceptable Sec-WebSocket-Extensions header";
+            abortHandshakeOrEmitwsClientError(this, req, socket, 400, message);
+            return;
+          }
+        }
+        if (this.options.verifyClient) {
+          const info = {
+            origin: req.headers[`${version2 === 8 ? "sec-websocket-origin" : "origin"}`],
+            secure: !!(req.socket.authorized || req.socket.encrypted),
+            req
+          };
+          if (this.options.verifyClient.length === 2) {
+            this.options.verifyClient(info, (verified, code, message, headers) => {
+              if (!verified) {
+                return abortHandshake(socket, code || 401, message, headers);
+              }
+              this.completeUpgrade(
+                extensions,
+                key,
+                protocols,
+                req,
+                socket,
+                head,
+                cb
+              );
+            });
+            return;
+          }
+          if (!this.options.verifyClient(info)) return abortHandshake(socket, 401);
+        }
+        this.completeUpgrade(extensions, key, protocols, req, socket, head, cb);
+      }
+      /**
+       * Upgrade the connection to WebSocket.
+       *
+       * @param {Object} extensions The accepted extensions
+       * @param {String} key The value of the `Sec-WebSocket-Key` header
+       * @param {Set} protocols The subprotocols
+       * @param {http.IncomingMessage} req The request object
+       * @param {Duplex} socket The network socket between the server and client
+       * @param {Buffer} head The first packet of the upgraded stream
+       * @param {Function} cb Callback
+       * @throws {Error} If called more than once with the same socket
+       * @private
+       */
+      completeUpgrade(extensions, key, protocols, req, socket, head, cb) {
+        if (!socket.readable || !socket.writable) return socket.destroy();
+        if (socket[kWebSocket]) {
+          throw new Error(
+            "server.handleUpgrade() was called more than once with the same socket, possibly due to a misconfiguration"
+          );
+        }
+        if (this._state > RUNNING) return abortHandshake(socket, 503);
+        const digest = createHash2("sha1").update(key + GUID).digest("base64");
+        const headers = [
+          "HTTP/1.1 101 Switching Protocols",
+          "Upgrade: websocket",
+          "Connection: Upgrade",
+          `Sec-WebSocket-Accept: ${digest}`
+        ];
+        const ws = new this.options.WebSocket(null, void 0, this.options);
+        if (protocols.size) {
+          const protocol = this.options.handleProtocols ? this.options.handleProtocols(protocols, req) : protocols.values().next().value;
+          if (protocol) {
+            headers.push(`Sec-WebSocket-Protocol: ${protocol}`);
+            ws._protocol = protocol;
+          }
+        }
+        if (extensions[PerMessageDeflate2.extensionName]) {
+          const params = extensions[PerMessageDeflate2.extensionName].params;
+          const value = extension2.format({
+            [PerMessageDeflate2.extensionName]: [params]
+          });
+          headers.push(`Sec-WebSocket-Extensions: ${value}`);
+          ws._extensions = extensions;
+        }
+        this.emit("headers", headers, req);
+        socket.write(headers.concat("\r\n").join("\r\n"));
+        socket.removeListener("error", socketOnError);
+        ws.setSocket(socket, head, {
+          allowSynchronousEvents: this.options.allowSynchronousEvents,
+          maxBufferedChunks: this.options.maxBufferedChunks,
+          maxFragments: this.options.maxFragments,
+          maxPayload: this.options.maxPayload,
+          skipUTF8Validation: this.options.skipUTF8Validation
+        });
+        if (this.clients) {
+          this.clients.add(ws);
+          ws.on("close", () => {
+            this.clients.delete(ws);
+            if (this._shouldEmitClose && !this.clients.size) {
+              process.nextTick(emitClose, this);
+            }
+          });
+        }
+        cb(ws, req);
+      }
+    };
+    module2.exports = WebSocketServer2;
+    function addListeners(server, map) {
+      for (const event of Object.keys(map)) server.on(event, map[event]);
+      return function removeListeners() {
+        for (const event of Object.keys(map)) {
+          server.removeListener(event, map[event]);
+        }
+      };
+    }
+    function emitClose(server) {
+      server._state = CLOSED;
+      server.emit("close");
+    }
+    function socketOnError() {
+      this.destroy();
+    }
+    function abortHandshake(socket, code, message, headers) {
+      message = message || http.STATUS_CODES[code];
+      headers = {
+        Connection: "close",
+        "Content-Type": "text/html",
+        "Content-Length": Buffer.byteLength(message),
+        ...headers
+      };
+      socket.once("finish", socket.destroy);
+      socket.end(
+        `HTTP/1.1 ${code} ${http.STATUS_CODES[code]}\r
+` + Object.keys(headers).map((h) => `${h}: ${headers[h]}`).join("\r\n") + "\r\n\r\n" + message
+      );
+    }
+    function abortHandshakeOrEmitwsClientError(server, req, socket, code, message, headers) {
+      if (server.listenerCount("wsClientError")) {
+        const err = new Error(message);
+        Error.captureStackTrace(err, abortHandshakeOrEmitwsClientError);
+        server.emit("wsClientError", err, socket, req);
+      } else {
+        abortHandshake(socket, code, message, headers);
+      }
+    }
   }
 });
 
@@ -31497,9 +35180,9 @@ var init_plans = __esm({
   }
 });
 
-// server/node_modules/busboy/lib/utils.js
+// ../../server/node_modules/busboy/lib/utils.js
 var require_utils3 = __commonJS({
-  "server/node_modules/busboy/lib/utils.js"(exports2, module2) {
+  "../../server/node_modules/busboy/lib/utils.js"(exports2, module2) {
     "use strict";
     function parseContentType(str4) {
       if (str4.length === 0)
@@ -33182,9 +36865,9 @@ var require_utils3 = __commonJS({
   }
 });
 
-// server/node_modules/streamsearch/lib/sbmh.js
+// ../../server/node_modules/streamsearch/lib/sbmh.js
 var require_sbmh = __commonJS({
-  "server/node_modules/streamsearch/lib/sbmh.js"(exports2, module2) {
+  "../../server/node_modules/streamsearch/lib/sbmh.js"(exports2, module2) {
     "use strict";
     function memcmp(buf1, pos1, buf2, pos2, num4) {
       for (let i = 0; i < num4; ++i) {
@@ -33579,9 +37262,9 @@ var require_sbmh = __commonJS({
   }
 });
 
-// server/node_modules/busboy/lib/types/multipart.js
+// ../../server/node_modules/busboy/lib/types/multipart.js
 var require_multipart = __commonJS({
-  "server/node_modules/busboy/lib/types/multipart.js"(exports2, module2) {
+  "../../server/node_modules/busboy/lib/types/multipart.js"(exports2, module2) {
     "use strict";
     var { Readable, Writable } = require("stream");
     var StreamSearch = require_sbmh();
@@ -34626,9 +38309,9 @@ var require_multipart = __commonJS({
   }
 });
 
-// server/node_modules/busboy/lib/types/urlencoded.js
+// ../../server/node_modules/busboy/lib/types/urlencoded.js
 var require_urlencoded2 = __commonJS({
-  "server/node_modules/busboy/lib/types/urlencoded.js"(exports2, module2) {
+  "../../server/node_modules/busboy/lib/types/urlencoded.js"(exports2, module2) {
     "use strict";
     var { Writable } = require("stream");
     var { getDecoder } = require_utils3();
@@ -35173,9 +38856,9 @@ var require_urlencoded2 = __commonJS({
   }
 });
 
-// server/node_modules/busboy/lib/index.js
+// ../../server/node_modules/busboy/lib/index.js
 var require_lib3 = __commonJS({
-  "server/node_modules/busboy/lib/index.js"(exports2, module2) {
+  "../../server/node_modules/busboy/lib/index.js"(exports2, module2) {
     "use strict";
     var { parseContentType } = require_utils3();
     function getInstance(cfg) {
@@ -35225,9 +38908,9 @@ var require_lib3 = __commonJS({
   }
 });
 
-// server/node_modules/xtend/immutable.js
+// ../../server/node_modules/xtend/immutable.js
 var require_immutable = __commonJS({
-  "server/node_modules/xtend/immutable.js"(exports2, module2) {
+  "../../server/node_modules/xtend/immutable.js"(exports2, module2) {
     module2.exports = extend;
     var hasOwnProperty = Object.prototype.hasOwnProperty;
     function extend() {
@@ -35245,9 +38928,9 @@ var require_immutable = __commonJS({
   }
 });
 
-// server/node_modules/append-field/lib/parse-path.js
+// ../../server/node_modules/append-field/lib/parse-path.js
 var require_parse_path = __commonJS({
-  "server/node_modules/append-field/lib/parse-path.js"(exports2, module2) {
+  "../../server/node_modules/append-field/lib/parse-path.js"(exports2, module2) {
     var reFirstKey = /^[^\[]*/;
     var reDigitPath = /^\[(\d+)\]/;
     var reNormalPath = /^\[([^\]]+)\]/;
@@ -35294,9 +38977,9 @@ var require_parse_path = __commonJS({
   }
 });
 
-// server/node_modules/append-field/lib/set-value.js
+// ../../server/node_modules/append-field/lib/set-value.js
 var require_set_value = __commonJS({
-  "server/node_modules/append-field/lib/set-value.js"(exports2, module2) {
+  "../../server/node_modules/append-field/lib/set-value.js"(exports2, module2) {
     function valueType(value) {
       if (value === void 0) return "undefined";
       if (Array.isArray(value)) return "array";
@@ -35357,9 +39040,9 @@ var require_set_value = __commonJS({
   }
 });
 
-// server/node_modules/append-field/index.js
+// ../../server/node_modules/append-field/index.js
 var require_append_field = __commonJS({
-  "server/node_modules/append-field/index.js"(exports2, module2) {
+  "../../server/node_modules/append-field/index.js"(exports2, module2) {
     var parsePath = require_parse_path();
     var setValue = require_set_value();
     function appendField(store, key, value) {
@@ -35372,9 +39055,9 @@ var require_append_field = __commonJS({
   }
 });
 
-// server/node_modules/multer/lib/counter.js
+// ../../server/node_modules/multer/lib/counter.js
 var require_counter = __commonJS({
-  "server/node_modules/multer/lib/counter.js"(exports2, module2) {
+  "../../server/node_modules/multer/lib/counter.js"(exports2, module2) {
     var EventEmitter = require("events").EventEmitter;
     function Counter() {
       EventEmitter.call(this);
@@ -35398,9 +39081,9 @@ var require_counter = __commonJS({
   }
 });
 
-// server/node_modules/multer/lib/multer-error.js
+// ../../server/node_modules/multer/lib/multer-error.js
 var require_multer_error = __commonJS({
-  "server/node_modules/multer/lib/multer-error.js"(exports2, module2) {
+  "../../server/node_modules/multer/lib/multer-error.js"(exports2, module2) {
     var util = require("util");
     var errorMessages = {
       LIMIT_PART_COUNT: "Too many parts",
@@ -35424,9 +39107,9 @@ var require_multer_error = __commonJS({
   }
 });
 
-// server/node_modules/object-assign/index.js
+// ../../server/node_modules/object-assign/index.js
 var require_object_assign = __commonJS({
-  "server/node_modules/object-assign/index.js"(exports2, module2) {
+  "../../server/node_modules/object-assign/index.js"(exports2, module2) {
     "use strict";
     var getOwnPropertySymbols = Object.getOwnPropertySymbols;
     var hasOwnProperty = Object.prototype.hasOwnProperty;
@@ -35494,9 +39177,9 @@ var require_object_assign = __commonJS({
   }
 });
 
-// server/node_modules/multer/lib/file-appender.js
+// ../../server/node_modules/multer/lib/file-appender.js
 var require_file_appender = __commonJS({
-  "server/node_modules/multer/lib/file-appender.js"(exports2, module2) {
+  "../../server/node_modules/multer/lib/file-appender.js"(exports2, module2) {
     var objectAssign = require_object_assign();
     function arrayRemove(arr, item) {
       var idx = arr.indexOf(item);
@@ -35572,9 +39255,9 @@ var require_file_appender = __commonJS({
   }
 });
 
-// server/node_modules/multer/lib/remove-uploaded-files.js
+// ../../server/node_modules/multer/lib/remove-uploaded-files.js
 var require_remove_uploaded_files = __commonJS({
-  "server/node_modules/multer/lib/remove-uploaded-files.js"(exports2, module2) {
+  "../../server/node_modules/multer/lib/remove-uploaded-files.js"(exports2, module2) {
     function removeUploadedFiles(uploadedFiles, remove, cb) {
       var length = uploadedFiles.length;
       var errors = [];
@@ -35600,9 +39283,9 @@ var require_remove_uploaded_files = __commonJS({
   }
 });
 
-// server/node_modules/multer/lib/make-middleware.js
+// ../../server/node_modules/multer/lib/make-middleware.js
 var require_make_middleware = __commonJS({
-  "server/node_modules/multer/lib/make-middleware.js"(exports2, module2) {
+  "../../server/node_modules/multer/lib/make-middleware.js"(exports2, module2) {
     var is = require_type_is();
     var Busboy = require_lib3();
     var extend = require_immutable();
@@ -35749,9 +39432,9 @@ var require_make_middleware = __commonJS({
   }
 });
 
-// server/node_modules/mkdirp/index.js
+// ../../server/node_modules/mkdirp/index.js
 var require_mkdirp = __commonJS({
-  "server/node_modules/mkdirp/index.js"(exports2, module2) {
+  "../../server/node_modules/mkdirp/index.js"(exports2, module2) {
     var path6 = require("path");
     var fs6 = require("fs");
     var _0777 = parseInt("0777", 8);
@@ -35831,9 +39514,9 @@ var require_mkdirp = __commonJS({
   }
 });
 
-// server/node_modules/multer/storage/disk.js
+// ../../server/node_modules/multer/storage/disk.js
 var require_disk = __commonJS({
-  "server/node_modules/multer/storage/disk.js"(exports2, module2) {
+  "../../server/node_modules/multer/storage/disk.js"(exports2, module2) {
     var fs6 = require("fs");
     var os3 = require("os");
     var path6 = require("path");
@@ -35892,9 +39575,9 @@ var require_disk = __commonJS({
   }
 });
 
-// server/node_modules/process-nextick-args/index.js
+// ../../server/node_modules/process-nextick-args/index.js
 var require_process_nextick_args = __commonJS({
-  "server/node_modules/process-nextick-args/index.js"(exports2, module2) {
+  "../../server/node_modules/process-nextick-args/index.js"(exports2, module2) {
     "use strict";
     if (typeof process === "undefined" || !process.version || process.version.indexOf("v0.") === 0 || process.version.indexOf("v1.") === 0 && process.version.indexOf("v1.8.") !== 0) {
       module2.exports = { nextTick };
@@ -35937,9 +39620,9 @@ var require_process_nextick_args = __commonJS({
   }
 });
 
-// server/node_modules/isarray/index.js
+// ../../server/node_modules/isarray/index.js
 var require_isarray = __commonJS({
-  "server/node_modules/isarray/index.js"(exports2, module2) {
+  "../../server/node_modules/isarray/index.js"(exports2, module2) {
     var toString = {}.toString;
     module2.exports = Array.isArray || function(arr) {
       return toString.call(arr) == "[object Array]";
@@ -35947,16 +39630,16 @@ var require_isarray = __commonJS({
   }
 });
 
-// server/node_modules/readable-stream/lib/internal/streams/stream.js
-var require_stream = __commonJS({
-  "server/node_modules/readable-stream/lib/internal/streams/stream.js"(exports2, module2) {
+// ../../server/node_modules/readable-stream/lib/internal/streams/stream.js
+var require_stream2 = __commonJS({
+  "../../server/node_modules/readable-stream/lib/internal/streams/stream.js"(exports2, module2) {
     module2.exports = require("stream");
   }
 });
 
-// server/node_modules/readable-stream/node_modules/safe-buffer/index.js
+// ../../server/node_modules/readable-stream/node_modules/safe-buffer/index.js
 var require_safe_buffer2 = __commonJS({
-  "server/node_modules/readable-stream/node_modules/safe-buffer/index.js"(exports2, module2) {
+  "../../server/node_modules/readable-stream/node_modules/safe-buffer/index.js"(exports2, module2) {
     var buffer = require("buffer");
     var Buffer3 = buffer.Buffer;
     function copyProps(src, dst) {
@@ -36011,9 +39694,9 @@ var require_safe_buffer2 = __commonJS({
   }
 });
 
-// server/node_modules/core-util-is/lib/util.js
+// ../../server/node_modules/core-util-is/lib/util.js
 var require_util = __commonJS({
-  "server/node_modules/core-util-is/lib/util.js"(exports2) {
+  "../../server/node_modules/core-util-is/lib/util.js"(exports2) {
     function isArray2(arg) {
       if (Array.isArray) {
         return Array.isArray(arg);
@@ -36081,9 +39764,9 @@ var require_util = __commonJS({
   }
 });
 
-// server/node_modules/readable-stream/lib/internal/streams/BufferList.js
+// ../../server/node_modules/readable-stream/lib/internal/streams/BufferList.js
 var require_BufferList = __commonJS({
-  "server/node_modules/readable-stream/lib/internal/streams/BufferList.js"(exports2, module2) {
+  "../../server/node_modules/readable-stream/lib/internal/streams/BufferList.js"(exports2, module2) {
     "use strict";
     function _classCallCheck(instance, Constructor) {
       if (!(instance instanceof Constructor)) {
@@ -36159,9 +39842,9 @@ var require_BufferList = __commonJS({
   }
 });
 
-// server/node_modules/readable-stream/lib/internal/streams/destroy.js
+// ../../server/node_modules/readable-stream/lib/internal/streams/destroy.js
 var require_destroy2 = __commonJS({
-  "server/node_modules/readable-stream/lib/internal/streams/destroy.js"(exports2, module2) {
+  "../../server/node_modules/readable-stream/lib/internal/streams/destroy.js"(exports2, module2) {
     "use strict";
     var pna = require_process_nextick_args();
     function destroy(err, cb) {
@@ -36228,16 +39911,16 @@ var require_destroy2 = __commonJS({
   }
 });
 
-// server/node_modules/util-deprecate/node.js
+// ../../server/node_modules/util-deprecate/node.js
 var require_node3 = __commonJS({
-  "server/node_modules/util-deprecate/node.js"(exports2, module2) {
+  "../../server/node_modules/util-deprecate/node.js"(exports2, module2) {
     module2.exports = require("util").deprecate;
   }
 });
 
-// server/node_modules/readable-stream/lib/_stream_writable.js
+// ../../server/node_modules/readable-stream/lib/_stream_writable.js
 var require_stream_writable = __commonJS({
-  "server/node_modules/readable-stream/lib/_stream_writable.js"(exports2, module2) {
+  "../../server/node_modules/readable-stream/lib/_stream_writable.js"(exports2, module2) {
     "use strict";
     var pna = require_process_nextick_args();
     module2.exports = Writable;
@@ -36257,7 +39940,7 @@ var require_stream_writable = __commonJS({
     var internalUtil = {
       deprecate: require_node3()
     };
-    var Stream2 = require_stream();
+    var Stream2 = require_stream2();
     var Buffer3 = require_safe_buffer2().Buffer;
     var OurUint8Array = (typeof global !== "undefined" ? global : typeof window !== "undefined" ? window : typeof self !== "undefined" ? self : {}).Uint8Array || function() {
     };
@@ -36675,9 +40358,9 @@ var require_stream_writable = __commonJS({
   }
 });
 
-// server/node_modules/readable-stream/lib/_stream_duplex.js
+// ../../server/node_modules/readable-stream/lib/_stream_duplex.js
 var require_stream_duplex = __commonJS({
-  "server/node_modules/readable-stream/lib/_stream_duplex.js"(exports2, module2) {
+  "../../server/node_modules/readable-stream/lib/_stream_duplex.js"(exports2, module2) {
     "use strict";
     var pna = require_process_nextick_args();
     var objectKeys = Object.keys || function(obj) {
@@ -36752,9 +40435,9 @@ var require_stream_duplex = __commonJS({
   }
 });
 
-// server/node_modules/string_decoder/node_modules/safe-buffer/index.js
+// ../../server/node_modules/string_decoder/node_modules/safe-buffer/index.js
 var require_safe_buffer3 = __commonJS({
-  "server/node_modules/string_decoder/node_modules/safe-buffer/index.js"(exports2, module2) {
+  "../../server/node_modules/string_decoder/node_modules/safe-buffer/index.js"(exports2, module2) {
     var buffer = require("buffer");
     var Buffer3 = buffer.Buffer;
     function copyProps(src, dst) {
@@ -36809,9 +40492,9 @@ var require_safe_buffer3 = __commonJS({
   }
 });
 
-// server/node_modules/string_decoder/lib/string_decoder.js
+// ../../server/node_modules/string_decoder/lib/string_decoder.js
 var require_string_decoder = __commonJS({
-  "server/node_modules/string_decoder/lib/string_decoder.js"(exports2) {
+  "../../server/node_modules/string_decoder/lib/string_decoder.js"(exports2) {
     "use strict";
     var Buffer3 = require_safe_buffer3().Buffer;
     var isEncoding = Buffer3.isEncoding || function(encoding) {
@@ -37047,9 +40730,9 @@ var require_string_decoder = __commonJS({
   }
 });
 
-// server/node_modules/readable-stream/lib/_stream_readable.js
+// ../../server/node_modules/readable-stream/lib/_stream_readable.js
 var require_stream_readable = __commonJS({
-  "server/node_modules/readable-stream/lib/_stream_readable.js"(exports2, module2) {
+  "../../server/node_modules/readable-stream/lib/_stream_readable.js"(exports2, module2) {
     "use strict";
     var pna = require_process_nextick_args();
     module2.exports = Readable;
@@ -37060,7 +40743,7 @@ var require_stream_readable = __commonJS({
     var EElistenerCount = function(emitter, type) {
       return emitter.listeners(type).length;
     };
-    var Stream2 = require_stream();
+    var Stream2 = require_stream2();
     var Buffer3 = require_safe_buffer2().Buffer;
     var OurUint8Array = (typeof global !== "undefined" ? global : typeof window !== "undefined" ? window : typeof self !== "undefined" ? self : {}).Uint8Array || function() {
     };
@@ -37733,9 +41416,9 @@ var require_stream_readable = __commonJS({
   }
 });
 
-// server/node_modules/readable-stream/lib/_stream_transform.js
+// ../../server/node_modules/readable-stream/lib/_stream_transform.js
 var require_stream_transform = __commonJS({
-  "server/node_modules/readable-stream/lib/_stream_transform.js"(exports2, module2) {
+  "../../server/node_modules/readable-stream/lib/_stream_transform.js"(exports2, module2) {
     "use strict";
     module2.exports = Transform;
     var Duplex = require_stream_duplex();
@@ -37833,9 +41516,9 @@ var require_stream_transform = __commonJS({
   }
 });
 
-// server/node_modules/readable-stream/lib/_stream_passthrough.js
+// ../../server/node_modules/readable-stream/lib/_stream_passthrough.js
 var require_stream_passthrough = __commonJS({
-  "server/node_modules/readable-stream/lib/_stream_passthrough.js"(exports2, module2) {
+  "../../server/node_modules/readable-stream/lib/_stream_passthrough.js"(exports2, module2) {
     "use strict";
     module2.exports = PassThrough;
     var Transform = require_stream_transform();
@@ -37852,9 +41535,9 @@ var require_stream_passthrough = __commonJS({
   }
 });
 
-// server/node_modules/readable-stream/readable.js
+// ../../server/node_modules/readable-stream/readable.js
 var require_readable = __commonJS({
-  "server/node_modules/readable-stream/readable.js"(exports2, module2) {
+  "../../server/node_modules/readable-stream/readable.js"(exports2, module2) {
     var Stream2 = require("stream");
     if (process.env.READABLE_STREAM === "disable" && Stream2) {
       module2.exports = Stream2;
@@ -37877,9 +41560,9 @@ var require_readable = __commonJS({
   }
 });
 
-// server/node_modules/buffer-from/index.js
+// ../../server/node_modules/buffer-from/index.js
 var require_buffer_from = __commonJS({
-  "server/node_modules/buffer-from/index.js"(exports2, module2) {
+  "../../server/node_modules/buffer-from/index.js"(exports2, module2) {
     var toString = Object.prototype.toString;
     var isModern = typeof Buffer !== "undefined" && typeof Buffer.alloc === "function" && typeof Buffer.allocUnsafe === "function" && typeof Buffer.from === "function";
     function isArrayBuffer(input) {
@@ -37926,9 +41609,9 @@ var require_buffer_from = __commonJS({
   }
 });
 
-// server/node_modules/typedarray/index.js
+// ../../server/node_modules/typedarray/index.js
 var require_typedarray = __commonJS({
-  "server/node_modules/typedarray/index.js"(exports2) {
+  "../../server/node_modules/typedarray/index.js"(exports2) {
     var undefined2 = void 0;
     var MAX_ARRAY_LENGTH = 1e5;
     var ECMAScript = /* @__PURE__ */ function() {
@@ -38457,9 +42140,9 @@ var require_typedarray = __commonJS({
   }
 });
 
-// server/node_modules/concat-stream/index.js
+// ../../server/node_modules/concat-stream/index.js
 var require_concat_stream = __commonJS({
-  "server/node_modules/concat-stream/index.js"(exports2, module2) {
+  "../../server/node_modules/concat-stream/index.js"(exports2, module2) {
     var Writable = require_readable().Writable;
     var inherits = require_inherits();
     var bufferFrom = require_buffer_from();
@@ -38591,9 +42274,9 @@ var require_concat_stream = __commonJS({
   }
 });
 
-// server/node_modules/multer/storage/memory.js
+// ../../server/node_modules/multer/storage/memory.js
 var require_memory = __commonJS({
-  "server/node_modules/multer/storage/memory.js"(exports2, module2) {
+  "../../server/node_modules/multer/storage/memory.js"(exports2, module2) {
     var concat = require_concat_stream();
     function MemoryStorage(opts) {
     }
@@ -38615,9 +42298,9 @@ var require_memory = __commonJS({
   }
 });
 
-// server/node_modules/multer/index.js
+// ../../server/node_modules/multer/index.js
 var require_multer = __commonJS({
-  "server/node_modules/multer/index.js"(exports2, module2) {
+  "../../server/node_modules/multer/index.js"(exports2, module2) {
     var makeMiddleware = require_make_middleware();
     var diskStorage = require_disk();
     var memoryStorage = require_memory();
@@ -38705,9 +42388,9 @@ var require_multer = __commonJS({
   }
 });
 
-// server/node_modules/whatwg-fetch/dist/fetch.umd.js
+// ../../server/node_modules/whatwg-fetch/dist/fetch.umd.js
 var require_fetch_umd = __commonJS({
-  "server/node_modules/whatwg-fetch/dist/fetch.umd.js"(exports2, module2) {
+  "../../server/node_modules/whatwg-fetch/dist/fetch.umd.js"(exports2, module2) {
     (function(global2, factory) {
       typeof exports2 === "object" && typeof module2 !== "undefined" ? factory(exports2) : typeof define === "function" && define.amd ? define(["exports"], factory) : factory(global2.WHATWGFetch = {});
     })(exports2, function(exports3) {
@@ -39242,3690 +42925,7 @@ var require_fetch_umd = __commonJS({
   }
 });
 
-// server/node_modules/ws/lib/constants.js
-var require_constants4 = __commonJS({
-  "server/node_modules/ws/lib/constants.js"(exports2, module2) {
-    "use strict";
-    var BINARY_TYPES = ["nodebuffer", "arraybuffer", "fragments"];
-    var hasBlob = typeof Blob !== "undefined";
-    if (hasBlob) BINARY_TYPES.push("blob");
-    module2.exports = {
-      BINARY_TYPES,
-      CLOSE_TIMEOUT: 3e4,
-      EMPTY_BUFFER: Buffer.alloc(0),
-      GUID: "258EAFA5-E914-47DA-95CA-C5AB0DC85B11",
-      hasBlob,
-      kForOnEventAttribute: Symbol("kIsForOnEventAttribute"),
-      kListener: Symbol("kListener"),
-      kStatusCode: Symbol("status-code"),
-      kWebSocket: Symbol("websocket"),
-      NOOP: () => {
-      }
-    };
-  }
-});
-
-// server/node_modules/ws/lib/buffer-util.js
-var require_buffer_util = __commonJS({
-  "server/node_modules/ws/lib/buffer-util.js"(exports2, module2) {
-    "use strict";
-    var { EMPTY_BUFFER } = require_constants4();
-    var FastBuffer = Buffer[Symbol.species];
-    function concat(list, totalLength) {
-      if (list.length === 0) return EMPTY_BUFFER;
-      if (list.length === 1) return list[0];
-      const target = Buffer.allocUnsafe(totalLength);
-      let offset = 0;
-      for (let i = 0; i < list.length; i++) {
-        const buf = list[i];
-        target.set(buf, offset);
-        offset += buf.length;
-      }
-      if (offset < totalLength) {
-        return new FastBuffer(target.buffer, target.byteOffset, offset);
-      }
-      return target;
-    }
-    function _mask(source, mask, output, offset, length) {
-      for (let i = 0; i < length; i++) {
-        output[offset + i] = source[i] ^ mask[i & 3];
-      }
-    }
-    function _unmask(buffer, mask) {
-      for (let i = 0; i < buffer.length; i++) {
-        buffer[i] ^= mask[i & 3];
-      }
-    }
-    function toArrayBuffer(buf) {
-      if (buf.length === buf.buffer.byteLength) {
-        return buf.buffer;
-      }
-      return buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.length);
-    }
-    function toBuffer(data) {
-      toBuffer.readOnly = true;
-      if (Buffer.isBuffer(data)) return data;
-      let buf;
-      if (data instanceof ArrayBuffer) {
-        buf = new FastBuffer(data);
-      } else if (ArrayBuffer.isView(data)) {
-        buf = new FastBuffer(data.buffer, data.byteOffset, data.byteLength);
-      } else {
-        buf = Buffer.from(data);
-        toBuffer.readOnly = false;
-      }
-      return buf;
-    }
-    module2.exports = {
-      concat,
-      mask: _mask,
-      toArrayBuffer,
-      toBuffer,
-      unmask: _unmask
-    };
-    if (!process.env.WS_NO_BUFFER_UTIL) {
-      try {
-        const bufferUtil = require("bufferutil");
-        module2.exports.mask = function(source, mask, output, offset, length) {
-          if (length < 48) _mask(source, mask, output, offset, length);
-          else bufferUtil.mask(source, mask, output, offset, length);
-        };
-        module2.exports.unmask = function(buffer, mask) {
-          if (buffer.length < 32) _unmask(buffer, mask);
-          else bufferUtil.unmask(buffer, mask);
-        };
-      } catch (e) {
-      }
-    }
-  }
-});
-
-// server/node_modules/ws/lib/limiter.js
-var require_limiter = __commonJS({
-  "server/node_modules/ws/lib/limiter.js"(exports2, module2) {
-    "use strict";
-    var kDone = Symbol("kDone");
-    var kRun = Symbol("kRun");
-    var Limiter = class {
-      /**
-       * Creates a new `Limiter`.
-       *
-       * @param {Number} [concurrency=Infinity] The maximum number of jobs allowed
-       *     to run concurrently
-       */
-      constructor(concurrency) {
-        this[kDone] = () => {
-          this.pending--;
-          this[kRun]();
-        };
-        this.concurrency = concurrency || Infinity;
-        this.jobs = [];
-        this.pending = 0;
-      }
-      /**
-       * Adds a job to the queue.
-       *
-       * @param {Function} job The job to run
-       * @public
-       */
-      add(job) {
-        this.jobs.push(job);
-        this[kRun]();
-      }
-      /**
-       * Removes a job from the queue and runs it if possible.
-       *
-       * @private
-       */
-      [kRun]() {
-        if (this.pending === this.concurrency) return;
-        if (this.jobs.length) {
-          const job = this.jobs.shift();
-          this.pending++;
-          job(this[kDone]);
-        }
-      }
-    };
-    module2.exports = Limiter;
-  }
-});
-
-// server/node_modules/ws/lib/permessage-deflate.js
-var require_permessage_deflate = __commonJS({
-  "server/node_modules/ws/lib/permessage-deflate.js"(exports2, module2) {
-    "use strict";
-    var zlib = require("zlib");
-    var bufferUtil = require_buffer_util();
-    var Limiter = require_limiter();
-    var { kStatusCode } = require_constants4();
-    var FastBuffer = Buffer[Symbol.species];
-    var TRAILER = Buffer.from([0, 0, 255, 255]);
-    var kPerMessageDeflate = Symbol("permessage-deflate");
-    var kTotalLength = Symbol("total-length");
-    var kCallback = Symbol("callback");
-    var kBuffers = Symbol("buffers");
-    var kError = Symbol("error");
-    var zlibLimiter;
-    var PerMessageDeflate2 = class {
-      /**
-       * Creates a PerMessageDeflate instance.
-       *
-       * @param {Object} [options] Configuration options
-       * @param {(Boolean|Number)} [options.clientMaxWindowBits] Advertise support
-       *     for, or request, a custom client window size
-       * @param {Boolean} [options.clientNoContextTakeover=false] Advertise/
-       *     acknowledge disabling of client context takeover
-       * @param {Number} [options.concurrencyLimit=10] The number of concurrent
-       *     calls to zlib
-       * @param {Boolean} [options.isServer=false] Create the instance in either
-       *     server or client mode
-       * @param {Number} [options.maxPayload=0] The maximum allowed message length
-       * @param {(Boolean|Number)} [options.serverMaxWindowBits] Request/confirm the
-       *     use of a custom server window size
-       * @param {Boolean} [options.serverNoContextTakeover=false] Request/accept
-       *     disabling of server context takeover
-       * @param {Number} [options.threshold=1024] Size (in bytes) below which
-       *     messages should not be compressed if context takeover is disabled
-       * @param {Object} [options.zlibDeflateOptions] Options to pass to zlib on
-       *     deflate
-       * @param {Object} [options.zlibInflateOptions] Options to pass to zlib on
-       *     inflate
-       */
-      constructor(options) {
-        this._options = options || {};
-        this._threshold = this._options.threshold !== void 0 ? this._options.threshold : 1024;
-        this._maxPayload = this._options.maxPayload | 0;
-        this._isServer = !!this._options.isServer;
-        this._deflate = null;
-        this._inflate = null;
-        this.params = null;
-        if (!zlibLimiter) {
-          const concurrency = this._options.concurrencyLimit !== void 0 ? this._options.concurrencyLimit : 10;
-          zlibLimiter = new Limiter(concurrency);
-        }
-      }
-      /**
-       * @type {String}
-       */
-      static get extensionName() {
-        return "permessage-deflate";
-      }
-      /**
-       * Create an extension negotiation offer.
-       *
-       * @return {Object} Extension parameters
-       * @public
-       */
-      offer() {
-        const params = {};
-        if (this._options.serverNoContextTakeover) {
-          params.server_no_context_takeover = true;
-        }
-        if (this._options.clientNoContextTakeover) {
-          params.client_no_context_takeover = true;
-        }
-        if (this._options.serverMaxWindowBits) {
-          params.server_max_window_bits = this._options.serverMaxWindowBits;
-        }
-        if (this._options.clientMaxWindowBits) {
-          params.client_max_window_bits = this._options.clientMaxWindowBits;
-        } else if (this._options.clientMaxWindowBits == null) {
-          params.client_max_window_bits = true;
-        }
-        return params;
-      }
-      /**
-       * Accept an extension negotiation offer/response.
-       *
-       * @param {Array} configurations The extension negotiation offers/reponse
-       * @return {Object} Accepted configuration
-       * @public
-       */
-      accept(configurations) {
-        configurations = this.normalizeParams(configurations);
-        this.params = this._isServer ? this.acceptAsServer(configurations) : this.acceptAsClient(configurations);
-        return this.params;
-      }
-      /**
-       * Releases all resources used by the extension.
-       *
-       * @public
-       */
-      cleanup() {
-        if (this._inflate) {
-          this._inflate.close();
-          this._inflate = null;
-        }
-        if (this._deflate) {
-          const callback = this._deflate[kCallback];
-          this._deflate.close();
-          this._deflate = null;
-          if (callback) {
-            callback(
-              new Error(
-                "The deflate stream was closed while data was being processed"
-              )
-            );
-          }
-        }
-      }
-      /**
-       *  Accept an extension negotiation offer.
-       *
-       * @param {Array} offers The extension negotiation offers
-       * @return {Object} Accepted configuration
-       * @private
-       */
-      acceptAsServer(offers) {
-        const opts = this._options;
-        const accepted = offers.find((params) => {
-          if (opts.serverNoContextTakeover === false && params.server_no_context_takeover || params.server_max_window_bits && (opts.serverMaxWindowBits === false || typeof opts.serverMaxWindowBits === "number" && opts.serverMaxWindowBits > params.server_max_window_bits) || typeof opts.clientMaxWindowBits === "number" && (typeof params.client_max_window_bits === "number" ? opts.clientMaxWindowBits > params.client_max_window_bits : !params.client_max_window_bits)) {
-            return false;
-          }
-          return true;
-        });
-        if (!accepted) {
-          throw new Error("None of the extension offers can be accepted");
-        }
-        if (opts.serverNoContextTakeover) {
-          accepted.server_no_context_takeover = true;
-        }
-        if (opts.clientNoContextTakeover) {
-          accepted.client_no_context_takeover = true;
-        }
-        if (typeof opts.serverMaxWindowBits === "number") {
-          accepted.server_max_window_bits = opts.serverMaxWindowBits;
-        }
-        if (typeof opts.clientMaxWindowBits === "number") {
-          accepted.client_max_window_bits = opts.clientMaxWindowBits;
-        } else if (accepted.client_max_window_bits === true || opts.clientMaxWindowBits === false) {
-          delete accepted.client_max_window_bits;
-        }
-        return accepted;
-      }
-      /**
-       * Accept the extension negotiation response.
-       *
-       * @param {Array} response The extension negotiation response
-       * @return {Object} Accepted configuration
-       * @private
-       */
-      acceptAsClient(response) {
-        const params = response[0];
-        if (this._options.clientNoContextTakeover === false && params.client_no_context_takeover) {
-          throw new Error('Unexpected parameter "client_no_context_takeover"');
-        }
-        if (!params.client_max_window_bits) {
-          if (typeof this._options.clientMaxWindowBits === "number") {
-            params.client_max_window_bits = this._options.clientMaxWindowBits;
-          }
-        } else if (this._options.clientMaxWindowBits === false || typeof this._options.clientMaxWindowBits === "number" && params.client_max_window_bits > this._options.clientMaxWindowBits) {
-          throw new Error(
-            'Unexpected or invalid parameter "client_max_window_bits"'
-          );
-        }
-        return params;
-      }
-      /**
-       * Normalize parameters.
-       *
-       * @param {Array} configurations The extension negotiation offers/reponse
-       * @return {Array} The offers/response with normalized parameters
-       * @private
-       */
-      normalizeParams(configurations) {
-        configurations.forEach((params) => {
-          Object.keys(params).forEach((key) => {
-            let value = params[key];
-            if (value.length > 1) {
-              throw new Error(`Parameter "${key}" must have only a single value`);
-            }
-            value = value[0];
-            if (key === "client_max_window_bits") {
-              if (value !== true) {
-                const num4 = +value;
-                if (!Number.isInteger(num4) || num4 < 8 || num4 > 15) {
-                  throw new TypeError(
-                    `Invalid value for parameter "${key}": ${value}`
-                  );
-                }
-                value = num4;
-              } else if (!this._isServer) {
-                throw new TypeError(
-                  `Invalid value for parameter "${key}": ${value}`
-                );
-              }
-            } else if (key === "server_max_window_bits") {
-              const num4 = +value;
-              if (!Number.isInteger(num4) || num4 < 8 || num4 > 15) {
-                throw new TypeError(
-                  `Invalid value for parameter "${key}": ${value}`
-                );
-              }
-              value = num4;
-            } else if (key === "client_no_context_takeover" || key === "server_no_context_takeover") {
-              if (value !== true) {
-                throw new TypeError(
-                  `Invalid value for parameter "${key}": ${value}`
-                );
-              }
-            } else {
-              throw new Error(`Unknown parameter "${key}"`);
-            }
-            params[key] = value;
-          });
-        });
-        return configurations;
-      }
-      /**
-       * Decompress data. Concurrency limited.
-       *
-       * @param {Buffer} data Compressed data
-       * @param {Boolean} fin Specifies whether or not this is the last fragment
-       * @param {Function} callback Callback
-       * @public
-       */
-      decompress(data, fin, callback) {
-        zlibLimiter.add((done) => {
-          this._decompress(data, fin, (err, result) => {
-            done();
-            callback(err, result);
-          });
-        });
-      }
-      /**
-       * Compress data. Concurrency limited.
-       *
-       * @param {(Buffer|String)} data Data to compress
-       * @param {Boolean} fin Specifies whether or not this is the last fragment
-       * @param {Function} callback Callback
-       * @public
-       */
-      compress(data, fin, callback) {
-        zlibLimiter.add((done) => {
-          this._compress(data, fin, (err, result) => {
-            done();
-            callback(err, result);
-          });
-        });
-      }
-      /**
-       * Decompress data.
-       *
-       * @param {Buffer} data Compressed data
-       * @param {Boolean} fin Specifies whether or not this is the last fragment
-       * @param {Function} callback Callback
-       * @private
-       */
-      _decompress(data, fin, callback) {
-        const endpoint = this._isServer ? "client" : "server";
-        if (!this._inflate) {
-          const key = `${endpoint}_max_window_bits`;
-          const windowBits = typeof this.params[key] !== "number" ? zlib.Z_DEFAULT_WINDOWBITS : this.params[key];
-          this._inflate = zlib.createInflateRaw({
-            ...this._options.zlibInflateOptions,
-            windowBits
-          });
-          this._inflate[kPerMessageDeflate] = this;
-          this._inflate[kTotalLength] = 0;
-          this._inflate[kBuffers] = [];
-          this._inflate.on("error", inflateOnError);
-          this._inflate.on("data", inflateOnData);
-        }
-        this._inflate[kCallback] = callback;
-        this._inflate.write(data);
-        if (fin) this._inflate.write(TRAILER);
-        this._inflate.flush(() => {
-          const err = this._inflate[kError];
-          if (err) {
-            this._inflate.close();
-            this._inflate = null;
-            callback(err);
-            return;
-          }
-          const data2 = bufferUtil.concat(
-            this._inflate[kBuffers],
-            this._inflate[kTotalLength]
-          );
-          if (this._inflate._readableState.endEmitted) {
-            this._inflate.close();
-            this._inflate = null;
-          } else {
-            this._inflate[kTotalLength] = 0;
-            this._inflate[kBuffers] = [];
-            if (fin && this.params[`${endpoint}_no_context_takeover`]) {
-              this._inflate.reset();
-            }
-          }
-          callback(null, data2);
-        });
-      }
-      /**
-       * Compress data.
-       *
-       * @param {(Buffer|String)} data Data to compress
-       * @param {Boolean} fin Specifies whether or not this is the last fragment
-       * @param {Function} callback Callback
-       * @private
-       */
-      _compress(data, fin, callback) {
-        const endpoint = this._isServer ? "server" : "client";
-        if (!this._deflate) {
-          const key = `${endpoint}_max_window_bits`;
-          const windowBits = typeof this.params[key] !== "number" ? zlib.Z_DEFAULT_WINDOWBITS : this.params[key];
-          this._deflate = zlib.createDeflateRaw({
-            ...this._options.zlibDeflateOptions,
-            windowBits
-          });
-          this._deflate[kTotalLength] = 0;
-          this._deflate[kBuffers] = [];
-          this._deflate.on("data", deflateOnData);
-        }
-        this._deflate[kCallback] = callback;
-        this._deflate.write(data);
-        this._deflate.flush(zlib.Z_SYNC_FLUSH, () => {
-          if (!this._deflate) {
-            return;
-          }
-          let data2 = bufferUtil.concat(
-            this._deflate[kBuffers],
-            this._deflate[kTotalLength]
-          );
-          if (fin) {
-            data2 = new FastBuffer(data2.buffer, data2.byteOffset, data2.length - 4);
-          }
-          this._deflate[kCallback] = null;
-          this._deflate[kTotalLength] = 0;
-          this._deflate[kBuffers] = [];
-          if (fin && this.params[`${endpoint}_no_context_takeover`]) {
-            this._deflate.reset();
-          }
-          callback(null, data2);
-        });
-      }
-    };
-    module2.exports = PerMessageDeflate2;
-    function deflateOnData(chunk) {
-      this[kBuffers].push(chunk);
-      this[kTotalLength] += chunk.length;
-    }
-    function inflateOnData(chunk) {
-      this[kTotalLength] += chunk.length;
-      if (this[kPerMessageDeflate]._maxPayload < 1 || this[kTotalLength] <= this[kPerMessageDeflate]._maxPayload) {
-        this[kBuffers].push(chunk);
-        return;
-      }
-      this[kError] = new RangeError("Max payload size exceeded");
-      this[kError].code = "WS_ERR_UNSUPPORTED_MESSAGE_LENGTH";
-      this[kError][kStatusCode] = 1009;
-      this.removeListener("data", inflateOnData);
-      this.reset();
-    }
-    function inflateOnError(err) {
-      this[kPerMessageDeflate]._inflate = null;
-      if (this[kError]) {
-        this[kCallback](this[kError]);
-        return;
-      }
-      err[kStatusCode] = 1007;
-      this[kCallback](err);
-    }
-  }
-});
-
-// server/node_modules/ws/lib/validation.js
-var require_validation = __commonJS({
-  "server/node_modules/ws/lib/validation.js"(exports2, module2) {
-    "use strict";
-    var { isUtf8 } = require("buffer");
-    var { hasBlob } = require_constants4();
-    var tokenChars = [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      // 0 - 15
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      // 16 - 31
-      0,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      0,
-      1,
-      1,
-      0,
-      1,
-      1,
-      0,
-      // 32 - 47
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      // 48 - 63
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      // 64 - 79
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      0,
-      0,
-      1,
-      1,
-      // 80 - 95
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      // 96 - 111
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      1,
-      0,
-      1,
-      0
-      // 112 - 127
-    ];
-    function isValidStatusCode(code) {
-      return code >= 1e3 && code <= 1014 && code !== 1004 && code !== 1005 && code !== 1006 || code >= 3e3 && code <= 4999;
-    }
-    function _isValidUTF8(buf) {
-      const len = buf.length;
-      let i = 0;
-      while (i < len) {
-        if ((buf[i] & 128) === 0) {
-          i++;
-        } else if ((buf[i] & 224) === 192) {
-          if (i + 1 === len || (buf[i + 1] & 192) !== 128 || (buf[i] & 254) === 192) {
-            return false;
-          }
-          i += 2;
-        } else if ((buf[i] & 240) === 224) {
-          if (i + 2 >= len || (buf[i + 1] & 192) !== 128 || (buf[i + 2] & 192) !== 128 || buf[i] === 224 && (buf[i + 1] & 224) === 128 || // Overlong
-          buf[i] === 237 && (buf[i + 1] & 224) === 160) {
-            return false;
-          }
-          i += 3;
-        } else if ((buf[i] & 248) === 240) {
-          if (i + 3 >= len || (buf[i + 1] & 192) !== 128 || (buf[i + 2] & 192) !== 128 || (buf[i + 3] & 192) !== 128 || buf[i] === 240 && (buf[i + 1] & 240) === 128 || // Overlong
-          buf[i] === 244 && buf[i + 1] > 143 || buf[i] > 244) {
-            return false;
-          }
-          i += 4;
-        } else {
-          return false;
-        }
-      }
-      return true;
-    }
-    function isBlob(value) {
-      return hasBlob && typeof value === "object" && typeof value.arrayBuffer === "function" && typeof value.type === "string" && typeof value.stream === "function" && (value[Symbol.toStringTag] === "Blob" || value[Symbol.toStringTag] === "File");
-    }
-    module2.exports = {
-      isBlob,
-      isValidStatusCode,
-      isValidUTF8: _isValidUTF8,
-      tokenChars
-    };
-    if (isUtf8) {
-      module2.exports.isValidUTF8 = function(buf) {
-        return buf.length < 24 ? _isValidUTF8(buf) : isUtf8(buf);
-      };
-    } else if (!process.env.WS_NO_UTF_8_VALIDATE) {
-      try {
-        const isValidUTF8 = require("utf-8-validate");
-        module2.exports.isValidUTF8 = function(buf) {
-          return buf.length < 32 ? _isValidUTF8(buf) : isValidUTF8(buf);
-        };
-      } catch (e) {
-      }
-    }
-  }
-});
-
-// server/node_modules/ws/lib/receiver.js
-var require_receiver = __commonJS({
-  "server/node_modules/ws/lib/receiver.js"(exports2, module2) {
-    "use strict";
-    var { Writable } = require("stream");
-    var PerMessageDeflate2 = require_permessage_deflate();
-    var {
-      BINARY_TYPES,
-      EMPTY_BUFFER,
-      kStatusCode,
-      kWebSocket
-    } = require_constants4();
-    var { concat, toArrayBuffer, unmask } = require_buffer_util();
-    var { isValidStatusCode, isValidUTF8 } = require_validation();
-    var FastBuffer = Buffer[Symbol.species];
-    var GET_INFO = 0;
-    var GET_PAYLOAD_LENGTH_16 = 1;
-    var GET_PAYLOAD_LENGTH_64 = 2;
-    var GET_MASK = 3;
-    var GET_DATA = 4;
-    var INFLATING = 5;
-    var DEFER_EVENT = 6;
-    var Receiver2 = class extends Writable {
-      /**
-       * Creates a Receiver instance.
-       *
-       * @param {Object} [options] Options object
-       * @param {Boolean} [options.allowSynchronousEvents=true] Specifies whether
-       *     any of the `'message'`, `'ping'`, and `'pong'` events can be emitted
-       *     multiple times in the same tick
-       * @param {String} [options.binaryType=nodebuffer] The type for binary data
-       * @param {Object} [options.extensions] An object containing the negotiated
-       *     extensions
-       * @param {Boolean} [options.isServer=false] Specifies whether to operate in
-       *     client or server mode
-       * @param {Number} [options.maxBufferedChunks=0] The maximum number of
-       *     buffered data chunks
-       * @param {Number} [options.maxFragments=0] The maximum number of message
-       *     fragments
-       * @param {Number} [options.maxPayload=0] The maximum allowed message length
-       * @param {Boolean} [options.skipUTF8Validation=false] Specifies whether or
-       *     not to skip UTF-8 validation for text and close messages
-       */
-      constructor(options = {}) {
-        super();
-        this._allowSynchronousEvents = options.allowSynchronousEvents !== void 0 ? options.allowSynchronousEvents : true;
-        this._binaryType = options.binaryType || BINARY_TYPES[0];
-        this._extensions = options.extensions || {};
-        this._isServer = !!options.isServer;
-        this._maxBufferedChunks = options.maxBufferedChunks | 0;
-        this._maxFragments = options.maxFragments | 0;
-        this._maxPayload = options.maxPayload | 0;
-        this._skipUTF8Validation = !!options.skipUTF8Validation;
-        this[kWebSocket] = void 0;
-        this._bufferedBytes = 0;
-        this._buffers = [];
-        this._compressed = false;
-        this._payloadLength = 0;
-        this._mask = void 0;
-        this._fragmented = 0;
-        this._masked = false;
-        this._fin = false;
-        this._opcode = 0;
-        this._totalPayloadLength = 0;
-        this._messageLength = 0;
-        this._numFragments = 0;
-        this._fragments = [];
-        this._errored = false;
-        this._loop = false;
-        this._state = GET_INFO;
-      }
-      /**
-       * Implements `Writable.prototype._write()`.
-       *
-       * @param {Buffer} chunk The chunk of data to write
-       * @param {String} encoding The character encoding of `chunk`
-       * @param {Function} cb Callback
-       * @private
-       */
-      _write(chunk, encoding, cb) {
-        if (this._opcode === 8 && this._state == GET_INFO) return cb();
-        if (this._maxBufferedChunks > 0 && this._buffers.length >= this._maxBufferedChunks) {
-          cb(
-            this.createError(
-              RangeError,
-              "Too many buffered chunks",
-              false,
-              1008,
-              "WS_ERR_TOO_MANY_BUFFERED_PARTS"
-            )
-          );
-          return;
-        }
-        this._bufferedBytes += chunk.length;
-        this._buffers.push(chunk);
-        this.startLoop(cb);
-      }
-      /**
-       * Consumes `n` bytes from the buffered data.
-       *
-       * @param {Number} n The number of bytes to consume
-       * @return {Buffer} The consumed bytes
-       * @private
-       */
-      consume(n) {
-        this._bufferedBytes -= n;
-        if (n === this._buffers[0].length) return this._buffers.shift();
-        if (n < this._buffers[0].length) {
-          const buf = this._buffers[0];
-          this._buffers[0] = new FastBuffer(
-            buf.buffer,
-            buf.byteOffset + n,
-            buf.length - n
-          );
-          return new FastBuffer(buf.buffer, buf.byteOffset, n);
-        }
-        const dst = Buffer.allocUnsafe(n);
-        do {
-          const buf = this._buffers[0];
-          const offset = dst.length - n;
-          if (n >= buf.length) {
-            dst.set(this._buffers.shift(), offset);
-          } else {
-            dst.set(new Uint8Array(buf.buffer, buf.byteOffset, n), offset);
-            this._buffers[0] = new FastBuffer(
-              buf.buffer,
-              buf.byteOffset + n,
-              buf.length - n
-            );
-          }
-          n -= buf.length;
-        } while (n > 0);
-        return dst;
-      }
-      /**
-       * Starts the parsing loop.
-       *
-       * @param {Function} cb Callback
-       * @private
-       */
-      startLoop(cb) {
-        this._loop = true;
-        do {
-          switch (this._state) {
-            case GET_INFO:
-              this.getInfo(cb);
-              break;
-            case GET_PAYLOAD_LENGTH_16:
-              this.getPayloadLength16(cb);
-              break;
-            case GET_PAYLOAD_LENGTH_64:
-              this.getPayloadLength64(cb);
-              break;
-            case GET_MASK:
-              this.getMask();
-              break;
-            case GET_DATA:
-              this.getData(cb);
-              break;
-            case INFLATING:
-            case DEFER_EVENT:
-              this._loop = false;
-              return;
-          }
-        } while (this._loop);
-        if (!this._errored) cb();
-      }
-      /**
-       * Reads the first two bytes of a frame.
-       *
-       * @param {Function} cb Callback
-       * @private
-       */
-      getInfo(cb) {
-        if (this._bufferedBytes < 2) {
-          this._loop = false;
-          return;
-        }
-        const buf = this.consume(2);
-        if ((buf[0] & 48) !== 0) {
-          const error = this.createError(
-            RangeError,
-            "RSV2 and RSV3 must be clear",
-            true,
-            1002,
-            "WS_ERR_UNEXPECTED_RSV_2_3"
-          );
-          cb(error);
-          return;
-        }
-        const compressed = (buf[0] & 64) === 64;
-        if (compressed && !this._extensions[PerMessageDeflate2.extensionName]) {
-          const error = this.createError(
-            RangeError,
-            "RSV1 must be clear",
-            true,
-            1002,
-            "WS_ERR_UNEXPECTED_RSV_1"
-          );
-          cb(error);
-          return;
-        }
-        this._fin = (buf[0] & 128) === 128;
-        this._opcode = buf[0] & 15;
-        this._payloadLength = buf[1] & 127;
-        if (this._opcode === 0) {
-          if (compressed) {
-            const error = this.createError(
-              RangeError,
-              "RSV1 must be clear",
-              true,
-              1002,
-              "WS_ERR_UNEXPECTED_RSV_1"
-            );
-            cb(error);
-            return;
-          }
-          if (!this._fragmented) {
-            const error = this.createError(
-              RangeError,
-              "invalid opcode 0",
-              true,
-              1002,
-              "WS_ERR_INVALID_OPCODE"
-            );
-            cb(error);
-            return;
-          }
-          this._opcode = this._fragmented;
-        } else if (this._opcode === 1 || this._opcode === 2) {
-          if (this._fragmented) {
-            const error = this.createError(
-              RangeError,
-              `invalid opcode ${this._opcode}`,
-              true,
-              1002,
-              "WS_ERR_INVALID_OPCODE"
-            );
-            cb(error);
-            return;
-          }
-          this._compressed = compressed;
-        } else if (this._opcode > 7 && this._opcode < 11) {
-          if (!this._fin) {
-            const error = this.createError(
-              RangeError,
-              "FIN must be set",
-              true,
-              1002,
-              "WS_ERR_EXPECTED_FIN"
-            );
-            cb(error);
-            return;
-          }
-          if (compressed) {
-            const error = this.createError(
-              RangeError,
-              "RSV1 must be clear",
-              true,
-              1002,
-              "WS_ERR_UNEXPECTED_RSV_1"
-            );
-            cb(error);
-            return;
-          }
-          if (this._payloadLength > 125 || this._opcode === 8 && this._payloadLength === 1) {
-            const error = this.createError(
-              RangeError,
-              `invalid payload length ${this._payloadLength}`,
-              true,
-              1002,
-              "WS_ERR_INVALID_CONTROL_PAYLOAD_LENGTH"
-            );
-            cb(error);
-            return;
-          }
-        } else {
-          const error = this.createError(
-            RangeError,
-            `invalid opcode ${this._opcode}`,
-            true,
-            1002,
-            "WS_ERR_INVALID_OPCODE"
-          );
-          cb(error);
-          return;
-        }
-        if (!this._fin && !this._fragmented) this._fragmented = this._opcode;
-        this._masked = (buf[1] & 128) === 128;
-        if (this._isServer) {
-          if (!this._masked) {
-            const error = this.createError(
-              RangeError,
-              "MASK must be set",
-              true,
-              1002,
-              "WS_ERR_EXPECTED_MASK"
-            );
-            cb(error);
-            return;
-          }
-        } else if (this._masked) {
-          const error = this.createError(
-            RangeError,
-            "MASK must be clear",
-            true,
-            1002,
-            "WS_ERR_UNEXPECTED_MASK"
-          );
-          cb(error);
-          return;
-        }
-        if (this._payloadLength === 126) this._state = GET_PAYLOAD_LENGTH_16;
-        else if (this._payloadLength === 127) this._state = GET_PAYLOAD_LENGTH_64;
-        else this.haveLength(cb);
-      }
-      /**
-       * Gets extended payload length (7+16).
-       *
-       * @param {Function} cb Callback
-       * @private
-       */
-      getPayloadLength16(cb) {
-        if (this._bufferedBytes < 2) {
-          this._loop = false;
-          return;
-        }
-        this._payloadLength = this.consume(2).readUInt16BE(0);
-        this.haveLength(cb);
-      }
-      /**
-       * Gets extended payload length (7+64).
-       *
-       * @param {Function} cb Callback
-       * @private
-       */
-      getPayloadLength64(cb) {
-        if (this._bufferedBytes < 8) {
-          this._loop = false;
-          return;
-        }
-        const buf = this.consume(8);
-        const num4 = buf.readUInt32BE(0);
-        if (num4 > Math.pow(2, 53 - 32) - 1) {
-          const error = this.createError(
-            RangeError,
-            "Unsupported WebSocket frame: payload length > 2^53 - 1",
-            false,
-            1009,
-            "WS_ERR_UNSUPPORTED_DATA_PAYLOAD_LENGTH"
-          );
-          cb(error);
-          return;
-        }
-        this._payloadLength = num4 * Math.pow(2, 32) + buf.readUInt32BE(4);
-        this.haveLength(cb);
-      }
-      /**
-       * Payload length has been read.
-       *
-       * @param {Function} cb Callback
-       * @private
-       */
-      haveLength(cb) {
-        if (this._payloadLength && this._opcode < 8) {
-          this._totalPayloadLength += this._payloadLength;
-          if (this._totalPayloadLength > this._maxPayload && this._maxPayload > 0) {
-            const error = this.createError(
-              RangeError,
-              "Max payload size exceeded",
-              false,
-              1009,
-              "WS_ERR_UNSUPPORTED_MESSAGE_LENGTH"
-            );
-            cb(error);
-            return;
-          }
-        }
-        if (this._masked) this._state = GET_MASK;
-        else this._state = GET_DATA;
-      }
-      /**
-       * Reads mask bytes.
-       *
-       * @private
-       */
-      getMask() {
-        if (this._bufferedBytes < 4) {
-          this._loop = false;
-          return;
-        }
-        this._mask = this.consume(4);
-        this._state = GET_DATA;
-      }
-      /**
-       * Reads data bytes.
-       *
-       * @param {Function} cb Callback
-       * @private
-       */
-      getData(cb) {
-        let data = EMPTY_BUFFER;
-        if (this._payloadLength) {
-          if (this._bufferedBytes < this._payloadLength) {
-            this._loop = false;
-            return;
-          }
-          data = this.consume(this._payloadLength);
-          if (this._masked && (this._mask[0] | this._mask[1] | this._mask[2] | this._mask[3]) !== 0) {
-            unmask(data, this._mask);
-          }
-        }
-        if (this._opcode > 7) {
-          this.controlMessage(data, cb);
-          return;
-        }
-        if (this._maxFragments > 0 && ++this._numFragments > this._maxFragments) {
-          const error = this.createError(
-            RangeError,
-            "Too many message fragments",
-            false,
-            1008,
-            "WS_ERR_TOO_MANY_BUFFERED_PARTS"
-          );
-          cb(error);
-          return;
-        }
-        if (this._compressed) {
-          this._state = INFLATING;
-          this.decompress(data, cb);
-          return;
-        }
-        if (data.length) {
-          this._messageLength = this._totalPayloadLength;
-          this._fragments.push(data);
-        }
-        this.dataMessage(cb);
-      }
-      /**
-       * Decompresses data.
-       *
-       * @param {Buffer} data Compressed data
-       * @param {Function} cb Callback
-       * @private
-       */
-      decompress(data, cb) {
-        const perMessageDeflate = this._extensions[PerMessageDeflate2.extensionName];
-        perMessageDeflate.decompress(data, this._fin, (err, buf) => {
-          if (err) return cb(err);
-          if (buf.length) {
-            this._messageLength += buf.length;
-            if (this._messageLength > this._maxPayload && this._maxPayload > 0) {
-              const error = this.createError(
-                RangeError,
-                "Max payload size exceeded",
-                false,
-                1009,
-                "WS_ERR_UNSUPPORTED_MESSAGE_LENGTH"
-              );
-              cb(error);
-              return;
-            }
-            this._fragments.push(buf);
-          }
-          this.dataMessage(cb);
-          if (this._state === GET_INFO) this.startLoop(cb);
-        });
-      }
-      /**
-       * Handles a data message.
-       *
-       * @param {Function} cb Callback
-       * @private
-       */
-      dataMessage(cb) {
-        if (!this._fin) {
-          this._state = GET_INFO;
-          return;
-        }
-        const messageLength = this._messageLength;
-        const fragments = this._fragments;
-        this._totalPayloadLength = 0;
-        this._messageLength = 0;
-        this._fragmented = 0;
-        this._numFragments = 0;
-        this._fragments = [];
-        if (this._opcode === 2) {
-          let data;
-          if (this._binaryType === "nodebuffer") {
-            data = concat(fragments, messageLength);
-          } else if (this._binaryType === "arraybuffer") {
-            data = toArrayBuffer(concat(fragments, messageLength));
-          } else if (this._binaryType === "blob") {
-            data = new Blob(fragments);
-          } else {
-            data = fragments;
-          }
-          if (this._allowSynchronousEvents) {
-            this.emit("message", data, true);
-            this._state = GET_INFO;
-          } else {
-            this._state = DEFER_EVENT;
-            setImmediate(() => {
-              this.emit("message", data, true);
-              this._state = GET_INFO;
-              this.startLoop(cb);
-            });
-          }
-        } else {
-          const buf = concat(fragments, messageLength);
-          if (!this._skipUTF8Validation && !isValidUTF8(buf)) {
-            const error = this.createError(
-              Error,
-              "invalid UTF-8 sequence",
-              true,
-              1007,
-              "WS_ERR_INVALID_UTF8"
-            );
-            cb(error);
-            return;
-          }
-          if (this._state === INFLATING || this._allowSynchronousEvents) {
-            this.emit("message", buf, false);
-            this._state = GET_INFO;
-          } else {
-            this._state = DEFER_EVENT;
-            setImmediate(() => {
-              this.emit("message", buf, false);
-              this._state = GET_INFO;
-              this.startLoop(cb);
-            });
-          }
-        }
-      }
-      /**
-       * Handles a control message.
-       *
-       * @param {Buffer} data Data to handle
-       * @return {(Error|RangeError|undefined)} A possible error
-       * @private
-       */
-      controlMessage(data, cb) {
-        if (this._opcode === 8) {
-          if (data.length === 0) {
-            this._loop = false;
-            this.emit("conclude", 1005, EMPTY_BUFFER);
-            this.end();
-          } else {
-            const code = data.readUInt16BE(0);
-            if (!isValidStatusCode(code)) {
-              const error = this.createError(
-                RangeError,
-                `invalid status code ${code}`,
-                true,
-                1002,
-                "WS_ERR_INVALID_CLOSE_CODE"
-              );
-              cb(error);
-              return;
-            }
-            const buf = new FastBuffer(
-              data.buffer,
-              data.byteOffset + 2,
-              data.length - 2
-            );
-            if (!this._skipUTF8Validation && !isValidUTF8(buf)) {
-              const error = this.createError(
-                Error,
-                "invalid UTF-8 sequence",
-                true,
-                1007,
-                "WS_ERR_INVALID_UTF8"
-              );
-              cb(error);
-              return;
-            }
-            this._loop = false;
-            this.emit("conclude", code, buf);
-            this.end();
-          }
-          this._state = GET_INFO;
-          return;
-        }
-        if (this._allowSynchronousEvents) {
-          this.emit(this._opcode === 9 ? "ping" : "pong", data);
-          this._state = GET_INFO;
-        } else {
-          this._state = DEFER_EVENT;
-          setImmediate(() => {
-            this.emit(this._opcode === 9 ? "ping" : "pong", data);
-            this._state = GET_INFO;
-            this.startLoop(cb);
-          });
-        }
-      }
-      /**
-       * Builds an error object.
-       *
-       * @param {function(new:Error|RangeError)} ErrorCtor The error constructor
-       * @param {String} message The error message
-       * @param {Boolean} prefix Specifies whether or not to add a default prefix to
-       *     `message`
-       * @param {Number} statusCode The status code
-       * @param {String} errorCode The exposed error code
-       * @return {(Error|RangeError)} The error
-       * @private
-       */
-      createError(ErrorCtor, message, prefix, statusCode, errorCode) {
-        this._loop = false;
-        this._errored = true;
-        const err = new ErrorCtor(
-          prefix ? `Invalid WebSocket frame: ${message}` : message
-        );
-        Error.captureStackTrace(err, this.createError);
-        err.code = errorCode;
-        err[kStatusCode] = statusCode;
-        return err;
-      }
-    };
-    module2.exports = Receiver2;
-  }
-});
-
-// server/node_modules/ws/lib/sender.js
-var require_sender = __commonJS({
-  "server/node_modules/ws/lib/sender.js"(exports2, module2) {
-    "use strict";
-    var { Duplex } = require("stream");
-    var { randomFillSync } = require("crypto");
-    var {
-      types: { isUint8Array }
-    } = require("util");
-    var PerMessageDeflate2 = require_permessage_deflate();
-    var { EMPTY_BUFFER, kWebSocket, NOOP } = require_constants4();
-    var { isBlob, isValidStatusCode } = require_validation();
-    var { mask: applyMask, toBuffer } = require_buffer_util();
-    var kByteLength = Symbol("kByteLength");
-    var maskBuffer = Buffer.alloc(4);
-    var RANDOM_POOL_SIZE = 8 * 1024;
-    var randomPool;
-    var randomPoolPointer = RANDOM_POOL_SIZE;
-    var DEFAULT = 0;
-    var DEFLATING = 1;
-    var GET_BLOB_DATA = 2;
-    var Sender2 = class _Sender {
-      /**
-       * Creates a Sender instance.
-       *
-       * @param {Duplex} socket The connection socket
-       * @param {Object} [extensions] An object containing the negotiated extensions
-       * @param {Function} [generateMask] The function used to generate the masking
-       *     key
-       */
-      constructor(socket, extensions, generateMask) {
-        this._extensions = extensions || {};
-        if (generateMask) {
-          this._generateMask = generateMask;
-          this._maskBuffer = Buffer.alloc(4);
-        }
-        this._socket = socket;
-        this._firstFragment = true;
-        this._compress = false;
-        this._bufferedBytes = 0;
-        this._queue = [];
-        this._state = DEFAULT;
-        this.onerror = NOOP;
-        this[kWebSocket] = void 0;
-      }
-      /**
-       * Frames a piece of data according to the HyBi WebSocket protocol.
-       *
-       * @param {(Buffer|String)} data The data to frame
-       * @param {Object} options Options object
-       * @param {Boolean} [options.fin=false] Specifies whether or not to set the
-       *     FIN bit
-       * @param {Function} [options.generateMask] The function used to generate the
-       *     masking key
-       * @param {Boolean} [options.mask=false] Specifies whether or not to mask
-       *     `data`
-       * @param {Buffer} [options.maskBuffer] The buffer used to store the masking
-       *     key
-       * @param {Number} options.opcode The opcode
-       * @param {Boolean} [options.readOnly=false] Specifies whether `data` can be
-       *     modified
-       * @param {Boolean} [options.rsv1=false] Specifies whether or not to set the
-       *     RSV1 bit
-       * @return {(Buffer|String)[]} The framed data
-       * @public
-       */
-      static frame(data, options) {
-        let mask;
-        let merge = false;
-        let offset = 2;
-        let skipMasking = false;
-        if (options.mask) {
-          mask = options.maskBuffer || maskBuffer;
-          if (options.generateMask) {
-            options.generateMask(mask);
-          } else {
-            if (randomPoolPointer === RANDOM_POOL_SIZE) {
-              if (randomPool === void 0) {
-                randomPool = Buffer.alloc(RANDOM_POOL_SIZE);
-              }
-              randomFillSync(randomPool, 0, RANDOM_POOL_SIZE);
-              randomPoolPointer = 0;
-            }
-            mask[0] = randomPool[randomPoolPointer++];
-            mask[1] = randomPool[randomPoolPointer++];
-            mask[2] = randomPool[randomPoolPointer++];
-            mask[3] = randomPool[randomPoolPointer++];
-          }
-          skipMasking = (mask[0] | mask[1] | mask[2] | mask[3]) === 0;
-          offset = 6;
-        }
-        let dataLength;
-        if (typeof data === "string") {
-          if ((!options.mask || skipMasking) && options[kByteLength] !== void 0) {
-            dataLength = options[kByteLength];
-          } else {
-            data = Buffer.from(data);
-            dataLength = data.length;
-          }
-        } else {
-          dataLength = data.length;
-          merge = options.mask && options.readOnly && !skipMasking;
-        }
-        let payloadLength = dataLength;
-        if (dataLength >= 65536) {
-          offset += 8;
-          payloadLength = 127;
-        } else if (dataLength > 125) {
-          offset += 2;
-          payloadLength = 126;
-        }
-        const target = Buffer.allocUnsafe(merge ? dataLength + offset : offset);
-        target[0] = options.fin ? options.opcode | 128 : options.opcode;
-        if (options.rsv1) target[0] |= 64;
-        target[1] = payloadLength;
-        if (payloadLength === 126) {
-          target.writeUInt16BE(dataLength, 2);
-        } else if (payloadLength === 127) {
-          target[2] = target[3] = 0;
-          target.writeUIntBE(dataLength, 4, 6);
-        }
-        if (!options.mask) return [target, data];
-        target[1] |= 128;
-        target[offset - 4] = mask[0];
-        target[offset - 3] = mask[1];
-        target[offset - 2] = mask[2];
-        target[offset - 1] = mask[3];
-        if (skipMasking) return [target, data];
-        if (merge) {
-          applyMask(data, mask, target, offset, dataLength);
-          return [target];
-        }
-        applyMask(data, mask, data, 0, dataLength);
-        return [target, data];
-      }
-      /**
-       * Sends a close message to the other peer.
-       *
-       * @param {Number} [code] The status code component of the body
-       * @param {(String|Buffer)} [data] The message component of the body
-       * @param {Boolean} [mask=false] Specifies whether or not to mask the message
-       * @param {Function} [cb] Callback
-       * @public
-       */
-      close(code, data, mask, cb) {
-        let buf;
-        if (code === void 0) {
-          buf = EMPTY_BUFFER;
-        } else if (typeof code !== "number" || !isValidStatusCode(code)) {
-          throw new TypeError("First argument must be a valid error code number");
-        } else if (data === void 0 || !data.length) {
-          buf = Buffer.allocUnsafe(2);
-          buf.writeUInt16BE(code, 0);
-        } else {
-          const length = Buffer.byteLength(data);
-          if (length > 123) {
-            throw new RangeError("The message must not be greater than 123 bytes");
-          }
-          buf = Buffer.allocUnsafe(2 + length);
-          buf.writeUInt16BE(code, 0);
-          if (typeof data === "string") {
-            buf.write(data, 2);
-          } else if (isUint8Array(data)) {
-            buf.set(data, 2);
-          } else {
-            throw new TypeError("Second argument must be a string or a Uint8Array");
-          }
-        }
-        const options = {
-          [kByteLength]: buf.length,
-          fin: true,
-          generateMask: this._generateMask,
-          mask,
-          maskBuffer: this._maskBuffer,
-          opcode: 8,
-          readOnly: false,
-          rsv1: false
-        };
-        if (this._state !== DEFAULT) {
-          this.enqueue([this.dispatch, buf, false, options, cb]);
-        } else {
-          this.sendFrame(_Sender.frame(buf, options), cb);
-        }
-      }
-      /**
-       * Sends a ping message to the other peer.
-       *
-       * @param {*} data The message to send
-       * @param {Boolean} [mask=false] Specifies whether or not to mask `data`
-       * @param {Function} [cb] Callback
-       * @public
-       */
-      ping(data, mask, cb) {
-        let byteLength;
-        let readOnly;
-        if (typeof data === "string") {
-          byteLength = Buffer.byteLength(data);
-          readOnly = false;
-        } else if (isBlob(data)) {
-          byteLength = data.size;
-          readOnly = false;
-        } else {
-          data = toBuffer(data);
-          byteLength = data.length;
-          readOnly = toBuffer.readOnly;
-        }
-        if (byteLength > 125) {
-          throw new RangeError("The data size must not be greater than 125 bytes");
-        }
-        const options = {
-          [kByteLength]: byteLength,
-          fin: true,
-          generateMask: this._generateMask,
-          mask,
-          maskBuffer: this._maskBuffer,
-          opcode: 9,
-          readOnly,
-          rsv1: false
-        };
-        if (isBlob(data)) {
-          if (this._state !== DEFAULT) {
-            this.enqueue([this.getBlobData, data, false, options, cb]);
-          } else {
-            this.getBlobData(data, false, options, cb);
-          }
-        } else if (this._state !== DEFAULT) {
-          this.enqueue([this.dispatch, data, false, options, cb]);
-        } else {
-          this.sendFrame(_Sender.frame(data, options), cb);
-        }
-      }
-      /**
-       * Sends a pong message to the other peer.
-       *
-       * @param {*} data The message to send
-       * @param {Boolean} [mask=false] Specifies whether or not to mask `data`
-       * @param {Function} [cb] Callback
-       * @public
-       */
-      pong(data, mask, cb) {
-        let byteLength;
-        let readOnly;
-        if (typeof data === "string") {
-          byteLength = Buffer.byteLength(data);
-          readOnly = false;
-        } else if (isBlob(data)) {
-          byteLength = data.size;
-          readOnly = false;
-        } else {
-          data = toBuffer(data);
-          byteLength = data.length;
-          readOnly = toBuffer.readOnly;
-        }
-        if (byteLength > 125) {
-          throw new RangeError("The data size must not be greater than 125 bytes");
-        }
-        const options = {
-          [kByteLength]: byteLength,
-          fin: true,
-          generateMask: this._generateMask,
-          mask,
-          maskBuffer: this._maskBuffer,
-          opcode: 10,
-          readOnly,
-          rsv1: false
-        };
-        if (isBlob(data)) {
-          if (this._state !== DEFAULT) {
-            this.enqueue([this.getBlobData, data, false, options, cb]);
-          } else {
-            this.getBlobData(data, false, options, cb);
-          }
-        } else if (this._state !== DEFAULT) {
-          this.enqueue([this.dispatch, data, false, options, cb]);
-        } else {
-          this.sendFrame(_Sender.frame(data, options), cb);
-        }
-      }
-      /**
-       * Sends a data message to the other peer.
-       *
-       * @param {*} data The message to send
-       * @param {Object} options Options object
-       * @param {Boolean} [options.binary=false] Specifies whether `data` is binary
-       *     or text
-       * @param {Boolean} [options.compress=false] Specifies whether or not to
-       *     compress `data`
-       * @param {Boolean} [options.fin=false] Specifies whether the fragment is the
-       *     last one
-       * @param {Boolean} [options.mask=false] Specifies whether or not to mask
-       *     `data`
-       * @param {Function} [cb] Callback
-       * @public
-       */
-      send(data, options, cb) {
-        const perMessageDeflate = this._extensions[PerMessageDeflate2.extensionName];
-        let opcode = options.binary ? 2 : 1;
-        let rsv1 = options.compress;
-        let byteLength;
-        let readOnly;
-        if (typeof data === "string") {
-          byteLength = Buffer.byteLength(data);
-          readOnly = false;
-        } else if (isBlob(data)) {
-          byteLength = data.size;
-          readOnly = false;
-        } else {
-          data = toBuffer(data);
-          byteLength = data.length;
-          readOnly = toBuffer.readOnly;
-        }
-        if (this._firstFragment) {
-          this._firstFragment = false;
-          if (rsv1 && perMessageDeflate && perMessageDeflate.params[perMessageDeflate._isServer ? "server_no_context_takeover" : "client_no_context_takeover"]) {
-            rsv1 = byteLength >= perMessageDeflate._threshold;
-          }
-          this._compress = rsv1;
-        } else {
-          rsv1 = false;
-          opcode = 0;
-        }
-        if (options.fin) this._firstFragment = true;
-        const opts = {
-          [kByteLength]: byteLength,
-          fin: options.fin,
-          generateMask: this._generateMask,
-          mask: options.mask,
-          maskBuffer: this._maskBuffer,
-          opcode,
-          readOnly,
-          rsv1
-        };
-        if (isBlob(data)) {
-          if (this._state !== DEFAULT) {
-            this.enqueue([this.getBlobData, data, this._compress, opts, cb]);
-          } else {
-            this.getBlobData(data, this._compress, opts, cb);
-          }
-        } else if (this._state !== DEFAULT) {
-          this.enqueue([this.dispatch, data, this._compress, opts, cb]);
-        } else {
-          this.dispatch(data, this._compress, opts, cb);
-        }
-      }
-      /**
-       * Gets the contents of a blob as binary data.
-       *
-       * @param {Blob} blob The blob
-       * @param {Boolean} [compress=false] Specifies whether or not to compress
-       *     the data
-       * @param {Object} options Options object
-       * @param {Boolean} [options.fin=false] Specifies whether or not to set the
-       *     FIN bit
-       * @param {Function} [options.generateMask] The function used to generate the
-       *     masking key
-       * @param {Boolean} [options.mask=false] Specifies whether or not to mask
-       *     `data`
-       * @param {Buffer} [options.maskBuffer] The buffer used to store the masking
-       *     key
-       * @param {Number} options.opcode The opcode
-       * @param {Boolean} [options.readOnly=false] Specifies whether `data` can be
-       *     modified
-       * @param {Boolean} [options.rsv1=false] Specifies whether or not to set the
-       *     RSV1 bit
-       * @param {Function} [cb] Callback
-       * @private
-       */
-      getBlobData(blob, compress, options, cb) {
-        this._bufferedBytes += options[kByteLength];
-        this._state = GET_BLOB_DATA;
-        blob.arrayBuffer().then((arrayBuffer) => {
-          if (this._socket.destroyed) {
-            const err = new Error(
-              "The socket was closed while the blob was being read"
-            );
-            process.nextTick(callCallbacks, this, err, cb);
-            return;
-          }
-          this._bufferedBytes -= options[kByteLength];
-          const data = toBuffer(arrayBuffer);
-          if (!compress) {
-            this._state = DEFAULT;
-            this.sendFrame(_Sender.frame(data, options), cb);
-            this.dequeue();
-          } else {
-            this.dispatch(data, compress, options, cb);
-          }
-        }).catch((err) => {
-          process.nextTick(onError, this, err, cb);
-        });
-      }
-      /**
-       * Dispatches a message.
-       *
-       * @param {(Buffer|String)} data The message to send
-       * @param {Boolean} [compress=false] Specifies whether or not to compress
-       *     `data`
-       * @param {Object} options Options object
-       * @param {Boolean} [options.fin=false] Specifies whether or not to set the
-       *     FIN bit
-       * @param {Function} [options.generateMask] The function used to generate the
-       *     masking key
-       * @param {Boolean} [options.mask=false] Specifies whether or not to mask
-       *     `data`
-       * @param {Buffer} [options.maskBuffer] The buffer used to store the masking
-       *     key
-       * @param {Number} options.opcode The opcode
-       * @param {Boolean} [options.readOnly=false] Specifies whether `data` can be
-       *     modified
-       * @param {Boolean} [options.rsv1=false] Specifies whether or not to set the
-       *     RSV1 bit
-       * @param {Function} [cb] Callback
-       * @private
-       */
-      dispatch(data, compress, options, cb) {
-        if (!compress) {
-          this.sendFrame(_Sender.frame(data, options), cb);
-          return;
-        }
-        const perMessageDeflate = this._extensions[PerMessageDeflate2.extensionName];
-        this._bufferedBytes += options[kByteLength];
-        this._state = DEFLATING;
-        perMessageDeflate.compress(data, options.fin, (_, buf) => {
-          if (this._socket.destroyed) {
-            const err = new Error(
-              "The socket was closed while data was being compressed"
-            );
-            callCallbacks(this, err, cb);
-            return;
-          }
-          this._bufferedBytes -= options[kByteLength];
-          this._state = DEFAULT;
-          options.readOnly = false;
-          this.sendFrame(_Sender.frame(buf, options), cb);
-          this.dequeue();
-        });
-      }
-      /**
-       * Executes queued send operations.
-       *
-       * @private
-       */
-      dequeue() {
-        while (this._state === DEFAULT && this._queue.length) {
-          const params = this._queue.shift();
-          this._bufferedBytes -= params[3][kByteLength];
-          Reflect.apply(params[0], this, params.slice(1));
-        }
-      }
-      /**
-       * Enqueues a send operation.
-       *
-       * @param {Array} params Send operation parameters.
-       * @private
-       */
-      enqueue(params) {
-        this._bufferedBytes += params[3][kByteLength];
-        this._queue.push(params);
-      }
-      /**
-       * Sends a frame.
-       *
-       * @param {(Buffer | String)[]} list The frame to send
-       * @param {Function} [cb] Callback
-       * @private
-       */
-      sendFrame(list, cb) {
-        if (list.length === 2) {
-          this._socket.cork();
-          this._socket.write(list[0]);
-          this._socket.write(list[1], cb);
-          this._socket.uncork();
-        } else {
-          this._socket.write(list[0], cb);
-        }
-      }
-    };
-    module2.exports = Sender2;
-    function callCallbacks(sender, err, cb) {
-      if (typeof cb === "function") cb(err);
-      for (let i = 0; i < sender._queue.length; i++) {
-        const params = sender._queue[i];
-        const callback = params[params.length - 1];
-        if (typeof callback === "function") callback(err);
-      }
-    }
-    function onError(sender, err, cb) {
-      callCallbacks(sender, err, cb);
-      sender.onerror(err);
-    }
-  }
-});
-
-// server/node_modules/ws/lib/event-target.js
-var require_event_target = __commonJS({
-  "server/node_modules/ws/lib/event-target.js"(exports2, module2) {
-    "use strict";
-    var { kForOnEventAttribute, kListener } = require_constants4();
-    var kCode = Symbol("kCode");
-    var kData = Symbol("kData");
-    var kError = Symbol("kError");
-    var kMessage = Symbol("kMessage");
-    var kReason = Symbol("kReason");
-    var kTarget = Symbol("kTarget");
-    var kType = Symbol("kType");
-    var kWasClean = Symbol("kWasClean");
-    var Event = class {
-      /**
-       * Create a new `Event`.
-       *
-       * @param {String} type The name of the event
-       * @throws {TypeError} If the `type` argument is not specified
-       */
-      constructor(type) {
-        this[kTarget] = null;
-        this[kType] = type;
-      }
-      /**
-       * @type {*}
-       */
-      get target() {
-        return this[kTarget];
-      }
-      /**
-       * @type {String}
-       */
-      get type() {
-        return this[kType];
-      }
-    };
-    Object.defineProperty(Event.prototype, "target", { enumerable: true });
-    Object.defineProperty(Event.prototype, "type", { enumerable: true });
-    var CloseEvent = class extends Event {
-      /**
-       * Create a new `CloseEvent`.
-       *
-       * @param {String} type The name of the event
-       * @param {Object} [options] A dictionary object that allows for setting
-       *     attributes via object members of the same name
-       * @param {Number} [options.code=0] The status code explaining why the
-       *     connection was closed
-       * @param {String} [options.reason=''] A human-readable string explaining why
-       *     the connection was closed
-       * @param {Boolean} [options.wasClean=false] Indicates whether or not the
-       *     connection was cleanly closed
-       */
-      constructor(type, options = {}) {
-        super(type);
-        this[kCode] = options.code === void 0 ? 0 : options.code;
-        this[kReason] = options.reason === void 0 ? "" : options.reason;
-        this[kWasClean] = options.wasClean === void 0 ? false : options.wasClean;
-      }
-      /**
-       * @type {Number}
-       */
-      get code() {
-        return this[kCode];
-      }
-      /**
-       * @type {String}
-       */
-      get reason() {
-        return this[kReason];
-      }
-      /**
-       * @type {Boolean}
-       */
-      get wasClean() {
-        return this[kWasClean];
-      }
-    };
-    Object.defineProperty(CloseEvent.prototype, "code", { enumerable: true });
-    Object.defineProperty(CloseEvent.prototype, "reason", { enumerable: true });
-    Object.defineProperty(CloseEvent.prototype, "wasClean", { enumerable: true });
-    var ErrorEvent = class extends Event {
-      /**
-       * Create a new `ErrorEvent`.
-       *
-       * @param {String} type The name of the event
-       * @param {Object} [options] A dictionary object that allows for setting
-       *     attributes via object members of the same name
-       * @param {*} [options.error=null] The error that generated this event
-       * @param {String} [options.message=''] The error message
-       */
-      constructor(type, options = {}) {
-        super(type);
-        this[kError] = options.error === void 0 ? null : options.error;
-        this[kMessage] = options.message === void 0 ? "" : options.message;
-      }
-      /**
-       * @type {*}
-       */
-      get error() {
-        return this[kError];
-      }
-      /**
-       * @type {String}
-       */
-      get message() {
-        return this[kMessage];
-      }
-    };
-    Object.defineProperty(ErrorEvent.prototype, "error", { enumerable: true });
-    Object.defineProperty(ErrorEvent.prototype, "message", { enumerable: true });
-    var MessageEvent = class extends Event {
-      /**
-       * Create a new `MessageEvent`.
-       *
-       * @param {String} type The name of the event
-       * @param {Object} [options] A dictionary object that allows for setting
-       *     attributes via object members of the same name
-       * @param {*} [options.data=null] The message content
-       */
-      constructor(type, options = {}) {
-        super(type);
-        this[kData] = options.data === void 0 ? null : options.data;
-      }
-      /**
-       * @type {*}
-       */
-      get data() {
-        return this[kData];
-      }
-    };
-    Object.defineProperty(MessageEvent.prototype, "data", { enumerable: true });
-    var EventTarget = {
-      /**
-       * Register an event listener.
-       *
-       * @param {String} type A string representing the event type to listen for
-       * @param {(Function|Object)} handler The listener to add
-       * @param {Object} [options] An options object specifies characteristics about
-       *     the event listener
-       * @param {Boolean} [options.once=false] A `Boolean` indicating that the
-       *     listener should be invoked at most once after being added. If `true`,
-       *     the listener would be automatically removed when invoked.
-       * @public
-       */
-      addEventListener(type, handler, options = {}) {
-        for (const listener of this.listeners(type)) {
-          if (!options[kForOnEventAttribute] && listener[kListener] === handler && !listener[kForOnEventAttribute]) {
-            return;
-          }
-        }
-        let wrapper;
-        if (type === "message") {
-          wrapper = function onMessage(data, isBinary) {
-            const event = new MessageEvent("message", {
-              data: isBinary ? data : data.toString()
-            });
-            event[kTarget] = this;
-            callListener(handler, this, event);
-          };
-        } else if (type === "close") {
-          wrapper = function onClose(code, message) {
-            const event = new CloseEvent("close", {
-              code,
-              reason: message.toString(),
-              wasClean: this._closeFrameReceived && this._closeFrameSent
-            });
-            event[kTarget] = this;
-            callListener(handler, this, event);
-          };
-        } else if (type === "error") {
-          wrapper = function onError(error) {
-            const event = new ErrorEvent("error", {
-              error,
-              message: error.message
-            });
-            event[kTarget] = this;
-            callListener(handler, this, event);
-          };
-        } else if (type === "open") {
-          wrapper = function onOpen() {
-            const event = new Event("open");
-            event[kTarget] = this;
-            callListener(handler, this, event);
-          };
-        } else {
-          return;
-        }
-        wrapper[kForOnEventAttribute] = !!options[kForOnEventAttribute];
-        wrapper[kListener] = handler;
-        if (options.once) {
-          this.once(type, wrapper);
-        } else {
-          this.on(type, wrapper);
-        }
-      },
-      /**
-       * Remove an event listener.
-       *
-       * @param {String} type A string representing the event type to remove
-       * @param {(Function|Object)} handler The listener to remove
-       * @public
-       */
-      removeEventListener(type, handler) {
-        for (const listener of this.listeners(type)) {
-          if (listener[kListener] === handler && !listener[kForOnEventAttribute]) {
-            this.removeListener(type, listener);
-            break;
-          }
-        }
-      }
-    };
-    module2.exports = {
-      CloseEvent,
-      ErrorEvent,
-      Event,
-      EventTarget,
-      MessageEvent
-    };
-    function callListener(listener, thisArg, event) {
-      if (typeof listener === "object" && listener.handleEvent) {
-        listener.handleEvent.call(listener, event);
-      } else {
-        listener.call(thisArg, event);
-      }
-    }
-  }
-});
-
-// server/node_modules/ws/lib/extension.js
-var require_extension = __commonJS({
-  "server/node_modules/ws/lib/extension.js"(exports2, module2) {
-    "use strict";
-    var { tokenChars } = require_validation();
-    function push(dest, name, elem) {
-      if (dest[name] === void 0) dest[name] = [elem];
-      else dest[name].push(elem);
-    }
-    function parse2(header) {
-      const offers = /* @__PURE__ */ Object.create(null);
-      let params = /* @__PURE__ */ Object.create(null);
-      let mustUnescape = false;
-      let isEscaping = false;
-      let inQuotes = false;
-      let extensionName;
-      let paramName;
-      let start2 = -1;
-      let code = -1;
-      let end = -1;
-      let i = 0;
-      for (; i < header.length; i++) {
-        code = header.charCodeAt(i);
-        if (extensionName === void 0) {
-          if (end === -1 && tokenChars[code] === 1) {
-            if (start2 === -1) start2 = i;
-          } else if (i !== 0 && (code === 32 || code === 9)) {
-            if (end === -1 && start2 !== -1) end = i;
-          } else if (code === 59 || code === 44) {
-            if (start2 === -1) {
-              throw new SyntaxError(`Unexpected character at index ${i}`);
-            }
-            if (end === -1) end = i;
-            const name = header.slice(start2, end);
-            if (code === 44) {
-              push(offers, name, params);
-              params = /* @__PURE__ */ Object.create(null);
-            } else {
-              extensionName = name;
-            }
-            start2 = end = -1;
-          } else {
-            throw new SyntaxError(`Unexpected character at index ${i}`);
-          }
-        } else if (paramName === void 0) {
-          if (end === -1 && tokenChars[code] === 1) {
-            if (start2 === -1) start2 = i;
-          } else if (code === 32 || code === 9) {
-            if (end === -1 && start2 !== -1) end = i;
-          } else if (code === 59 || code === 44) {
-            if (start2 === -1) {
-              throw new SyntaxError(`Unexpected character at index ${i}`);
-            }
-            if (end === -1) end = i;
-            push(params, header.slice(start2, end), true);
-            if (code === 44) {
-              push(offers, extensionName, params);
-              params = /* @__PURE__ */ Object.create(null);
-              extensionName = void 0;
-            }
-            start2 = end = -1;
-          } else if (code === 61 && start2 !== -1 && end === -1) {
-            paramName = header.slice(start2, i);
-            start2 = end = -1;
-          } else {
-            throw new SyntaxError(`Unexpected character at index ${i}`);
-          }
-        } else {
-          if (isEscaping) {
-            if (tokenChars[code] !== 1) {
-              throw new SyntaxError(`Unexpected character at index ${i}`);
-            }
-            if (start2 === -1) start2 = i;
-            else if (!mustUnescape) mustUnescape = true;
-            isEscaping = false;
-          } else if (inQuotes) {
-            if (tokenChars[code] === 1) {
-              if (start2 === -1) start2 = i;
-            } else if (code === 34 && start2 !== -1) {
-              inQuotes = false;
-              end = i;
-            } else if (code === 92) {
-              isEscaping = true;
-            } else {
-              throw new SyntaxError(`Unexpected character at index ${i}`);
-            }
-          } else if (code === 34 && header.charCodeAt(i - 1) === 61) {
-            inQuotes = true;
-          } else if (end === -1 && tokenChars[code] === 1) {
-            if (start2 === -1) start2 = i;
-          } else if (start2 !== -1 && (code === 32 || code === 9)) {
-            if (end === -1) end = i;
-          } else if (code === 59 || code === 44) {
-            if (start2 === -1) {
-              throw new SyntaxError(`Unexpected character at index ${i}`);
-            }
-            if (end === -1) end = i;
-            let value = header.slice(start2, end);
-            if (mustUnescape) {
-              value = value.replace(/\\/g, "");
-              mustUnescape = false;
-            }
-            push(params, paramName, value);
-            if (code === 44) {
-              push(offers, extensionName, params);
-              params = /* @__PURE__ */ Object.create(null);
-              extensionName = void 0;
-            }
-            paramName = void 0;
-            start2 = end = -1;
-          } else {
-            throw new SyntaxError(`Unexpected character at index ${i}`);
-          }
-        }
-      }
-      if (start2 === -1 || inQuotes || code === 32 || code === 9) {
-        throw new SyntaxError("Unexpected end of input");
-      }
-      if (end === -1) end = i;
-      const token = header.slice(start2, end);
-      if (extensionName === void 0) {
-        push(offers, token, params);
-      } else {
-        if (paramName === void 0) {
-          push(params, token, true);
-        } else if (mustUnescape) {
-          push(params, paramName, token.replace(/\\/g, ""));
-        } else {
-          push(params, paramName, token);
-        }
-        push(offers, extensionName, params);
-      }
-      return offers;
-    }
-    function format(extensions) {
-      return Object.keys(extensions).map((extension2) => {
-        let configurations = extensions[extension2];
-        if (!Array.isArray(configurations)) configurations = [configurations];
-        return configurations.map((params) => {
-          return [extension2].concat(
-            Object.keys(params).map((k) => {
-              let values = params[k];
-              if (!Array.isArray(values)) values = [values];
-              return values.map((v) => v === true ? k : `${k}=${v}`).join("; ");
-            })
-          ).join("; ");
-        }).join(", ");
-      }).join(", ");
-    }
-    module2.exports = { format, parse: parse2 };
-  }
-});
-
-// server/node_modules/ws/lib/websocket.js
-var require_websocket = __commonJS({
-  "server/node_modules/ws/lib/websocket.js"(exports2, module2) {
-    "use strict";
-    var EventEmitter = require("events");
-    var https = require("https");
-    var http = require("http");
-    var net = require("net");
-    var tls = require("tls");
-    var { randomBytes, createHash: createHash2 } = require("crypto");
-    var { Duplex, Readable } = require("stream");
-    var { URL: URL3 } = require("url");
-    var PerMessageDeflate2 = require_permessage_deflate();
-    var Receiver2 = require_receiver();
-    var Sender2 = require_sender();
-    var { isBlob } = require_validation();
-    var {
-      BINARY_TYPES,
-      CLOSE_TIMEOUT,
-      EMPTY_BUFFER,
-      GUID,
-      kForOnEventAttribute,
-      kListener,
-      kStatusCode,
-      kWebSocket,
-      NOOP
-    } = require_constants4();
-    var {
-      EventTarget: { addEventListener, removeEventListener }
-    } = require_event_target();
-    var { format, parse: parse2 } = require_extension();
-    var { toBuffer } = require_buffer_util();
-    var kAborted = Symbol("kAborted");
-    var protocolVersions = [8, 13];
-    var readyStates = ["CONNECTING", "OPEN", "CLOSING", "CLOSED"];
-    var subprotocolRegex = /^[!#$%&'*+\-.0-9A-Z^_`|a-z~]+$/;
-    var WebSocket2 = class _WebSocket extends EventEmitter {
-      /**
-       * Create a new `WebSocket`.
-       *
-       * @param {(String|URL)} address The URL to which to connect
-       * @param {(String|String[])} [protocols] The subprotocols
-       * @param {Object} [options] Connection options
-       */
-      constructor(address, protocols, options) {
-        super();
-        this._binaryType = BINARY_TYPES[0];
-        this._closeCode = 1006;
-        this._closeFrameReceived = false;
-        this._closeFrameSent = false;
-        this._closeMessage = EMPTY_BUFFER;
-        this._closeTimer = null;
-        this._errorEmitted = false;
-        this._extensions = {};
-        this._paused = false;
-        this._protocol = "";
-        this._readyState = _WebSocket.CONNECTING;
-        this._receiver = null;
-        this._sender = null;
-        this._socket = null;
-        if (address !== null) {
-          this._bufferedAmount = 0;
-          this._isServer = false;
-          this._redirects = 0;
-          if (protocols === void 0) {
-            if (!options || options.protocols === void 0) {
-              protocols = [];
-            } else if (Array.isArray(options.protocols)) {
-              protocols = options.protocols;
-            } else {
-              protocols = [options.protocols];
-            }
-          } else if (!Array.isArray(protocols)) {
-            if (typeof protocols === "object" && protocols !== null) {
-              options = protocols;
-              if (options.protocols === void 0) {
-                protocols = [];
-              } else if (Array.isArray(options.protocols)) {
-                protocols = options.protocols;
-              } else {
-                protocols = [options.protocols];
-              }
-            } else {
-              protocols = [protocols];
-            }
-          }
-          initAsClient(this, address, protocols, options);
-        } else {
-          this._autoPong = options.autoPong;
-          this._closeTimeout = options.closeTimeout;
-          this._isServer = true;
-        }
-      }
-      /**
-       * For historical reasons, the custom "nodebuffer" type is used by the default
-       * instead of "blob".
-       *
-       * @type {String}
-       */
-      get binaryType() {
-        return this._binaryType;
-      }
-      set binaryType(type) {
-        if (!BINARY_TYPES.includes(type)) return;
-        this._binaryType = type;
-        if (this._receiver) this._receiver._binaryType = type;
-      }
-      /**
-       * @type {Number}
-       */
-      get bufferedAmount() {
-        if (!this._socket) return this._bufferedAmount;
-        return this._socket._writableState.length + this._sender._bufferedBytes;
-      }
-      /**
-       * @type {String}
-       */
-      get extensions() {
-        return Object.keys(this._extensions).join();
-      }
-      /**
-       * @type {Boolean}
-       */
-      get isPaused() {
-        return this._paused;
-      }
-      /**
-       * @type {Function}
-       */
-      /* istanbul ignore next */
-      get onclose() {
-        return null;
-      }
-      /**
-       * @type {Function}
-       */
-      /* istanbul ignore next */
-      get onerror() {
-        return null;
-      }
-      /**
-       * @type {Function}
-       */
-      /* istanbul ignore next */
-      get onopen() {
-        return null;
-      }
-      /**
-       * @type {Function}
-       */
-      /* istanbul ignore next */
-      get onmessage() {
-        return null;
-      }
-      /**
-       * @type {String}
-       */
-      get protocol() {
-        return this._protocol;
-      }
-      /**
-       * @type {Number}
-       */
-      get readyState() {
-        return this._readyState;
-      }
-      /**
-       * @type {String}
-       */
-      get url() {
-        return this._url;
-      }
-      /**
-       * Set up the socket and the internal resources.
-       *
-       * @param {Duplex} socket The network socket between the server and client
-       * @param {Buffer} head The first packet of the upgraded stream
-       * @param {Object} options Options object
-       * @param {Boolean} [options.allowSynchronousEvents=false] Specifies whether
-       *     any of the `'message'`, `'ping'`, and `'pong'` events can be emitted
-       *     multiple times in the same tick
-       * @param {Function} [options.generateMask] The function used to generate the
-       *     masking key
-       * @param {Number} [options.maxBufferedChunks=0] The maximum number of
-       *     buffered data chunks
-       * @param {Number} [options.maxFragments=0] The maximum number of message
-       *     fragments
-       * @param {Number} [options.maxPayload=0] The maximum allowed message size
-       * @param {Boolean} [options.skipUTF8Validation=false] Specifies whether or
-       *     not to skip UTF-8 validation for text and close messages
-       * @private
-       */
-      setSocket(socket, head, options) {
-        const receiver = new Receiver2({
-          allowSynchronousEvents: options.allowSynchronousEvents,
-          binaryType: this.binaryType,
-          extensions: this._extensions,
-          isServer: this._isServer,
-          maxBufferedChunks: options.maxBufferedChunks,
-          maxFragments: options.maxFragments,
-          maxPayload: options.maxPayload,
-          skipUTF8Validation: options.skipUTF8Validation
-        });
-        const sender = new Sender2(socket, this._extensions, options.generateMask);
-        this._receiver = receiver;
-        this._sender = sender;
-        this._socket = socket;
-        receiver[kWebSocket] = this;
-        sender[kWebSocket] = this;
-        socket[kWebSocket] = this;
-        receiver.on("conclude", receiverOnConclude);
-        receiver.on("drain", receiverOnDrain);
-        receiver.on("error", receiverOnError);
-        receiver.on("message", receiverOnMessage);
-        receiver.on("ping", receiverOnPing);
-        receiver.on("pong", receiverOnPong);
-        sender.onerror = senderOnError;
-        if (socket.setTimeout) socket.setTimeout(0);
-        if (socket.setNoDelay) socket.setNoDelay();
-        if (head.length > 0) socket.unshift(head);
-        socket.on("close", socketOnClose);
-        socket.on("data", socketOnData);
-        socket.on("end", socketOnEnd);
-        socket.on("error", socketOnError);
-        this._readyState = _WebSocket.OPEN;
-        this.emit("open");
-      }
-      /**
-       * Emit the `'close'` event.
-       *
-       * @private
-       */
-      emitClose() {
-        if (!this._socket) {
-          this._readyState = _WebSocket.CLOSED;
-          this.emit("close", this._closeCode, this._closeMessage);
-          return;
-        }
-        if (this._extensions[PerMessageDeflate2.extensionName]) {
-          this._extensions[PerMessageDeflate2.extensionName].cleanup();
-        }
-        this._receiver.removeAllListeners();
-        this._readyState = _WebSocket.CLOSED;
-        this.emit("close", this._closeCode, this._closeMessage);
-      }
-      /**
-       * Start a closing handshake.
-       *
-       *          +----------+   +-----------+   +----------+
-       *     - - -|ws.close()|-->|close frame|-->|ws.close()|- - -
-       *    |     +----------+   +-----------+   +----------+     |
-       *          +----------+   +-----------+         |
-       * CLOSING  |ws.close()|<--|close frame|<--+-----+       CLOSING
-       *          +----------+   +-----------+   |
-       *    |           |                        |   +---+        |
-       *                +------------------------+-->|fin| - - - -
-       *    |         +---+                      |   +---+
-       *     - - - - -|fin|<---------------------+
-       *              +---+
-       *
-       * @param {Number} [code] Status code explaining why the connection is closing
-       * @param {(String|Buffer)} [data] The reason why the connection is
-       *     closing
-       * @public
-       */
-      close(code, data) {
-        if (this.readyState === _WebSocket.CLOSED) return;
-        if (this.readyState === _WebSocket.CONNECTING) {
-          const msg = "WebSocket was closed before the connection was established";
-          abortHandshake(this, this._req, msg);
-          return;
-        }
-        if (this.readyState === _WebSocket.CLOSING) {
-          if (this._closeFrameSent && (this._closeFrameReceived || this._receiver._writableState.errorEmitted)) {
-            this._socket.end();
-          }
-          return;
-        }
-        this._sender.close(code, data, !this._isServer, (err) => {
-          if (err) return;
-          this._closeFrameSent = true;
-          if (this._closeFrameReceived || this._receiver._writableState.errorEmitted) {
-            this._socket.end();
-          }
-        });
-        this._readyState = _WebSocket.CLOSING;
-        setCloseTimer(this);
-      }
-      /**
-       * Pause the socket.
-       *
-       * @public
-       */
-      pause() {
-        if (this.readyState === _WebSocket.CONNECTING || this.readyState === _WebSocket.CLOSED) {
-          return;
-        }
-        this._paused = true;
-        this._socket.pause();
-      }
-      /**
-       * Send a ping.
-       *
-       * @param {*} [data] The data to send
-       * @param {Boolean} [mask] Indicates whether or not to mask `data`
-       * @param {Function} [cb] Callback which is executed when the ping is sent
-       * @public
-       */
-      ping(data, mask, cb) {
-        if (this.readyState === _WebSocket.CONNECTING) {
-          throw new Error("WebSocket is not open: readyState 0 (CONNECTING)");
-        }
-        if (typeof data === "function") {
-          cb = data;
-          data = mask = void 0;
-        } else if (typeof mask === "function") {
-          cb = mask;
-          mask = void 0;
-        }
-        if (typeof data === "number") data = data.toString();
-        if (this.readyState !== _WebSocket.OPEN) {
-          sendAfterClose(this, data, cb);
-          return;
-        }
-        if (mask === void 0) mask = !this._isServer;
-        this._sender.ping(data || EMPTY_BUFFER, mask, cb);
-      }
-      /**
-       * Send a pong.
-       *
-       * @param {*} [data] The data to send
-       * @param {Boolean} [mask] Indicates whether or not to mask `data`
-       * @param {Function} [cb] Callback which is executed when the pong is sent
-       * @public
-       */
-      pong(data, mask, cb) {
-        if (this.readyState === _WebSocket.CONNECTING) {
-          throw new Error("WebSocket is not open: readyState 0 (CONNECTING)");
-        }
-        if (typeof data === "function") {
-          cb = data;
-          data = mask = void 0;
-        } else if (typeof mask === "function") {
-          cb = mask;
-          mask = void 0;
-        }
-        if (typeof data === "number") data = data.toString();
-        if (this.readyState !== _WebSocket.OPEN) {
-          sendAfterClose(this, data, cb);
-          return;
-        }
-        if (mask === void 0) mask = !this._isServer;
-        this._sender.pong(data || EMPTY_BUFFER, mask, cb);
-      }
-      /**
-       * Resume the socket.
-       *
-       * @public
-       */
-      resume() {
-        if (this.readyState === _WebSocket.CONNECTING || this.readyState === _WebSocket.CLOSED) {
-          return;
-        }
-        this._paused = false;
-        if (!this._receiver._writableState.needDrain) this._socket.resume();
-      }
-      /**
-       * Send a data message.
-       *
-       * @param {*} data The message to send
-       * @param {Object} [options] Options object
-       * @param {Boolean} [options.binary] Specifies whether `data` is binary or
-       *     text
-       * @param {Boolean} [options.compress] Specifies whether or not to compress
-       *     `data`
-       * @param {Boolean} [options.fin=true] Specifies whether the fragment is the
-       *     last one
-       * @param {Boolean} [options.mask] Specifies whether or not to mask `data`
-       * @param {Function} [cb] Callback which is executed when data is written out
-       * @public
-       */
-      send(data, options, cb) {
-        if (this.readyState === _WebSocket.CONNECTING) {
-          throw new Error("WebSocket is not open: readyState 0 (CONNECTING)");
-        }
-        if (typeof options === "function") {
-          cb = options;
-          options = {};
-        }
-        if (typeof data === "number") data = data.toString();
-        if (this.readyState !== _WebSocket.OPEN) {
-          sendAfterClose(this, data, cb);
-          return;
-        }
-        const opts = {
-          binary: typeof data !== "string",
-          mask: !this._isServer,
-          compress: true,
-          fin: true,
-          ...options
-        };
-        if (!this._extensions[PerMessageDeflate2.extensionName]) {
-          opts.compress = false;
-        }
-        this._sender.send(data || EMPTY_BUFFER, opts, cb);
-      }
-      /**
-       * Forcibly close the connection.
-       *
-       * @public
-       */
-      terminate() {
-        if (this.readyState === _WebSocket.CLOSED) return;
-        if (this.readyState === _WebSocket.CONNECTING) {
-          const msg = "WebSocket was closed before the connection was established";
-          abortHandshake(this, this._req, msg);
-          return;
-        }
-        if (this._socket) {
-          this._readyState = _WebSocket.CLOSING;
-          this._socket.destroy();
-        }
-      }
-    };
-    Object.defineProperty(WebSocket2, "CONNECTING", {
-      enumerable: true,
-      value: readyStates.indexOf("CONNECTING")
-    });
-    Object.defineProperty(WebSocket2.prototype, "CONNECTING", {
-      enumerable: true,
-      value: readyStates.indexOf("CONNECTING")
-    });
-    Object.defineProperty(WebSocket2, "OPEN", {
-      enumerable: true,
-      value: readyStates.indexOf("OPEN")
-    });
-    Object.defineProperty(WebSocket2.prototype, "OPEN", {
-      enumerable: true,
-      value: readyStates.indexOf("OPEN")
-    });
-    Object.defineProperty(WebSocket2, "CLOSING", {
-      enumerable: true,
-      value: readyStates.indexOf("CLOSING")
-    });
-    Object.defineProperty(WebSocket2.prototype, "CLOSING", {
-      enumerable: true,
-      value: readyStates.indexOf("CLOSING")
-    });
-    Object.defineProperty(WebSocket2, "CLOSED", {
-      enumerable: true,
-      value: readyStates.indexOf("CLOSED")
-    });
-    Object.defineProperty(WebSocket2.prototype, "CLOSED", {
-      enumerable: true,
-      value: readyStates.indexOf("CLOSED")
-    });
-    [
-      "binaryType",
-      "bufferedAmount",
-      "extensions",
-      "isPaused",
-      "protocol",
-      "readyState",
-      "url"
-    ].forEach((property) => {
-      Object.defineProperty(WebSocket2.prototype, property, { enumerable: true });
-    });
-    ["open", "error", "close", "message"].forEach((method) => {
-      Object.defineProperty(WebSocket2.prototype, `on${method}`, {
-        enumerable: true,
-        get() {
-          for (const listener of this.listeners(method)) {
-            if (listener[kForOnEventAttribute]) return listener[kListener];
-          }
-          return null;
-        },
-        set(handler) {
-          for (const listener of this.listeners(method)) {
-            if (listener[kForOnEventAttribute]) {
-              this.removeListener(method, listener);
-              break;
-            }
-          }
-          if (typeof handler !== "function") return;
-          this.addEventListener(method, handler, {
-            [kForOnEventAttribute]: true
-          });
-        }
-      });
-    });
-    WebSocket2.prototype.addEventListener = addEventListener;
-    WebSocket2.prototype.removeEventListener = removeEventListener;
-    module2.exports = WebSocket2;
-    function initAsClient(websocket, address, protocols, options) {
-      const opts = {
-        allowSynchronousEvents: true,
-        autoPong: true,
-        closeTimeout: CLOSE_TIMEOUT,
-        protocolVersion: protocolVersions[1],
-        maxBufferedChunks: 256 * 1024,
-        maxFragments: 16 * 1024,
-        maxPayload: 100 * 1024 * 1024,
-        skipUTF8Validation: false,
-        perMessageDeflate: true,
-        followRedirects: false,
-        maxRedirects: 10,
-        ...options,
-        socketPath: void 0,
-        hostname: void 0,
-        protocol: void 0,
-        protocols: void 0,
-        timeout: void 0,
-        method: "GET",
-        host: void 0,
-        path: void 0,
-        port: void 0
-      };
-      websocket._autoPong = opts.autoPong;
-      websocket._closeTimeout = opts.closeTimeout;
-      if (!protocolVersions.includes(opts.protocolVersion)) {
-        throw new RangeError(
-          `Unsupported protocol version: ${opts.protocolVersion} (supported versions: ${protocolVersions.join(", ")})`
-        );
-      }
-      let parsedUrl;
-      if (address instanceof URL3) {
-        parsedUrl = address;
-      } else {
-        try {
-          parsedUrl = new URL3(address);
-        } catch {
-          throw new SyntaxError(`Invalid URL: ${address}`);
-        }
-      }
-      if (parsedUrl.protocol === "http:") {
-        parsedUrl.protocol = "ws:";
-      } else if (parsedUrl.protocol === "https:") {
-        parsedUrl.protocol = "wss:";
-      }
-      websocket._url = parsedUrl.href;
-      const isSecure = parsedUrl.protocol === "wss:";
-      const isIpcUrl = parsedUrl.protocol === "ws+unix:";
-      let invalidUrlMessage;
-      if (parsedUrl.protocol !== "ws:" && !isSecure && !isIpcUrl) {
-        invalidUrlMessage = `The URL's protocol must be one of "ws:", "wss:", "http:", "https:", or "ws+unix:"`;
-      } else if (isIpcUrl && !parsedUrl.pathname) {
-        invalidUrlMessage = "The URL's pathname is empty";
-      } else if (parsedUrl.hash) {
-        invalidUrlMessage = "The URL contains a fragment identifier";
-      }
-      if (invalidUrlMessage) {
-        const err = new SyntaxError(invalidUrlMessage);
-        if (websocket._redirects === 0) {
-          throw err;
-        } else {
-          emitErrorAndClose(websocket, err);
-          return;
-        }
-      }
-      const defaultPort2 = isSecure ? 443 : 80;
-      const key = randomBytes(16).toString("base64");
-      const request = isSecure ? https.request : http.request;
-      const protocolSet = /* @__PURE__ */ new Set();
-      let perMessageDeflate;
-      opts.createConnection = opts.createConnection || (isSecure ? tlsConnect : netConnect);
-      opts.defaultPort = opts.defaultPort || defaultPort2;
-      opts.port = parsedUrl.port || defaultPort2;
-      opts.host = parsedUrl.hostname.startsWith("[") ? parsedUrl.hostname.slice(1, -1) : parsedUrl.hostname;
-      opts.headers = {
-        ...opts.headers,
-        "Sec-WebSocket-Version": opts.protocolVersion,
-        "Sec-WebSocket-Key": key,
-        Connection: "Upgrade",
-        Upgrade: "websocket"
-      };
-      opts.path = parsedUrl.pathname + parsedUrl.search;
-      opts.timeout = opts.handshakeTimeout;
-      if (opts.perMessageDeflate) {
-        perMessageDeflate = new PerMessageDeflate2({
-          ...opts.perMessageDeflate,
-          isServer: false,
-          maxPayload: opts.maxPayload
-        });
-        opts.headers["Sec-WebSocket-Extensions"] = format({
-          [PerMessageDeflate2.extensionName]: perMessageDeflate.offer()
-        });
-      }
-      if (protocols.length) {
-        for (const protocol of protocols) {
-          if (typeof protocol !== "string" || !subprotocolRegex.test(protocol) || protocolSet.has(protocol)) {
-            throw new SyntaxError(
-              "An invalid or duplicated subprotocol was specified"
-            );
-          }
-          protocolSet.add(protocol);
-        }
-        opts.headers["Sec-WebSocket-Protocol"] = protocols.join(",");
-      }
-      if (opts.origin) {
-        if (opts.protocolVersion < 13) {
-          opts.headers["Sec-WebSocket-Origin"] = opts.origin;
-        } else {
-          opts.headers.Origin = opts.origin;
-        }
-      }
-      if (parsedUrl.username || parsedUrl.password) {
-        opts.auth = `${parsedUrl.username}:${parsedUrl.password}`;
-      }
-      if (isIpcUrl) {
-        const parts = opts.path.split(":");
-        opts.socketPath = parts[0];
-        opts.path = parts[1];
-      }
-      let req;
-      if (opts.followRedirects) {
-        if (websocket._redirects === 0) {
-          websocket._originalIpc = isIpcUrl;
-          websocket._originalSecure = isSecure;
-          websocket._originalHostOrSocketPath = isIpcUrl ? opts.socketPath : parsedUrl.host;
-          const headers = options && options.headers;
-          options = { ...options, headers: {} };
-          if (headers) {
-            for (const [key2, value] of Object.entries(headers)) {
-              options.headers[key2.toLowerCase()] = value;
-            }
-          }
-        } else if (websocket.listenerCount("redirect") === 0) {
-          const isSameHost = isIpcUrl ? websocket._originalIpc ? opts.socketPath === websocket._originalHostOrSocketPath : false : websocket._originalIpc ? false : parsedUrl.host === websocket._originalHostOrSocketPath;
-          if (!isSameHost || websocket._originalSecure && !isSecure) {
-            delete opts.headers.authorization;
-            delete opts.headers.cookie;
-            if (!isSameHost) delete opts.headers.host;
-            opts.auth = void 0;
-          }
-        }
-        if (opts.auth && !options.headers.authorization) {
-          options.headers.authorization = "Basic " + Buffer.from(opts.auth).toString("base64");
-        }
-        req = websocket._req = request(opts);
-        if (websocket._redirects) {
-          websocket.emit("redirect", websocket.url, req);
-        }
-      } else {
-        req = websocket._req = request(opts);
-      }
-      if (opts.timeout) {
-        req.on("timeout", () => {
-          abortHandshake(websocket, req, "Opening handshake has timed out");
-        });
-      }
-      req.on("error", (err) => {
-        if (req === null || req[kAborted]) return;
-        req = websocket._req = null;
-        emitErrorAndClose(websocket, err);
-      });
-      req.on("response", (res) => {
-        const location = res.headers.location;
-        const statusCode = res.statusCode;
-        if (location && opts.followRedirects && statusCode >= 300 && statusCode < 400) {
-          if (++websocket._redirects > opts.maxRedirects) {
-            abortHandshake(websocket, req, "Maximum redirects exceeded");
-            return;
-          }
-          req.abort();
-          let addr;
-          try {
-            addr = new URL3(location, address);
-          } catch (e) {
-            const err = new SyntaxError(`Invalid URL: ${location}`);
-            emitErrorAndClose(websocket, err);
-            return;
-          }
-          initAsClient(websocket, addr, protocols, options);
-        } else if (!websocket.emit("unexpected-response", req, res)) {
-          abortHandshake(
-            websocket,
-            req,
-            `Unexpected server response: ${res.statusCode}`
-          );
-        }
-      });
-      req.on("upgrade", (res, socket, head) => {
-        websocket.emit("upgrade", res);
-        if (websocket.readyState !== WebSocket2.CONNECTING) return;
-        req = websocket._req = null;
-        const upgrade = res.headers.upgrade;
-        if (upgrade === void 0 || upgrade.toLowerCase() !== "websocket") {
-          abortHandshake(websocket, socket, "Invalid Upgrade header");
-          return;
-        }
-        const digest = createHash2("sha1").update(key + GUID).digest("base64");
-        if (res.headers["sec-websocket-accept"] !== digest) {
-          abortHandshake(websocket, socket, "Invalid Sec-WebSocket-Accept header");
-          return;
-        }
-        const serverProt = res.headers["sec-websocket-protocol"];
-        let protError;
-        if (serverProt !== void 0) {
-          if (!protocolSet.size) {
-            protError = "Server sent a subprotocol but none was requested";
-          } else if (!protocolSet.has(serverProt)) {
-            protError = "Server sent an invalid subprotocol";
-          }
-        } else if (protocolSet.size) {
-          protError = "Server sent no subprotocol";
-        }
-        if (protError) {
-          abortHandshake(websocket, socket, protError);
-          return;
-        }
-        if (serverProt) websocket._protocol = serverProt;
-        const secWebSocketExtensions = res.headers["sec-websocket-extensions"];
-        if (secWebSocketExtensions !== void 0) {
-          if (!perMessageDeflate) {
-            const message = "Server sent a Sec-WebSocket-Extensions header but no extension was requested";
-            abortHandshake(websocket, socket, message);
-            return;
-          }
-          let extensions;
-          try {
-            extensions = parse2(secWebSocketExtensions);
-          } catch (err) {
-            const message = "Invalid Sec-WebSocket-Extensions header";
-            abortHandshake(websocket, socket, message);
-            return;
-          }
-          const extensionNames = Object.keys(extensions);
-          if (extensionNames.length !== 1 || extensionNames[0] !== PerMessageDeflate2.extensionName) {
-            const message = "Server indicated an extension that was not requested";
-            abortHandshake(websocket, socket, message);
-            return;
-          }
-          try {
-            perMessageDeflate.accept(extensions[PerMessageDeflate2.extensionName]);
-          } catch (err) {
-            const message = "Invalid Sec-WebSocket-Extensions header";
-            abortHandshake(websocket, socket, message);
-            return;
-          }
-          websocket._extensions[PerMessageDeflate2.extensionName] = perMessageDeflate;
-        }
-        websocket.setSocket(socket, head, {
-          allowSynchronousEvents: opts.allowSynchronousEvents,
-          generateMask: opts.generateMask,
-          maxBufferedChunks: opts.maxBufferedChunks,
-          maxFragments: opts.maxFragments,
-          maxPayload: opts.maxPayload,
-          skipUTF8Validation: opts.skipUTF8Validation
-        });
-      });
-      if (opts.finishRequest) {
-        opts.finishRequest(req, websocket);
-      } else {
-        req.end();
-      }
-    }
-    function emitErrorAndClose(websocket, err) {
-      websocket._readyState = WebSocket2.CLOSING;
-      websocket._errorEmitted = true;
-      websocket.emit("error", err);
-      websocket.emitClose();
-    }
-    function netConnect(options) {
-      options.path = options.socketPath;
-      return net.connect(options);
-    }
-    function tlsConnect(options) {
-      options.path = void 0;
-      if (!options.servername && options.servername !== "") {
-        options.servername = net.isIP(options.host) ? "" : options.host;
-      }
-      return tls.connect(options);
-    }
-    function abortHandshake(websocket, stream, message) {
-      websocket._readyState = WebSocket2.CLOSING;
-      const err = new Error(message);
-      Error.captureStackTrace(err, abortHandshake);
-      if (stream.setHeader) {
-        stream[kAborted] = true;
-        stream.abort();
-        if (stream.socket && !stream.socket.destroyed) {
-          stream.socket.destroy();
-        }
-        process.nextTick(emitErrorAndClose, websocket, err);
-      } else {
-        stream.destroy(err);
-        stream.once("error", websocket.emit.bind(websocket, "error"));
-        stream.once("close", websocket.emitClose.bind(websocket));
-      }
-    }
-    function sendAfterClose(websocket, data, cb) {
-      if (data) {
-        const length = isBlob(data) ? data.size : toBuffer(data).length;
-        if (websocket._socket) websocket._sender._bufferedBytes += length;
-        else websocket._bufferedAmount += length;
-      }
-      if (cb) {
-        const err = new Error(
-          `WebSocket is not open: readyState ${websocket.readyState} (${readyStates[websocket.readyState]})`
-        );
-        process.nextTick(cb, err);
-      }
-    }
-    function receiverOnConclude(code, reason) {
-      const websocket = this[kWebSocket];
-      websocket._closeFrameReceived = true;
-      websocket._closeMessage = reason;
-      websocket._closeCode = code;
-      if (websocket._socket[kWebSocket] === void 0) return;
-      websocket._socket.removeListener("data", socketOnData);
-      process.nextTick(resume, websocket._socket);
-      if (code === 1005) websocket.close();
-      else websocket.close(code, reason);
-    }
-    function receiverOnDrain() {
-      const websocket = this[kWebSocket];
-      if (!websocket.isPaused) websocket._socket.resume();
-    }
-    function receiverOnError(err) {
-      const websocket = this[kWebSocket];
-      if (websocket._socket[kWebSocket] !== void 0) {
-        websocket._socket.removeListener("data", socketOnData);
-        process.nextTick(resume, websocket._socket);
-        websocket.close(err[kStatusCode]);
-      }
-      if (!websocket._errorEmitted) {
-        websocket._errorEmitted = true;
-        websocket.emit("error", err);
-      }
-    }
-    function receiverOnFinish() {
-      this[kWebSocket].emitClose();
-    }
-    function receiverOnMessage(data, isBinary) {
-      this[kWebSocket].emit("message", data, isBinary);
-    }
-    function receiverOnPing(data) {
-      const websocket = this[kWebSocket];
-      if (websocket._autoPong) websocket.pong(data, !this._isServer, NOOP);
-      websocket.emit("ping", data);
-    }
-    function receiverOnPong(data) {
-      this[kWebSocket].emit("pong", data);
-    }
-    function resume(stream) {
-      stream.resume();
-    }
-    function senderOnError(err) {
-      const websocket = this[kWebSocket];
-      if (websocket.readyState === WebSocket2.CLOSED) return;
-      if (websocket.readyState === WebSocket2.OPEN) {
-        websocket._readyState = WebSocket2.CLOSING;
-        setCloseTimer(websocket);
-      }
-      this._socket.end();
-      if (!websocket._errorEmitted) {
-        websocket._errorEmitted = true;
-        websocket.emit("error", err);
-      }
-    }
-    function setCloseTimer(websocket) {
-      websocket._closeTimer = setTimeout(
-        websocket._socket.destroy.bind(websocket._socket),
-        websocket._closeTimeout
-      );
-    }
-    function socketOnClose() {
-      const websocket = this[kWebSocket];
-      this.removeListener("close", socketOnClose);
-      this.removeListener("data", socketOnData);
-      this.removeListener("end", socketOnEnd);
-      websocket._readyState = WebSocket2.CLOSING;
-      if (!this._readableState.endEmitted && !websocket._closeFrameReceived && !websocket._receiver._writableState.errorEmitted && this._readableState.length !== 0) {
-        const chunk = this.read(this._readableState.length);
-        websocket._receiver.write(chunk);
-      }
-      websocket._receiver.end();
-      this[kWebSocket] = void 0;
-      clearTimeout(websocket._closeTimer);
-      if (websocket._receiver._writableState.finished || websocket._receiver._writableState.errorEmitted) {
-        websocket.emitClose();
-      } else {
-        websocket._receiver.on("error", receiverOnFinish);
-        websocket._receiver.on("finish", receiverOnFinish);
-      }
-    }
-    function socketOnData(chunk) {
-      if (!this[kWebSocket]._receiver.write(chunk)) {
-        this.pause();
-      }
-    }
-    function socketOnEnd() {
-      const websocket = this[kWebSocket];
-      websocket._readyState = WebSocket2.CLOSING;
-      websocket._receiver.end();
-      this.end();
-    }
-    function socketOnError() {
-      const websocket = this[kWebSocket];
-      this.removeListener("error", socketOnError);
-      this.on("error", NOOP);
-      if (websocket) {
-        websocket._readyState = WebSocket2.CLOSING;
-        this.destroy();
-      }
-    }
-  }
-});
-
-// server/node_modules/ws/lib/stream.js
-var require_stream2 = __commonJS({
-  "server/node_modules/ws/lib/stream.js"(exports2, module2) {
-    "use strict";
-    var WebSocket2 = require_websocket();
-    var { Duplex } = require("stream");
-    function emitClose(stream) {
-      stream.emit("close");
-    }
-    function duplexOnEnd() {
-      if (!this.destroyed && this._writableState.finished) {
-        this.destroy();
-      }
-    }
-    function duplexOnError(err) {
-      this.removeListener("error", duplexOnError);
-      this.destroy();
-      if (this.listenerCount("error") === 0) {
-        this.emit("error", err);
-      }
-    }
-    function createWebSocketStream2(ws, options) {
-      let terminateOnDestroy = true;
-      const duplex = new Duplex({
-        ...options,
-        autoDestroy: false,
-        emitClose: false,
-        objectMode: false,
-        writableObjectMode: false
-      });
-      ws.on("message", function message(msg, isBinary) {
-        const data = !isBinary && duplex._readableState.objectMode ? msg.toString() : msg;
-        if (!duplex.push(data)) ws.pause();
-      });
-      ws.once("error", function error(err) {
-        if (duplex.destroyed) return;
-        terminateOnDestroy = false;
-        duplex.destroy(err);
-      });
-      ws.once("close", function close() {
-        if (duplex.destroyed) return;
-        duplex.push(null);
-      });
-      duplex._destroy = function(err, callback) {
-        if (ws.readyState === ws.CLOSED) {
-          callback(err);
-          process.nextTick(emitClose, duplex);
-          return;
-        }
-        let called = false;
-        ws.once("error", function error(err2) {
-          called = true;
-          callback(err2);
-        });
-        ws.once("close", function close() {
-          if (!called) callback(err);
-          process.nextTick(emitClose, duplex);
-        });
-        if (terminateOnDestroy) ws.terminate();
-      };
-      duplex._final = function(callback) {
-        if (ws.readyState === ws.CONNECTING) {
-          ws.once("open", function open() {
-            duplex._final(callback);
-          });
-          return;
-        }
-        if (ws._socket === null) return;
-        if (ws._socket._writableState.finished) {
-          callback();
-          if (duplex._readableState.endEmitted) duplex.destroy();
-        } else {
-          ws._socket.once("finish", function finish() {
-            callback();
-          });
-          ws.close();
-        }
-      };
-      duplex._read = function() {
-        if (ws.isPaused) ws.resume();
-      };
-      duplex._write = function(chunk, encoding, callback) {
-        if (ws.readyState === ws.CONNECTING) {
-          ws.once("open", function open() {
-            duplex._write(chunk, encoding, callback);
-          });
-          return;
-        }
-        ws.send(chunk, callback);
-      };
-      duplex.on("end", duplexOnEnd);
-      duplex.on("error", duplexOnError);
-      return duplex;
-    }
-    module2.exports = createWebSocketStream2;
-  }
-});
-
-// server/node_modules/ws/lib/subprotocol.js
-var require_subprotocol = __commonJS({
-  "server/node_modules/ws/lib/subprotocol.js"(exports2, module2) {
-    "use strict";
-    var { tokenChars } = require_validation();
-    function parse2(header) {
-      const protocols = /* @__PURE__ */ new Set();
-      let start2 = -1;
-      let end = -1;
-      let i = 0;
-      for (i; i < header.length; i++) {
-        const code = header.charCodeAt(i);
-        if (end === -1 && tokenChars[code] === 1) {
-          if (start2 === -1) start2 = i;
-        } else if (i !== 0 && (code === 32 || code === 9)) {
-          if (end === -1 && start2 !== -1) end = i;
-        } else if (code === 44) {
-          if (start2 === -1) {
-            throw new SyntaxError(`Unexpected character at index ${i}`);
-          }
-          if (end === -1) end = i;
-          const protocol2 = header.slice(start2, end);
-          if (protocols.has(protocol2)) {
-            throw new SyntaxError(`The "${protocol2}" subprotocol is duplicated`);
-          }
-          protocols.add(protocol2);
-          start2 = end = -1;
-        } else {
-          throw new SyntaxError(`Unexpected character at index ${i}`);
-        }
-      }
-      if (start2 === -1 || end !== -1) {
-        throw new SyntaxError("Unexpected end of input");
-      }
-      const protocol = header.slice(start2, i);
-      if (protocols.has(protocol)) {
-        throw new SyntaxError(`The "${protocol}" subprotocol is duplicated`);
-      }
-      protocols.add(protocol);
-      return protocols;
-    }
-    module2.exports = { parse: parse2 };
-  }
-});
-
-// server/node_modules/ws/lib/websocket-server.js
-var require_websocket_server = __commonJS({
-  "server/node_modules/ws/lib/websocket-server.js"(exports2, module2) {
-    "use strict";
-    var EventEmitter = require("events");
-    var http = require("http");
-    var { Duplex } = require("stream");
-    var { createHash: createHash2 } = require("crypto");
-    var extension2 = require_extension();
-    var PerMessageDeflate2 = require_permessage_deflate();
-    var subprotocol2 = require_subprotocol();
-    var WebSocket2 = require_websocket();
-    var { CLOSE_TIMEOUT, GUID, kWebSocket } = require_constants4();
-    var keyRegex = /^[+/0-9A-Za-z]{22}==$/;
-    var RUNNING = 0;
-    var CLOSING = 1;
-    var CLOSED = 2;
-    var WebSocketServer2 = class extends EventEmitter {
-      /**
-       * Create a `WebSocketServer` instance.
-       *
-       * @param {Object} options Configuration options
-       * @param {Boolean} [options.allowSynchronousEvents=true] Specifies whether
-       *     any of the `'message'`, `'ping'`, and `'pong'` events can be emitted
-       *     multiple times in the same tick
-       * @param {Boolean} [options.autoPong=true] Specifies whether or not to
-       *     automatically send a pong in response to a ping
-       * @param {Number} [options.backlog=511] The maximum length of the queue of
-       *     pending connections
-       * @param {Boolean} [options.clientTracking=true] Specifies whether or not to
-       *     track clients
-       * @param {Number} [options.closeTimeout=30000] Duration in milliseconds to
-       *     wait for the closing handshake to finish after `websocket.close()` is
-       *     called
-       * @param {Function} [options.handleProtocols] A hook to handle protocols
-       * @param {String} [options.host] The hostname where to bind the server
-       * @param {Number} [options.maxBufferedChunks=262144] The maximum number of
-       *     buffered data chunks
-       * @param {Number} [options.maxFragments=16384] The maximum number of message
-       *     fragments
-       * @param {Number} [options.maxPayload=104857600] The maximum allowed message
-       *     size
-       * @param {Boolean} [options.noServer=false] Enable no server mode
-       * @param {String} [options.path] Accept only connections matching this path
-       * @param {(Boolean|Object)} [options.perMessageDeflate=false] Enable/disable
-       *     permessage-deflate
-       * @param {Number} [options.port] The port where to bind the server
-       * @param {(http.Server|https.Server)} [options.server] A pre-created HTTP/S
-       *     server to use
-       * @param {Boolean} [options.skipUTF8Validation=false] Specifies whether or
-       *     not to skip UTF-8 validation for text and close messages
-       * @param {Function} [options.verifyClient] A hook to reject connections
-       * @param {Function} [options.WebSocket=WebSocket] Specifies the `WebSocket`
-       *     class to use. It must be the `WebSocket` class or class that extends it
-       * @param {Function} [callback] A listener for the `listening` event
-       */
-      constructor(options, callback) {
-        super();
-        options = {
-          allowSynchronousEvents: true,
-          autoPong: true,
-          maxBufferedChunks: 256 * 1024,
-          maxFragments: 16 * 1024,
-          maxPayload: 100 * 1024 * 1024,
-          skipUTF8Validation: false,
-          perMessageDeflate: false,
-          handleProtocols: null,
-          clientTracking: true,
-          closeTimeout: CLOSE_TIMEOUT,
-          verifyClient: null,
-          noServer: false,
-          backlog: null,
-          // use default (511 as implemented in net.js)
-          server: null,
-          host: null,
-          path: null,
-          port: null,
-          WebSocket: WebSocket2,
-          ...options
-        };
-        if (options.port == null && !options.server && !options.noServer || options.port != null && (options.server || options.noServer) || options.server && options.noServer) {
-          throw new TypeError(
-            'One and only one of the "port", "server", or "noServer" options must be specified'
-          );
-        }
-        if (options.port != null) {
-          this._server = http.createServer((req, res) => {
-            const body = http.STATUS_CODES[426];
-            res.writeHead(426, {
-              "Content-Length": body.length,
-              "Content-Type": "text/plain"
-            });
-            res.end(body);
-          });
-          this._server.listen(
-            options.port,
-            options.host,
-            options.backlog,
-            callback
-          );
-        } else if (options.server) {
-          this._server = options.server;
-        }
-        if (this._server) {
-          const emitConnection = this.emit.bind(this, "connection");
-          this._removeListeners = addListeners(this._server, {
-            listening: this.emit.bind(this, "listening"),
-            error: this.emit.bind(this, "error"),
-            upgrade: (req, socket, head) => {
-              this.handleUpgrade(req, socket, head, emitConnection);
-            }
-          });
-        }
-        if (options.perMessageDeflate === true) options.perMessageDeflate = {};
-        if (options.clientTracking) {
-          this.clients = /* @__PURE__ */ new Set();
-          this._shouldEmitClose = false;
-        }
-        this.options = options;
-        this._state = RUNNING;
-      }
-      /**
-       * Returns the bound address, the address family name, and port of the server
-       * as reported by the operating system if listening on an IP socket.
-       * If the server is listening on a pipe or UNIX domain socket, the name is
-       * returned as a string.
-       *
-       * @return {(Object|String|null)} The address of the server
-       * @public
-       */
-      address() {
-        if (this.options.noServer) {
-          throw new Error('The server is operating in "noServer" mode');
-        }
-        if (!this._server) return null;
-        return this._server.address();
-      }
-      /**
-       * Stop the server from accepting new connections and emit the `'close'` event
-       * when all existing connections are closed.
-       *
-       * @param {Function} [cb] A one-time listener for the `'close'` event
-       * @public
-       */
-      close(cb) {
-        if (this._state === CLOSED) {
-          if (cb) {
-            this.once("close", () => {
-              cb(new Error("The server is not running"));
-            });
-          }
-          process.nextTick(emitClose, this);
-          return;
-        }
-        if (cb) this.once("close", cb);
-        if (this._state === CLOSING) return;
-        this._state = CLOSING;
-        if (this.options.noServer || this.options.server) {
-          if (this._server) {
-            this._removeListeners();
-            this._removeListeners = this._server = null;
-          }
-          if (this.clients) {
-            if (!this.clients.size) {
-              process.nextTick(emitClose, this);
-            } else {
-              this._shouldEmitClose = true;
-            }
-          } else {
-            process.nextTick(emitClose, this);
-          }
-        } else {
-          const server = this._server;
-          this._removeListeners();
-          this._removeListeners = this._server = null;
-          server.close(() => {
-            emitClose(this);
-          });
-        }
-      }
-      /**
-       * See if a given request should be handled by this server instance.
-       *
-       * @param {http.IncomingMessage} req Request object to inspect
-       * @return {Boolean} `true` if the request is valid, else `false`
-       * @public
-       */
-      shouldHandle(req) {
-        if (this.options.path) {
-          const index2 = req.url.indexOf("?");
-          const pathname = index2 !== -1 ? req.url.slice(0, index2) : req.url;
-          if (pathname !== this.options.path) return false;
-        }
-        return true;
-      }
-      /**
-       * Handle a HTTP Upgrade request.
-       *
-       * @param {http.IncomingMessage} req The request object
-       * @param {Duplex} socket The network socket between the server and client
-       * @param {Buffer} head The first packet of the upgraded stream
-       * @param {Function} cb Callback
-       * @public
-       */
-      handleUpgrade(req, socket, head, cb) {
-        socket.on("error", socketOnError);
-        const key = req.headers["sec-websocket-key"];
-        const upgrade = req.headers.upgrade;
-        const version2 = +req.headers["sec-websocket-version"];
-        if (req.method !== "GET") {
-          const message = "Invalid HTTP method";
-          abortHandshakeOrEmitwsClientError(this, req, socket, 405, message);
-          return;
-        }
-        if (upgrade === void 0 || upgrade.toLowerCase() !== "websocket") {
-          const message = "Invalid Upgrade header";
-          abortHandshakeOrEmitwsClientError(this, req, socket, 400, message);
-          return;
-        }
-        if (key === void 0 || !keyRegex.test(key)) {
-          const message = "Missing or invalid Sec-WebSocket-Key header";
-          abortHandshakeOrEmitwsClientError(this, req, socket, 400, message);
-          return;
-        }
-        if (version2 !== 13 && version2 !== 8) {
-          const message = "Missing or invalid Sec-WebSocket-Version header";
-          abortHandshakeOrEmitwsClientError(this, req, socket, 400, message, {
-            "Sec-WebSocket-Version": "13, 8"
-          });
-          return;
-        }
-        if (!this.shouldHandle(req)) {
-          abortHandshake(socket, 400);
-          return;
-        }
-        const secWebSocketProtocol = req.headers["sec-websocket-protocol"];
-        let protocols = /* @__PURE__ */ new Set();
-        if (secWebSocketProtocol !== void 0) {
-          try {
-            protocols = subprotocol2.parse(secWebSocketProtocol);
-          } catch (err) {
-            const message = "Invalid Sec-WebSocket-Protocol header";
-            abortHandshakeOrEmitwsClientError(this, req, socket, 400, message);
-            return;
-          }
-        }
-        const secWebSocketExtensions = req.headers["sec-websocket-extensions"];
-        const extensions = {};
-        if (this.options.perMessageDeflate && secWebSocketExtensions !== void 0) {
-          const perMessageDeflate = new PerMessageDeflate2({
-            ...this.options.perMessageDeflate,
-            isServer: true,
-            maxPayload: this.options.maxPayload
-          });
-          try {
-            const offers = extension2.parse(secWebSocketExtensions);
-            if (offers[PerMessageDeflate2.extensionName]) {
-              perMessageDeflate.accept(offers[PerMessageDeflate2.extensionName]);
-              extensions[PerMessageDeflate2.extensionName] = perMessageDeflate;
-            }
-          } catch (err) {
-            const message = "Invalid or unacceptable Sec-WebSocket-Extensions header";
-            abortHandshakeOrEmitwsClientError(this, req, socket, 400, message);
-            return;
-          }
-        }
-        if (this.options.verifyClient) {
-          const info = {
-            origin: req.headers[`${version2 === 8 ? "sec-websocket-origin" : "origin"}`],
-            secure: !!(req.socket.authorized || req.socket.encrypted),
-            req
-          };
-          if (this.options.verifyClient.length === 2) {
-            this.options.verifyClient(info, (verified, code, message, headers) => {
-              if (!verified) {
-                return abortHandshake(socket, code || 401, message, headers);
-              }
-              this.completeUpgrade(
-                extensions,
-                key,
-                protocols,
-                req,
-                socket,
-                head,
-                cb
-              );
-            });
-            return;
-          }
-          if (!this.options.verifyClient(info)) return abortHandshake(socket, 401);
-        }
-        this.completeUpgrade(extensions, key, protocols, req, socket, head, cb);
-      }
-      /**
-       * Upgrade the connection to WebSocket.
-       *
-       * @param {Object} extensions The accepted extensions
-       * @param {String} key The value of the `Sec-WebSocket-Key` header
-       * @param {Set} protocols The subprotocols
-       * @param {http.IncomingMessage} req The request object
-       * @param {Duplex} socket The network socket between the server and client
-       * @param {Buffer} head The first packet of the upgraded stream
-       * @param {Function} cb Callback
-       * @throws {Error} If called more than once with the same socket
-       * @private
-       */
-      completeUpgrade(extensions, key, protocols, req, socket, head, cb) {
-        if (!socket.readable || !socket.writable) return socket.destroy();
-        if (socket[kWebSocket]) {
-          throw new Error(
-            "server.handleUpgrade() was called more than once with the same socket, possibly due to a misconfiguration"
-          );
-        }
-        if (this._state > RUNNING) return abortHandshake(socket, 503);
-        const digest = createHash2("sha1").update(key + GUID).digest("base64");
-        const headers = [
-          "HTTP/1.1 101 Switching Protocols",
-          "Upgrade: websocket",
-          "Connection: Upgrade",
-          `Sec-WebSocket-Accept: ${digest}`
-        ];
-        const ws = new this.options.WebSocket(null, void 0, this.options);
-        if (protocols.size) {
-          const protocol = this.options.handleProtocols ? this.options.handleProtocols(protocols, req) : protocols.values().next().value;
-          if (protocol) {
-            headers.push(`Sec-WebSocket-Protocol: ${protocol}`);
-            ws._protocol = protocol;
-          }
-        }
-        if (extensions[PerMessageDeflate2.extensionName]) {
-          const params = extensions[PerMessageDeflate2.extensionName].params;
-          const value = extension2.format({
-            [PerMessageDeflate2.extensionName]: [params]
-          });
-          headers.push(`Sec-WebSocket-Extensions: ${value}`);
-          ws._extensions = extensions;
-        }
-        this.emit("headers", headers, req);
-        socket.write(headers.concat("\r\n").join("\r\n"));
-        socket.removeListener("error", socketOnError);
-        ws.setSocket(socket, head, {
-          allowSynchronousEvents: this.options.allowSynchronousEvents,
-          maxBufferedChunks: this.options.maxBufferedChunks,
-          maxFragments: this.options.maxFragments,
-          maxPayload: this.options.maxPayload,
-          skipUTF8Validation: this.options.skipUTF8Validation
-        });
-        if (this.clients) {
-          this.clients.add(ws);
-          ws.on("close", () => {
-            this.clients.delete(ws);
-            if (this._shouldEmitClose && !this.clients.size) {
-              process.nextTick(emitClose, this);
-            }
-          });
-        }
-        cb(ws, req);
-      }
-    };
-    module2.exports = WebSocketServer2;
-    function addListeners(server, map) {
-      for (const event of Object.keys(map)) server.on(event, map[event]);
-      return function removeListeners() {
-        for (const event of Object.keys(map)) {
-          server.removeListener(event, map[event]);
-        }
-      };
-    }
-    function emitClose(server) {
-      server._state = CLOSED;
-      server.emit("close");
-    }
-    function socketOnError() {
-      this.destroy();
-    }
-    function abortHandshake(socket, code, message, headers) {
-      message = message || http.STATUS_CODES[code];
-      headers = {
-        Connection: "close",
-        "Content-Type": "text/html",
-        "Content-Length": Buffer.byteLength(message),
-        ...headers
-      };
-      socket.once("finish", socket.destroy);
-      socket.end(
-        `HTTP/1.1 ${code} ${http.STATUS_CODES[code]}\r
-` + Object.keys(headers).map((h) => `${h}: ${headers[h]}`).join("\r\n") + "\r\n\r\n" + message
-      );
-    }
-    function abortHandshakeOrEmitwsClientError(server, req, socket, code, message, headers) {
-      if (server.listenerCount("wsClientError")) {
-        const err = new Error(message);
-        Error.captureStackTrace(err, abortHandshakeOrEmitwsClientError);
-        server.emit("wsClientError", err, socket, req);
-      } else {
-        abortHandshake(socket, code, message, headers);
-      }
-    }
-  }
-});
-
-// server/node_modules/dotenv/config.js
+// ../../server/node_modules/dotenv/config.js
 (function() {
   require_main().config(
     Object.assign(
@@ -42937,9 +42937,9 @@ var require_websocket_server = __commonJS({
 })();
 
 // server/src/public-site/server.ts
-var import_express19 = __toESM(require_express2());
+var import_express20 = __toESM(require_express2());
 
-// server/node_modules/helmet/index.mjs
+// ../../server/node_modules/helmet/index.mjs
 var dashify = (str4) => str4.replace(/[A-Z]/g, (capitalLetter) => "-" + capitalLetter.toLowerCase());
 var errify = (err) => err instanceof Error ? err : new Error(String(err));
 var isString = (value) => typeof value === "string";
@@ -43506,7 +43506,7 @@ var helmet = Object.assign(
   }
 );
 
-// server/node_modules/express-rate-limit/dist/index.mjs
+// ../../server/node_modules/express-rate-limit/dist/index.mjs
 var import_node_net = require("node:net");
 var import_ip_address = __toESM(require_ip_address(), 1);
 var import_node_net2 = require("node:net");
@@ -44526,6 +44526,7 @@ function permitsVisitorRequest(method, path6) {
   if (method === "POST" && /^\/ai\/(chat|tts|tts\/boundaries|tts\/visemes|stt\/transcribe)$/.test(path6)) return true;
   if (method === "GET" && path6 === "/agents/cast") return true;
   if (method === "POST" && (path6 === "/agents/session" || path6 === "/agents/speech")) return true;
+  if (method === "POST" && path6 === "/project-ar/guide/turn") return true;
   if (method === "POST" && path6 === "/gemini") return true;
   if (method === "POST" && /^\/analytics\/(sessions|events|events\/batch|heatmap)$/.test(path6)) return true;
   return method === "PATCH" && /^\/analytics\/sessions\/[^/]+\/close$/.test(path6);
@@ -45739,8 +45740,423 @@ pilot.post("/speech", async (req, res) => {
 });
 var agentsRouter = pilot;
 
-// server/src/routes/showcase.ts
+// server/src/public-site/project-ar-guide.ts
 var import_express3 = __toESM(require_express2());
+
+// server/src/ai/guide/project-ar-qala-cards.ts
+var qalaGuideCards = [
+  { "id": "stairs", "source": "https://explore.museumwnf.org/themes/t-1/c-dz/l-251/m-1427", "en": ["The stair", "Here\u2019s a detail worth noticing. The documented stair has one hundred and twenty-seven stone steps. They rise around a solid central core inside the minaret."], "fr": ["L\u2019escalier", "Remarquez ce d\xE9tail. L\u2019escalier document\xE9 compte cent vingt-sept marches en pierre. \xC0 l\u2019int\xE9rieur du minaret, il monte autour d\u2019un noyau central plein."], "ar": ["\u0627\u0644\u062F\u064E\u0651\u0631\u064E\u062C", "\u0644\u0650\u0646\u064E\u0628\u0652\u062F\u064E\u0623\u0652 \u0628\u0650\u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u062A\u064E\u0651\u0641\u0652\u0635\u0650\u064A\u0644\u0652. \u064A\u064E\u062A\u064E\u0643\u064E\u0648\u064E\u0651\u0646\u064F \u0627\u0644\u062F\u064E\u0651\u0631\u064E\u062C\u064F \u0627\u0644\u0652\u0645\u064F\u0648\u064E\u062B\u064E\u0651\u0642\u064F \u0645\u0650\u0646\u0652 \u0645\u0650\u0626\u064E\u0629\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064D \u0648\u064E\u0639\u0650\u0634\u0652\u0631\u0650\u064A\u0646\u064E \u062F\u064E\u0631\u064E\u062C\u064E\u0629\u064B \u062D\u064E\u062C\u064E\u0631\u0650\u064A\u064E\u0651\u0647\u0652. \u0648\u064E\u064A\u064E\u0635\u0652\u0639\u064E\u062F\u064F \u062D\u064E\u0648\u0652\u0644\u064E \u0646\u064E\u0648\u064E\u0627\u0629\u064D \u0645\u064E\u0635\u0652\u0645\u064E\u062A\u064E\u0629\u064D \u062F\u064E\u0627\u062E\u0650\u0644\u064E \u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0647\u0652."], "dz": ["\u0634\u0652\u062D\u064E\u0627\u0644\u0652 \u0645\u064E\u0646\u0652 \u062F\u064E\u0631\u0652\u062C\u064E\u0629\u061F", "\u0634\u064F\u0648\u0641\u064F\u0648\u0627 \u0647\u064E\u0630\u0650\u064A \u0627\u0644\u062A\u064E\u0651\u0641\u0652\u0635\u0650\u064A\u0644\u064E\u0629. \u0627\u0644\u062F\u064E\u0651\u0631\u0652\u062C\u0652 \u0644\u0650\u0651\u064A \u062F\u064E\u0627\u062E\u064E\u0644\u0652 \u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629 \u0641\u0650\u064A\u0647\u0652 \u0645\u0652\u064A\u064E\u0629 \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629 \u0648\u064E\u0639\u064E\u0634\u0652\u0631\u0650\u064A\u0646\u0652 \u062F\u064E\u0631\u0652\u062C\u064E\u0629 \u062A\u064E\u0627\u0639\u0652 \u062D\u0652\u062C\u064E\u0631\u0652. \u064A\u064E\u0637\u0652\u0644\u064E\u0639\u0652 \u0648\u0652\u064A\u0652\u062F\u064F\u0648\u0631\u0652 \u0639\u064E\u0644\u064E\u0649 \u0648\u064E\u0633\u0652\u0637\u0652 \u0645\u064E\u0635\u0652\u0645\u064F\u0648\u062A\u0652."] },
+  { "id": "window", "source": "https://www.academiacolecciones.com/arquitectura/inventario.php?id=AA-627_02", "en": ["The upper window", "Look above the open bays on the south face. The upper paired feature is a blind opening, a decorative recess in the masonry."], "fr": ["La fen\xEAtre haute", "Regardez au-dessus des baies ouvertes, sur la face sud. Le motif jumel\xE9 du haut est une baie aveugle, un renfoncement d\xE9coratif dans la ma\xE7onnerie."], "ar": ["\u0627\u0644\u0646\u064E\u0651\u0627\u0641\u0650\u0630\u064E\u0629\u064F \u0627\u0644\u0652\u0639\u064F\u0644\u0652\u064A\u064E\u0627", "\u0627\u064F\u0646\u0652\u0638\u064F\u0631\u0652 \u0641\u064E\u0648\u0652\u0642\u064E \u0627\u0644\u0652\u0641\u064E\u062A\u064E\u062D\u064E\u0627\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u0641\u0652\u062A\u064F\u0648\u062D\u064E\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0648\u064E\u0627\u062C\u0650\u0647\u064E\u0629\u0650 \u0627\u0644\u0652\u062C\u064E\u0646\u064F\u0648\u0628\u0650\u064A\u064E\u0651\u0647\u0652. \u0627\u0644\u0652\u0639\u064F\u0646\u0652\u0635\u064F\u0631\u064F \u0627\u0644\u0652\u0639\u064F\u0644\u0652\u0648\u0650\u064A\u064F\u0651 \u0627\u0644\u0652\u0645\u064F\u0632\u0652\u062F\u064E\u0648\u0650\u062C\u064F \u0646\u064E\u0627\u0641\u0650\u0630\u064E\u0629\u064C \u0635\u064E\u0645\u064E\u0651\u0627\u0621\u0652. \u0623\u064E\u064A\u0652 \u0625\u0650\u0646\u064E\u0651\u0647\u064F \u062A\u064E\u062C\u0652\u0648\u0650\u064A\u0641\u064C \u0644\u0650\u0644\u0632\u064E\u0651\u062E\u0652\u0631\u064E\u0641\u064E\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0628\u0650\u0646\u064E\u0627\u0621\u0652."], "dz": ["\u0627\u0644\u0634\u064E\u0651\u0628\u064E\u0651\u0627\u0643\u0652 \u0644\u0650\u0651\u064A \u0641\u064F\u0648\u0642\u0652", "\u0637\u064E\u0644\u064F\u0651\u0648\u0627 \u0641\u064F\u0648\u0642\u0652\u060C \u0641\u0650\u064A \u0627\u0644\u0648\u064E\u0627\u062C\u0652\u0647\u064E\u0629 \u062A\u064E\u0627\u0639\u0652 \u0627\u0644\u062C\u0652\u0646\u064F\u0648\u0628\u0652. \u0627\u0644\u0632\u064F\u0651\u0648\u062C\u0652 \u062A\u064E\u062C\u064E\u0627\u0648\u0650\u064A\u0641\u0652 \u0644\u0650\u0651\u064A \u0641\u064F\u0648\u0642\u0652 \u064A\u0652\u0628\u064E\u0627\u0646\u064F\u0648\u0627 \u0643\u0650\u064A \u0627\u0644\u0634\u064E\u0651\u0628\u064E\u0627\u0628\u064E\u0643\u0652\u060C \u0628\u064E\u0635\u064E\u0651\u062D\u0652 \u0645\u064E\u0633\u0652\u062F\u064F\u0648\u062F\u0650\u064A\u0646\u0652. \u062F\u064E\u0627\u0631\u064F\u0648\u0647\u064F\u0645\u0652 \u0628\u064E\u0627\u0634\u0652 \u064A\u0652\u0632\u064E\u064A\u0650\u0651\u0646\u064F\u0648\u0627 \u0627\u0644\u062D\u0650\u064A\u0637\u0652."] },
+  { "id": "tower", "source": "https://www.academiacolecciones.com/arquitectura/inventario.php?id=AA-627_01", "en": ["The tower plan", "The minaret is a square tower. In the measured drawings, each side is about six and a half metres. It sits on the north wall."], "fr": ["Le plan du minaret", "Le minaret est une tour carr\xE9e. D\u2019apr\xE8s les relev\xE9s, ses c\xF4t\xE9s mesurent environ six m\xE8tres cinquante. Il occupe le milieu du mur nord."], "ar": ["\u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064F \u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629", "\u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u064F \u0628\u064F\u0631\u0652\u062C\u064C \u0645\u064F\u0631\u064E\u0628\u064E\u0651\u0639\u064F \u0627\u0644\u0652\u0645\u064E\u0633\u0652\u0642\u064E\u0637\u0652. \u0648\u064E\u062A\u064F\u0628\u064E\u064A\u0650\u0651\u0646\u064F \u0627\u0644\u0631\u064F\u0651\u0633\u064F\u0648\u0645\u064F \u0627\u0644\u0652\u0645\u064E\u0642\u0650\u064A\u0633\u064E\u0629\u064F \u0623\u064E\u0646\u064E\u0651 \u0637\u064F\u0648\u0644\u064E \u0636\u0650\u0644\u0652\u0639\u0650\u0647\u064E\u0627 \u0646\u064E\u062D\u0652\u0648\u064F \u0633\u0650\u062A\u064E\u0651\u0629\u0650 \u0623\u064E\u0645\u0652\u062A\u064E\u0627\u0631\u064D \u0648\u064E\u0646\u0650\u0635\u0652\u0641\u0652. \u0648\u064E\u062A\u064E\u0642\u064E\u0639\u064F \u0641\u0650\u064A \u0648\u064E\u0633\u064E\u0637\u0650 \u0627\u0644\u0652\u062C\u0650\u062F\u064E\u0627\u0631\u0650 \u0627\u0644\u0634\u064E\u0651\u0645\u064E\u0627\u0644\u0650\u064A\u0651\u0652."], "dz": ["\u0634\u064E\u0643\u0652\u0644\u0652 \u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629", "\u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629 \u0645\u0652\u0631\u064E\u0628\u064E\u0651\u0639\u064E\u0629. \u062D\u0652\u0633\u064E\u0628\u0652 \u0627\u0644\u0631\u064F\u0651\u0633\u064F\u0648\u0645\u0652 \u0644\u0650\u0651\u064A \u0641\u0650\u064A\u0647\u064E\u0627 \u0627\u0644\u0642\u0652\u064A\u064E\u0627\u0633\u064E\u0627\u062A\u0652\u060C \u0643\u064F\u0644\u0652 \u062C\u0650\u064A\u0647\u064E\u0629 \u0641\u0650\u064A\u0647\u064E\u0627 \u062D\u0652\u0648\u064E\u0627\u0644\u0650\u064A \u0633\u0652\u062A\u064E\u0651\u0629 \u0645\u0650\u064A\u062A\u0652\u0631\u064F\u0648 \u0648\u0652\u0646\u064E\u0635\u0651\u0652. \u0631\u064E\u0627\u0647\u0650\u064A \u0641\u0650\u064A \u0648\u064E\u0633\u0652\u0637\u0652 \u0627\u0644\u062D\u0650\u064A\u0637\u0652 \u062A\u064E\u0627\u0639\u0652 \u0627\u0644\u0634\u064E\u0651\u0645\u064E\u0627\u0644\u0652."] },
+  { "id": "court", "source": "https://next.archnet.org/sites/16739", "en": ["The courtyard", "The courtyard gives you a clear line from the minaret to the prayer hall. A portico bordered this open space. Pause here and turn slowly."], "fr": ["La cour", "Depuis la cour, on voit le minaret d\u2019un c\xF4t\xE9 et la salle de pri\xE8re de l\u2019autre. Un portique bordait cet espace ouvert."], "ar": ["\u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646", "\u0645\u0650\u0646\u0652 \u0647\u064F\u0646\u064E\u0627 \u062A\u064E\u0631\u064E\u0649 \u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u064E \u0641\u0650\u064A \u062C\u0650\u0647\u064E\u0629\u064D\u060C \u0648\u064E\u0642\u064E\u0627\u0639\u064E\u0629\u064E \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u062C\u0650\u0647\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064F\u0642\u064E\u0627\u0628\u0650\u0644\u064E\u0647\u0652. \u0648\u064E\u0643\u064E\u0627\u0646\u064E \u0631\u0650\u0648\u064E\u0627\u0642\u064C \u064A\u064E\u062D\u064F\u0641\u064F\u0651 \u0628\u0650\u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0650 \u0627\u0644\u0652\u0645\u064E\u0641\u0652\u062A\u064F\u0648\u062D\u0652."], "dz": ["\u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0652", "\u0645\u064E\u0646\u0652 \u0647\u0652\u0646\u064E\u0627 \u062A\u0652\u0634\u064F\u0648\u0641\u064F\u0648\u0627 \u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629 \u0645\u064E\u0646\u0652 \u062C\u0650\u064A\u0647\u064E\u0629\u060C \u0648\u0652\u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629 \u0645\u064E\u0646\u0652 \u0627\u0644\u062C\u0650\u064A\u0647\u064E\u0629 \u0644\u064F\u062E\u0652\u0631\u064E\u0649. \u0645\u064E\u0646\u0652 \u0642\u0652\u0628\u064E\u0644\u0652\u060C \u0643\u064E\u0627\u0646\u0652 \u0631\u0652\u0648\u064E\u0627\u0642\u0652 \u064A\u0652\u062F\u064F\u0648\u0631\u0652 \u062D\u0652\u0648\u064E\u0627\u0644\u0650\u064A\u0646\u0652 \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0652."] },
+  { "id": "cistern", "source": "https://next.archnet.org/sites/16739", "en": ["The cistern", "There is more below your feet. The archaeological plan records a cistern beneath the courtyard pavement, where water could be stored."], "fr": ["La citerne", "Il y a aussi quelque chose sous vos pieds. Le plan arch\xE9ologique situe une citerne sous le dallage de la cour, o\xF9 l\u2019eau pouvait \xEAtre stock\xE9e."], "ar": ["\u0627\u0644\u0635\u0650\u0651\u0647\u0652\u0631\u0650\u064A\u062C", "\u0647\u064F\u0646\u064E\u0627\u0643\u064E \u062A\u064E\u0641\u0652\u0635\u0650\u064A\u0644\u064C \u0622\u062E\u064E\u0631\u064F \u062A\u064E\u062D\u0652\u062A\u064E \u0642\u064E\u062F\u064E\u0645\u064E\u064A\u0652\u0643\u0652. \u064A\u064F\u0628\u064E\u064A\u0650\u0651\u0646\u064F \u0627\u0644\u0652\u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064F \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064F\u0651 \u0645\u064E\u0648\u0652\u0636\u0650\u0639\u064E \u0635\u0650\u0647\u0652\u0631\u0650\u064A\u062C\u064D \u062A\u064E\u062D\u0652\u062A\u064E \u0631\u064E\u0635\u0652\u0641\u0650 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0652. \u0648\u064E\u0643\u064E\u0627\u0646\u064E \u064A\u064F\u0633\u0652\u062A\u064E\u062E\u0652\u062F\u064E\u0645\u064F \u0644\u0650\u062A\u064E\u062E\u0652\u0632\u0650\u064A\u0646\u0650 \u0627\u0644\u0652\u0645\u064E\u0627\u0621\u0652."], "dz": ["\u0627\u0644\u0635\u064E\u0651\u0647\u0652\u0631\u0650\u064A\u062C\u0652", "\u0643\u064E\u0627\u064A\u064E\u0646\u0652 \u062D\u064E\u0627\u062C\u064E\u0629 \u0645\u064E\u0627\u062A\u0652\u0628\u064E\u0627\u0646\u0652\u0634\u0652 \u062A\u064E\u062D\u0652\u062A\u0652 \u0631\u064E\u062C\u0652\u0644\u0650\u064A\u0643\u064F\u0645\u0652. \u0627\u0644\u062E\u0652\u0631\u0650\u064A\u0637\u064E\u0629 \u062A\u064E\u0627\u0639\u0652 \u0627\u0644\u062D\u064E\u0641\u0652\u0631\u0650\u064A\u064E\u0651\u0627\u062A\u0652 \u062A\u0652\u0628\u064E\u064A\u064E\u0651\u0646\u0652 \u0635\u064E\u0647\u0652\u0631\u0650\u064A\u062C\u0652 \u062A\u064E\u062D\u0652\u062A\u0652 \u062A\u064E\u0628\u0652\u0644\u0650\u064A\u0637\u0652 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0652. \u0643\u064E\u0627\u0646\u064F\u0648\u0627 \u064A\u0652\u062E\u064E\u0632\u0652\u0646\u064F\u0648\u0627 \u0641\u0650\u064A\u0647\u0652 \u0627\u0644\u0645\u064E\u0627."] },
+  { "id": "rain", "source": "https://next.archnet.org/sites/16739", "en": ["Rainwater", "Ceramic pipes carried rainwater from the roof of the prayer hall towards the cistern. The published description records this connection between the building and the courtyard."], "fr": ["L\u2019eau de pluie", "Des conduites en c\xE9ramique menaient l\u2019eau de pluie du toit de la salle de pri\xE8re \xE0 la citerne. Ce trajet appara\xEEt dans la description publi\xE9e."], "ar": ["\u0645\u0650\u064A\u064E\u0627\u0647\u064F \u0627\u0644\u0652\u0645\u064E\u0637\u064E\u0631", "\u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u0623\u064E\u0648\u0652\u0635\u064E\u0627\u0641\u064F \u0627\u0644\u0652\u0645\u064E\u0646\u0652\u0634\u064F\u0648\u0631\u064E\u0629\u064F \u0623\u064E\u0646\u064E\u0651 \u0642\u064E\u0646\u064E\u0648\u064E\u0627\u062A\u064D \u062E\u064E\u0632\u064E\u0641\u0650\u064A\u064E\u0651\u0629\u064B \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u062A\u064E\u0646\u0652\u0642\u064F\u0644\u064F \u0645\u0650\u064A\u064E\u0627\u0647\u064E \u0627\u0644\u0652\u0645\u064E\u0637\u064E\u0631\u0652. \u0648\u064E\u0643\u064E\u0627\u0646\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u0650\u064A\u064E\u0627\u0647\u064F \u062A\u064E\u0646\u0652\u062D\u064E\u062F\u0650\u0631\u064F \u0645\u0650\u0646\u0652 \u0633\u064E\u0642\u0652\u0641\u0650 \u0642\u064E\u0627\u0639\u064E\u0629\u0650 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629\u0650 \u0646\u064E\u062D\u0652\u0648\u064E \u0627\u0644\u0635\u0650\u0651\u0647\u0652\u0631\u0650\u064A\u062C\u0652."], "dz": ["\u0645\u064E\u0627 \u0627\u0644\u0634\u0652\u062A\u064E\u0627", "\u0645\u064E\u0627 \u0627\u0644\u0634\u0652\u062A\u064E\u0627 \u0643\u064E\u0627\u0646\u0652 \u064A\u064E\u0647\u0652\u0628\u064E\u0637\u0652 \u0645\u064E\u0646\u0652 \u0633\u0652\u0642\u064E\u0641\u0652 \u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629. \u0645\u064E\u0646\u0652 \u062A\u064E\u0645\u064E\u0651\u0627 \u064A\u0652\u062F\u064F\u0648\u0632\u0652 \u0641\u0650\u064A \u0642\u064E\u0646\u064E\u0648\u064E\u0627\u062A\u0652 \u062A\u064E\u0627\u0639\u0652 \u0641\u064E\u062E\u064E\u0651\u0627\u0631\u0652\u060C \u062D\u064E\u062A\u064E\u0651\u0649 \u064A\u0652\u0648\u064E\u0635\u064E\u0644\u0652 \u0644\u064E\u0644\u0635\u064E\u0651\u062D\u0652\u0631\u0650\u064A\u062C\u0652."] },
+  { "id": "hall", "source": "https://next.archnet.org/sites/16739", "en": ["The prayer hall", "The documented prayer hall had thirteen aisles and eight bays. These repeated divisions help explain how such a wide interior was organised."], "fr": ["La salle de pri\xE8re", "Les relev\xE9s documentent treize nefs et huit trav\xE9es dans la salle de pri\xE8re. Cette r\xE9p\xE9tition permet de comprendre l\u2019organisation du vaste espace int\xE9rieur."], "ar": ["\u0642\u064E\u0627\u0639\u064E\u0629\u064F \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629", "\u062A\u064F\u0648\u064E\u062B\u0650\u0651\u0642\u064F \u0627\u0644\u0652\u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064E\u0627\u062A\u064F \u062B\u064E\u0644\u064E\u0627\u062B\u064E \u0639\u064E\u0634\u0652\u0631\u064E\u0629\u064E \u0628\u064E\u0644\u064E\u0627\u0637\u064E\u0629\u064B \u0648\u064E\u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u064E\u0629\u064E \u0623\u064E\u0633\u064E\u0627\u0643\u0650\u064A\u0628\u0652. \u064A\u064F\u0633\u064E\u0627\u0639\u0650\u062F\u064F\u0643\u064E \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u062A\u064E\u0651\u0643\u0652\u0631\u064E\u0627\u0631\u064F \u0639\u064E\u0644\u064E\u0649 \u0641\u064E\u0647\u0652\u0645\u0650 \u0643\u064E\u064A\u0652\u0641\u0650\u064A\u064E\u0651\u0629\u0650 \u062A\u064E\u0646\u0652\u0638\u0650\u064A\u0645\u0650 \u0642\u064E\u0627\u0639\u064E\u0629\u0650 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629\u0650 \u0627\u0644\u0652\u0648\u064E\u0627\u0633\u0650\u0639\u064E\u0647\u0652."], "dz": ["\u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629", "\u062D\u0652\u0633\u064E\u0628\u0652 \u0627\u0644\u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u0652\u060C \u0641\u0650\u064A \u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629 \u0643\u064E\u0627\u0646\u064F\u0648\u0627 \u062B\u0652\u0644\u064E\u0627\u0637\u064E\u0627\u0634\u0652 \u0631\u0652\u0648\u064E\u0627\u0642\u0652\u060C \u0648\u0652\u062B\u0652\u0645\u064E\u0646\u0652\u064A\u064E\u0629 \u0641\u064E\u0636\u064E\u0627\u0621\u064E\u0627\u062A\u0652 \u0645\u064E\u0627 \u0628\u0650\u064A\u0646\u0652 \u0627\u0644\u062F\u064E\u0651\u0639\u064E\u0627\u064A\u064E\u0645\u0652 \u0641\u0650\u064A \u0643\u064F\u0644\u0652 \u0631\u0652\u0648\u064E\u0627\u0642\u0652. \u0647\u064E\u0627\u0630\u0652 \u0627\u0644\u062A\u064E\u0651\u0642\u0652\u0633\u0650\u064A\u0645\u0652 \u064A\u0652\u0648\u064E\u0636\u064E\u0651\u062D\u0652 \u0643\u0650\u064A\u0641\u064E\u0627\u0634\u0652 \u0646\u064E\u0638\u064E\u0651\u0645\u064F\u0648\u0627 \u0647\u064E\u0627\u0630\u0652 \u0627\u0644\u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u0627\u0644\u0648\u064E\u0627\u0633\u0652\u0639\u064E\u0629."] },
+  { "id": "qibla", "source": "https://next.archnet.org/sites/16739", "en": ["The qibla", "In this mosque, the qibla wall is on the south side. The mihrab stands on the central axis of that wall."], "fr": ["La qibla", "Dans cette mosqu\xE9e, le mur de la qibla se trouve du c\xF4t\xE9 sud. Le mihrab se situe au milieu de ce mur."], "ar": ["\u0627\u0644\u0652\u0642\u0650\u0628\u0652\u0644\u064E\u0629", "\u064A\u064E\u0642\u064E\u0639\u064F \u062C\u0650\u062F\u064E\u0627\u0631\u064F \u0627\u0644\u0652\u0642\u0650\u0628\u0652\u0644\u064E\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u062C\u0650\u0647\u064E\u0629\u0650 \u0627\u0644\u0652\u062C\u064E\u0646\u064F\u0648\u0628\u0650\u064A\u064E\u0651\u0629\u0650 \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u0633\u0652\u062C\u0650\u062F\u0652. \u0648\u064E\u0625\u0650\u0630\u064E\u0627 \u062A\u064E\u062A\u064E\u0628\u064E\u0651\u0639\u0652\u062A\u064E \u0627\u0644\u0652\u0645\u0650\u062D\u0652\u0648\u064E\u0631\u064E \u0627\u0644\u0652\u0648\u064E\u0633\u064E\u0637\u0650\u064A\u064E\u0651 \u0644\u0650\u0644\u0652\u0642\u064E\u0627\u0639\u064E\u0629\u0650 \u0648\u064E\u062C\u064E\u062F\u0652\u062A\u064E \u0627\u0644\u0652\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u0652."], "dz": ["\u0627\u0644\u0642\u0650\u0628\u0652\u0644\u064E\u0629", "\u062D\u0650\u064A\u0637\u0652 \u0627\u0644\u0642\u0650\u0628\u0652\u0644\u064E\u0629 \u0631\u064E\u0627\u0647\u0652 \u0641\u0650\u064A \u062C\u0650\u064A\u0647\u064E\u0629 \u0627\u0644\u062C\u0652\u0646\u064F\u0648\u0628\u0652. \u0643\u0650\u064A \u062A\u0652\u0634\u064F\u0648\u0641\u064F\u0648\u0627 \u0641\u0650\u064A \u0648\u064E\u0633\u0652\u0637\u0652 \u0647\u064E\u0627\u0630\u0652 \u0627\u0644\u062D\u0650\u064A\u0637\u0652\u060C \u062A\u064E\u0644\u0652\u0642\u064E\u0627\u0648\u0652 \u0627\u0644\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u0652."] },
+  { "id": "mihrab", "source": "https://next.archnet.org/sites/16739", "en": ["The mihrab", "The mihrab is the niche indicating the direction of prayer. From the prayer hall, look along the central axis to find it."], "fr": ["Le mihrab", "Le mihrab est la niche qui indique la direction de la pri\xE8re. Depuis la salle, regardez le long de l\u2019axe central pour le rep\xE9rer."], "ar": ["\u0627\u0644\u0652\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628", "\u0627\u0644\u0652\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u064F \u062A\u064E\u062C\u0652\u0648\u0650\u064A\u0641\u064C \u064A\u064F\u0634\u0650\u064A\u0631\u064F \u0625\u0650\u0644\u064E\u0649 \u0627\u062A\u0650\u0651\u062C\u064E\u0627\u0647\u0650 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0647\u0652. \u0642\u0650\u0641\u0652 \u0641\u0650\u064A \u0642\u064E\u0627\u0639\u064E\u0629\u0650 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629\u0650 \u0648\u064E\u0627\u0646\u0652\u0638\u064F\u0631\u0652 \u0639\u064E\u0644\u064E\u0649 \u0627\u0645\u0652\u062A\u0650\u062F\u064E\u0627\u062F\u0650 \u0645\u0650\u062D\u0652\u0648\u064E\u0631\u0650\u0647\u064E\u0627 \u0627\u0644\u0652\u0623\u064E\u0648\u0652\u0633\u064E\u0637\u0652."], "dz": ["\u0627\u0644\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u0652", "\u0627\u0644\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u0652 \u0647\u064F\u0648\u064E \u0627\u0644\u062A\u064E\u0651\u062C\u0652\u0648\u0650\u064A\u0641\u0652 \u0644\u0650\u0651\u064A \u064A\u0652\u0628\u064E\u064A\u064E\u0651\u0646\u0652 \u062C\u0650\u064A\u0647\u064E\u0629 \u0627\u0644\u0642\u0650\u0628\u0652\u0644\u064E\u0629. \u0645\u064E\u0646\u0652 \u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629\u060C \u0634\u064F\u0648\u0641\u064F\u0648\u0627 \u0642\u064F\u062F\u064E\u0651\u0627\u0645\u0652\u0643\u064F\u0645\u0652 \u0641\u0650\u064A \u0627\u0644\u0648\u064E\u0633\u0652\u0637\u0652. \u062A\u064E\u0645\u064E\u0651\u0627 \u062A\u064E\u0644\u0652\u0642\u064E\u0627\u0648\u0652 \u0627\u0644\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u0652."] },
+  { "id": "evidence", "source": "https://whc.unesco.org/en/list/102/", "en": ["The reconstruction", "One last thing to keep in mind. Measured remains and historical drawings guide the reconstruction. The lost upper crown of the tower involves interpretation."], "fr": ["La restitution", "Gardez un d\xE9tail \xE0 l\u2019esprit. La restitution s\u2019appuie sur les vestiges mesur\xE9s et les dessins historiques. Le couronnement disparu du minaret reste une interpr\xE9tation."], "ar": ["\u0625\u0650\u0639\u064E\u0627\u062F\u064E\u0629\u064F \u0627\u0644\u0652\u0628\u0650\u0646\u064E\u0627\u0621", "\u0647\u064F\u0646\u064E\u0627\u0643\u064E \u0623\u064E\u0645\u0652\u0631\u064C \u064A\u064E\u0633\u0652\u062A\u064E\u062D\u0650\u0642\u064F\u0651 \u0627\u0644\u062A\u064E\u0651\u0648\u0652\u0636\u0650\u064A\u062D\u0652. \u062A\u064E\u0633\u0652\u062A\u064E\u0646\u0650\u062F\u064F \u0625\u0650\u0639\u064E\u0627\u062F\u064E\u0629\u064F \u0627\u0644\u0652\u0628\u0650\u0646\u064E\u0627\u0621\u0650 \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0652\u0622\u062B\u064E\u0627\u0631\u0650 \u0627\u0644\u0652\u0645\u064E\u0642\u0650\u064A\u0633\u064E\u0629\u0650 \u0648\u064E\u0627\u0644\u0631\u064F\u0651\u0633\u064F\u0648\u0645\u0650 \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651\u0647\u0652. \u0623\u064E\u0645\u064E\u0651\u0627 \u062A\u064E\u062A\u0652\u0648\u0650\u064A\u062C\u064F \u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u0641\u0652\u0642\u064F\u0648\u062F\u064F \u0641\u064E\u0647\u064F\u0648\u064E \u062C\u064F\u0632\u0652\u0621\u064C \u0645\u0650\u0646\u064E \u0627\u0644\u062A\u064E\u0651\u0641\u0652\u0633\u0650\u064A\u0631\u0652."], "dz": ["\u0643\u0650\u064A\u0641\u064E\u0627\u0634\u0652 \u062A\u0652\u0639\u064E\u0627\u0648\u064E\u062F\u0652 \u0627\u0644\u0628\u0652\u0646\u064E\u0627\u061F", "\u0628\u064E\u0627\u0634\u0652 \u0646\u0652\u0628\u064E\u064A\u0650\u0651\u0646\u064F\u0648\u0627 \u0643\u0650\u064A\u0641\u064E\u0627\u0634\u0652 \u0643\u064E\u0627\u0646\u0652 \u0647\u064E\u0627\u0630\u0652 \u0627\u0644\u0645\u0652\u0643\u064E\u0627\u0646\u0652\u060C \u062E\u0652\u062F\u064E\u0645\u0652\u0646\u064E\u0627 \u0628\u0652\u0648\u064E\u0627\u0634\u0652 \u0628\u0652\u0642\u064E\u0649 \u0645\u064E\u0646\u0652 \u0627\u0644\u0622\u062B\u064E\u0627\u0631\u0652\u060C \u0648\u064E\u0628\u0650\u0627\u0644\u0631\u064F\u0651\u0633\u064F\u0648\u0645\u0652 \u0644\u0652\u0642\u0652\u062F\u064E\u0627\u0645\u0652. \u0623\u064E\u0645\u064E\u0651\u0627 \u0631\u064E\u0627\u0633\u0652 \u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629\u060C \u0643\u064E\u0627\u064A\u064E\u0646\u0652 \u062A\u064E\u0641\u064E\u0627\u0635\u0650\u064A\u0644\u0652 \u0631\u064E\u0627\u062D\u064F\u0648\u0627. \u0627\u0644\u0634\u064E\u0651\u0643\u0652\u0644\u0652 \u0644\u0650\u0651\u064A \u062A\u0652\u0634\u064F\u0648\u0641\u064F\u0648\u0647\u0652 \u0641\u064F\u0648\u0642\u0652 \u0641\u0650\u064A\u0647\u0652 \u062C\u064F\u0632\u0652\u0621\u0652 \u062A\u064E\u0642\u0652\u0631\u0650\u064A\u0628\u0650\u064A."] },
+  { "id": "towerstone", "source": "https://next.archnet.org/sites/16739", "en": ["Minaret masonry", "The surviving minaret was built in courses of cut masonry. Its south face also preserves evidence of glazed decoration. The white surfaces in this visit represent a reconstruction."], "fr": ["La pierre du minaret", "La ma\xE7onnerie du minaret conserv\xE9 est dispos\xE9e en assises de pierre taill\xE9e. Sur sa face sud, les traces de d\xE9cor gla\xE7ur\xE9 t\xE9moignent aussi de l\u2019usage de la couleur."], "ar": ["\u062D\u0650\u062C\u064E\u0627\u0631\u064E\u0629\u064F \u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629", "\u0628\u064F\u0646\u0650\u064A\u064E \u0627\u0644\u0652\u062C\u064F\u0632\u0652\u0621\u064F \u0627\u0644\u0652\u0628\u064E\u0627\u0642\u0650\u064A \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u0650 \u0628\u0650\u0645\u064E\u062F\u064E\u0627\u0645\u0650\u064A\u0643\u064E \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u062D\u0650\u062C\u064E\u0627\u0631\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u0646\u0652\u062D\u064F\u0648\u062A\u064E\u0629. \u0648\u064E\u062A\u064E\u062D\u0652\u0641\u064E\u0638\u064F \u0648\u064E\u0627\u062C\u0650\u0647\u064E\u062A\u064F\u0647\u064E\u0627 \u0627\u0644\u0652\u062C\u064E\u0646\u064F\u0648\u0628\u0650\u064A\u064E\u0651\u0629\u064F \u0634\u064E\u0648\u064E\u0627\u0647\u0650\u062F\u064E \u0639\u064E\u0644\u064E\u0649 \u0632\u064E\u062E\u0652\u0631\u064E\u0641\u064E\u0629\u064D \u062E\u064E\u0632\u064E\u0641\u0650\u064A\u064E\u0651\u0629\u064D \u0645\u064F\u0632\u064E\u062C\u064E\u0651\u062C\u064E\u0629."], "dz": ["\u0627\u0644\u062D\u0652\u062C\u064E\u0631\u0652 \u062A\u064E\u0627\u0639\u0652 \u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629", "\u0627\u0644\u062C\u064F\u0632\u0652\u0621\u0652 \u0644\u0650\u0651\u064A \u0628\u0652\u0642\u064E\u0649 \u0645\u064E\u0646\u0652 \u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629 \u0645\u064E\u0628\u0652\u0646\u0650\u064A\u0651\u0652 \u0628\u0650\u0635\u0652\u0641\u064F\u0648\u0641\u0652 \u062A\u064E\u0627\u0639\u0652 \u062D\u0652\u062C\u064E\u0631\u0652 \u0645\u064E\u0646\u0652\u062D\u064F\u0648\u062A\u0652. \u0648\u064E\u0641\u0650\u064A \u0648\u064E\u0627\u062C\u0652\u0647\u064E\u0629 \u0627\u0644\u062C\u0652\u0646\u064F\u0648\u0628\u0652 \u0643\u064E\u0627\u064A\u064E\u0646\u0652 \u0622\u062B\u064E\u0627\u0631\u0652 \u062A\u064E\u0627\u0639\u0652 \u0632\u064E\u0648\u064E\u0627\u0642\u0652 \u062E\u0652\u0632\u064E\u0641\u0652. \u0627\u0644\u0628\u0652\u064A\u064E\u0627\u0636\u0652 \u0644\u0650\u0651\u064A \u062A\u0652\u0634\u064F\u0648\u0641\u064F\u0648\u0647\u0652 \u0647\u0652\u0646\u064E\u0627 \u062C\u064F\u0632\u0652\u0621\u0652 \u0645\u064E\u0646\u0652 \u0625\u0650\u0639\u064E\u0627\u062F\u064E\u0629 \u0627\u0644\u0628\u0652\u0646\u064E\u0627."] },
+  { "id": "toweruse", "source": "https://next.archnet.org/sites/16739", "en": ["Purpose of a minaret", "A minaret is the tower associated with the call to prayer. Here, an internal staircase gave access to the upper levels."], "fr": ["R\xF4le du minaret", "Le minaret est la tour associ\xE9e \xE0 l\u2019appel \xE0 la pri\xE8re. Ici, un escalier int\xE9rieur permettait d\u2019acc\xE9der aux \xE9tages sup\xE9rieurs."], "ar": ["\u0648\u064E\u0638\u0650\u064A\u0641\u064E\u0629\u064F \u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629", "\u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u064F \u0647\u0650\u064A\u064E \u0627\u0644\u0652\u0628\u064F\u0631\u0652\u062C\u064F \u0627\u0644\u0652\u0645\u064F\u0631\u0652\u062A\u064E\u0628\u0650\u0637\u064F \u0628\u0650\u0631\u064E\u0641\u0652\u0639\u0650 \u0627\u0644\u0652\u0623\u064E\u0630\u064E\u0627\u0646. \u0648\u064E\u0643\u064E\u0627\u0646\u064E \u0627\u0644\u062F\u064E\u0651\u0631\u064E\u062C\u064F \u0627\u0644\u062F\u064E\u0651\u0627\u062E\u0650\u0644\u0650\u064A\u064F\u0651 \u064A\u064F\u062A\u0650\u064A\u062D\u064F \u0627\u0644\u0652\u0648\u064F\u0635\u064F\u0648\u0644\u064E \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0637\u064E\u0651\u0648\u064E\u0627\u0628\u0650\u0642\u0650 \u0627\u0644\u0652\u0639\u064F\u0644\u0652\u064A\u064E\u0627."], "dz": ["\u0639\u0652\u0644\u064E\u0627\u0634\u0652 \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629\u061F", "\u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629 \u0628\u064F\u0631\u0652\u062C\u0652 \u0645\u064E\u0631\u0652\u0628\u064F\u0648\u0637\u0652 \u0628\u0650\u0627\u0644\u0623\u064E\u0630\u064E\u0627\u0646\u0652 \u0648\u064E\u0627\u0644\u0646\u0650\u0651\u062F\u064E\u0627 \u0644\u064E\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629. \u0641\u0650\u064A \u0647\u064E\u0627\u0630\u0650\u064A\u060C \u0627\u0644\u062F\u064E\u0651\u0631\u0652\u062C\u0652 \u062A\u064E\u0627\u0639\u0652 \u0627\u0644\u062F\u064E\u0651\u0627\u062E\u064E\u0644\u0652 \u0643\u064E\u0627\u0646\u0652 \u064A\u0652\u0648\u064E\u0635\u064E\u0651\u0644\u0652 \u0644\u064E\u0644\u0637\u064E\u0651\u0648\u064E\u0627\u0628\u064E\u0642\u0652 \u0644\u0650\u0651\u064A \u0641\u064F\u0648\u0642\u0652."] },
+  { "id": "courtstone", "source": "https://www.qantara-med.org/public/show_document.php?do_id=457&lang=en", "en": ["Courtyard paving", "The published description records stone paving in the courtyard. The cistern was below that pavement, and the portico bordered the open court."], "fr": ["Le dallage de la cour", "La description publi\xE9e indique un dallage en pierre. La citerne se trouvait sous ce dallage, et un portique bordait la cour ouverte."], "ar": ["\u0631\u064E\u0635\u0652\u0641\u064F \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646", "\u064A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u0648\u064E\u0635\u0652\u0641\u064F \u0627\u0644\u0652\u0645\u064E\u0646\u0652\u0634\u064F\u0648\u0631\u064F \u0623\u064E\u0646\u064E\u0651 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u064E \u0643\u064E\u0627\u0646\u064E \u0645\u064E\u0631\u0652\u0635\u064F\u0648\u0641\u064B\u0627 \u0628\u0650\u0627\u0644\u0652\u062D\u064E\u062C\u064E\u0631. \u0648\u064E\u0643\u064E\u0627\u0646\u064E \u0627\u0644\u0635\u0650\u0651\u0647\u0652\u0631\u0650\u064A\u062C\u064F \u062A\u064E\u062D\u0652\u062A\u064E \u0627\u0644\u0631\u064E\u0651\u0635\u0652\u0641\u0650\u060C \u0648\u064E\u0627\u0644\u0631\u0650\u0651\u0648\u064E\u0627\u0642\u064F \u0639\u064E\u0644\u064E\u0649 \u062D\u064E\u0627\u0641\u064E\u0651\u0629\u0650 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646."], "dz": ["\u062A\u064E\u0628\u0652\u0644\u0650\u064A\u0637\u0652 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0652", "\u062D\u0652\u0633\u064E\u0628\u0652 \u0627\u0644\u0648\u064E\u0635\u0652\u0641\u0652 \u0627\u0644\u0645\u064E\u0646\u0652\u0634\u064F\u0648\u0631\u0652\u060C \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0652 \u0643\u064E\u0627\u0646\u0652 \u0645\u0652\u0628\u064E\u0644\u064E\u0651\u0637\u0652 \u0628\u0650\u0627\u0644\u062D\u0652\u062C\u064E\u0631\u0652. \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0631\u0650\u064A\u062C\u0652 \u0643\u064E\u0627\u0646\u0652 \u062A\u064E\u062D\u0652\u062A\u0652 \u0627\u0644\u062A\u064E\u0651\u0628\u0652\u0644\u0650\u064A\u0637\u0652\u060C \u0648\u064E\u0627\u0644\u0631\u0652\u0648\u064E\u0627\u0642\u0652 \u0643\u064E\u0627\u0646\u0652 \u0639\u064E\u0644\u064E\u0649 \u062D\u064E\u0627\u0641\u064E\u0651\u0629 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0652."] },
+  { "id": "waterstone", "source": "https://www.qantara-med.org/public/show_document.php?do_id=457&lang=en", "en": ["Materials of the water system", "Stone paving covered the courtyard, and ceramic pipes conveyed rainwater to the cistern beneath it. The published description identifies the pipes as ceramic."], "fr": ["Les mat\xE9riaux du syst\xE8me hydraulique", "La cour \xE9tait dall\xE9e de pierre. Des conduites en c\xE9ramique acheminaient l\u2019eau de pluie vers la citerne situ\xE9e sous le dallage."], "ar": ["\u0645\u064E\u0648\u064E\u0627\u062F\u064F\u0651 \u0645\u064E\u0646\u0652\u0634\u064E\u0623\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u0627\u0621\u0650", "\u0643\u064E\u0627\u0646\u064E \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u064F \u0645\u064E\u0631\u0652\u0635\u064F\u0648\u0641\u064B\u0627 \u0628\u0650\u0627\u0644\u0652\u062D\u064E\u062C\u064E\u0631\u060C \u0648\u064E\u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0642\u064E\u0646\u064E\u0648\u064E\u0627\u062A\u064C \u062E\u064E\u0632\u064E\u0641\u0650\u064A\u064E\u0651\u0629\u064C \u062A\u064E\u0646\u0652\u0642\u064F\u0644\u064F \u0645\u0650\u064A\u064E\u0627\u0647\u064E \u0627\u0644\u0652\u0645\u064E\u0637\u064E\u0631\u0650 \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0635\u0650\u0651\u0647\u0652\u0631\u0650\u064A\u062C\u0650 \u062A\u064E\u062D\u0652\u062A\u064E \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0631\u064E\u0651\u0635\u0652\u0641."], "dz": ["\u0627\u0644\u0642\u064E\u0646\u064E\u0648\u064E\u0627\u062A\u0652 \u062A\u064E\u0627\u0639\u0652 \u0627\u0644\u0645\u064E\u0627", "\u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0652 \u0643\u064E\u0627\u0646\u0652 \u0645\u0652\u0628\u064E\u0644\u064E\u0651\u0637\u0652 \u0628\u0650\u0627\u0644\u062D\u0652\u062C\u064E\u0631\u0652. \u0648\u064E\u0627\u0644\u0642\u064E\u0646\u064E\u0648\u064E\u0627\u062A\u0652 \u0644\u0650\u0651\u064A \u062A\u0652\u062F\u0650\u0651\u064A \u0645\u064E\u0627 \u0627\u0644\u0634\u0652\u062A\u064E\u0627 \u0644\u064E\u0644\u0635\u064E\u0651\u062D\u0652\u0631\u0650\u064A\u062C\u0652 \u062A\u064E\u062D\u0652\u062A\u0652 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0652 \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0645\u064E\u0635\u0652\u0646\u064F\u0648\u0639\u064E\u0629 \u0645\u064E\u0646\u0652 \u0627\u0644\u0641\u064E\u062E\u064E\u0651\u0627\u0631\u0652."] },
+  { "id": "hallstone", "source": "https://next.archnet.org/sites/16739", "en": ["Surviving structure", "Stone foundations preserve the layout of the prayer hall. The surfaces and upper structure you see in the digital visit are reconstructed from archaeological evidence."], "fr": ["La structure conserv\xE9e", "Des fondations en pierre conservent le plan de la salle de pri\xE8re. Dans cette visite, les surfaces et la structure haute sont restitu\xE9es d\u2019apr\xE8s les donn\xE9es arch\xE9ologiques."], "ar": ["\u0645\u064E\u0627 \u0628\u064E\u0642\u0650\u064A\u064E \u0645\u0650\u0646\u064E \u0627\u0644\u0642\u064E\u0627\u0639\u064E\u0629", "\u062D\u064E\u0641\u0650\u0638\u064E\u062A\u0650 \u0627\u0644\u0652\u0623\u064F\u0633\u064F\u0633\u064F \u0627\u0644\u0652\u062D\u064E\u062C\u064E\u0631\u0650\u064A\u064E\u0651\u0629\u064F \u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064E \u0642\u064E\u0627\u0639\u064E\u0629\u0650 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629. \u0623\u064E\u0645\u064E\u0651\u0627 \u0627\u0644\u0652\u0623\u064E\u0633\u0652\u0637\u064F\u062D\u064F \u0648\u064E\u0627\u0644\u0652\u0628\u0650\u0646\u0652\u064A\u064E\u0629\u064F \u0627\u0644\u0652\u0639\u064F\u0644\u0652\u0648\u0650\u064A\u064E\u0651\u0629\u064F \u0641\u0650\u064A \u0627\u0644\u0632\u0650\u0651\u064A\u064E\u0627\u0631\u064E\u0629\u0650 \u0627\u0644\u0631\u064E\u0651\u0642\u0652\u0645\u0650\u064A\u064E\u0651\u0629\u0650 \u0641\u064E\u0647\u0650\u064A\u064E \u0625\u0650\u0639\u064E\u0627\u062F\u064E\u0629\u064F \u0628\u0650\u0646\u064E\u0627\u0621\u064D \u062A\u064E\u0633\u0652\u062A\u064E\u0646\u0650\u062F\u064F \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0634\u064E\u0651\u0648\u064E\u0627\u0647\u0650\u062F\u0650 \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064E\u0651\u0629."], "dz": ["\u0648\u064E\u0627\u0634\u0652 \u0628\u0652\u0642\u064E\u0649 \u0645\u064E\u0646\u0652 \u0627\u0644\u0642\u064E\u0627\u0639\u064E\u0629\u061F", "\u0627\u0644\u0633\u064E\u0651\u0627\u0633\u0652 \u062A\u064E\u0627\u0639\u0652 \u0627\u0644\u062D\u0652\u062C\u064E\u0631\u0652 \u062D\u0652\u0641\u064E\u0638\u0652 \u0644\u0652\u0646\u064E\u0627 \u0634\u064E\u0643\u0652\u0644\u0652 \u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629. \u0627\u0644\u062D\u0650\u064A\u0637\u064E\u0627\u0646\u0652 \u0648\u064E\u0647\u064E\u0627\u0630\u0652 \u0627\u0644\u062A\u064E\u0651\u0641\u064E\u0627\u0635\u0650\u064A\u0644\u0652 \u0644\u0650\u0651\u064A \u062A\u0652\u0634\u064F\u0648\u0641\u064F\u0648\u0647\u064E\u0627 \u0641\u064F\u0648\u0642\u0652 \u0641\u0650\u064A \u0627\u0644\u0632\u0650\u0651\u064A\u064E\u0627\u0631\u064E\u0629 \u0639\u064E\u0627\u0648\u064E\u062F\u0652\u0646\u064E\u0627\u0647\u064E\u0627 \u062D\u0652\u0633\u064E\u0628\u0652 \u0648\u064E\u0627\u0634\u0652 \u0628\u0652\u0642\u064E\u0649 \u0645\u064E\u0646\u0652 \u0627\u0644\u0622\u062B\u064E\u0627\u0631\u0652."] },
+  { "id": "mihrabstone", "source": "https://www.qantara-med.org/public/show_document.php?do_id=457&lang=en", "en": ["The niche and its fabric", "The niche is built into the qibla wall. Its position is documented. The complete surface and finish shown in the digital model are interpretive."], "fr": ["La niche et son mur", "La niche est int\xE9gr\xE9e \xE0 la ma\xE7onnerie du mur de la qibla. Son emplacement est document\xE9. Les surfaces compl\xE8tes du mod\xE8le num\xE9rique rel\xE8vent de la restitution."], "ar": ["\u0628\u0650\u0646\u064E\u0627\u0621\u064F \u0627\u0644\u0652\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628", "\u0627\u0644\u0652\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u064F \u062A\u064E\u062C\u0652\u0648\u0650\u064A\u0641\u064C \u0645\u064E\u0628\u0652\u0646\u0650\u064A\u064C\u0651 \u0641\u0650\u064A \u062C\u0650\u062F\u064E\u0627\u0631\u0650 \u0627\u0644\u0652\u0642\u0650\u0628\u0652\u0644\u064E\u0629. \u0645\u064E\u0648\u0652\u0636\u0650\u0639\u064F\u0647\u064F \u0645\u064F\u0648\u064E\u062B\u064E\u0651\u0642\u064C\u060C \u0648\u064E\u0623\u064E\u0645\u064E\u0651\u0627 \u0633\u064E\u0637\u0652\u062D\u064F\u0647\u064F \u0648\u064E\u062A\u064E\u0634\u0652\u0637\u0650\u064A\u0628\u064F\u0647\u064F \u0627\u0644\u0652\u0643\u064E\u0627\u0645\u0650\u0644\u064E\u0627\u0646\u0650 \u0641\u0650\u064A \u0627\u0644\u0646\u064E\u0651\u0645\u064F\u0648\u0630\u064E\u062C\u0650 \u0627\u0644\u0631\u064E\u0651\u0642\u0652\u0645\u0650\u064A\u0650\u0651 \u0641\u064E\u0647\u064F\u0645\u064E\u0627 \u062C\u064F\u0632\u0652\u0621\u064C \u0645\u0650\u0646\u064E \u0625\u0650\u0639\u064E\u0627\u062F\u064E\u0629\u0650 \u0627\u0644\u062A\u064E\u0651\u0635\u064E\u0648\u064F\u0651\u0631."], "dz": ["\u0627\u0644\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u0652 \u0645\u064E\u0646\u0652 \u0648\u064E\u0627\u0634\u0652 \u0645\u064E\u0628\u0652\u0646\u0650\u064A\u061F", "\u0627\u0644\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u0652 \u062A\u064E\u062C\u0652\u0648\u0650\u064A\u0641\u0652 \u0645\u064E\u0628\u0652\u0646\u0650\u064A\u0651\u0652 \u0641\u0650\u064A \u062D\u0650\u064A\u0637\u0652 \u0627\u0644\u0642\u0650\u0628\u0652\u0644\u064E\u0629. \u0627\u0644\u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u062A\u064E\u0627\u0639\u064F\u0647\u0652 \u0645\u064E\u0648\u0652\u062B\u064F\u0648\u0642\u064E\u0629. \u0648\u064E\u0627\u0644\u062A\u064E\u0651\u0634\u0652\u0637\u0650\u064A\u0628\u0652 \u0627\u0644\u0643\u064E\u0627\u0645\u064E\u0644\u0652 \u0644\u0650\u0651\u064A \u062A\u0652\u0634\u064F\u0648\u0641\u064F\u0648\u0647\u0652 \u0641\u0650\u064A \u0627\u0644\u0646\u064F\u0651\u0633\u0652\u062E\u064E\u0629 \u0647\u064E\u0627\u0630\u0650\u064A \u062C\u064F\u0632\u0652\u0621\u0652 \u0645\u064E\u0646\u0652 \u0625\u0650\u0639\u064E\u0627\u062F\u064E\u0629 \u0627\u0644\u062A\u064E\u0651\u0635\u064E\u0648\u064F\u0651\u0631\u0652."] },
+  { "id": "where", "source": "https://whc.unesco.org/en/list/102/", "en": ["Where is the Qal\u2019a?", "The Qal\u2019a stands in the Hodna mountains, in Algeria\u2019s M\u2019Sila province. Its steep setting helped protect the fortified city and gave it a view over the surrounding country."], "fr": ["O\xF9 est la Qal\u2019a ?", "La Qal\u2019a se trouve dans les monts du Hodna, dans la wilaya de M\u2019Sila. Le relief escarp\xE9 prot\xE9geait la ville fortifi\xE9e et lui ouvrait une vue sur les alentours."], "ar": ["\u0623\u064E\u064A\u0652\u0646\u064E \u062A\u064E\u0642\u064E\u0639\u064F \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u062A\u064E\u0642\u064E\u0639\u064F \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064F \u0641\u0650\u064A \u062C\u0650\u0628\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u062D\u064F\u0636\u0652\u0646\u064E\u0629\u0650\u060C \u0628\u0650\u0648\u0650\u0644\u064E\u0627\u064A\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u0633\u0650\u064A\u0644\u064E\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u062C\u064E\u0632\u064E\u0627\u0626\u0650\u0631\u0652. \u0648\u064E\u0633\u064E\u0627\u0639\u064E\u062F\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u064F\u0646\u0652\u062D\u064E\u062F\u064E\u0631\u064E\u0627\u062A\u064F \u0639\u064E\u0644\u064E\u0649 \u062D\u0650\u0645\u064E\u0627\u064A\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064F\u062D\u064E\u0635\u064E\u0651\u0646\u064E\u0629\u0650\u060C \u0648\u064E\u0623\u064E\u0634\u0652\u0631\u064E\u0641\u064E\u062A\u0652 \u0645\u0650\u0646\u0652 \u0647\u064F\u0646\u064E\u0627\u0643\u064E \u0639\u064E\u0644\u064E\u0649 \u0645\u064E\u0627 \u062D\u064E\u0648\u0652\u0644\u064E\u0647\u064E\u0627."], "dz": ["\u0648\u0650\u064A\u0646\u0652 \u0631\u064E\u0627\u0647\u0650\u064A \u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629 \u0631\u064E\u0627\u0647\u0650\u064A \u0641\u0650\u064A \u062C\u0652\u0628\u064E\u0627\u0644\u0652 \u0627\u0644\u062D\u064F\u0636\u0652\u0646\u064E\u0629\u060C \u0641\u0650\u064A \u0648\u0652\u0644\u064E\u0627\u064A\u064E\u0629 \u0627\u0644\u0645\u0652\u0633\u0650\u064A\u0644\u064E\u0629 \u0641\u0650\u064A \u0627\u0644\u062F\u0652\u0632\u064E\u0627\u064A\u064E\u0631\u0652. \u0647\u064E\u0627\u0630\u0652 \u0627\u0644\u0645\u0652\u0643\u064E\u0627\u0646\u0652 \u0627\u0644\u0639\u064E\u0627\u0644\u0650\u064A \u0643\u064E\u0627\u0646\u0652 \u064A\u0652\u062D\u0652\u0645\u0650\u064A \u0627\u0644\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u060C \u0648\u0652\u0645\u064E\u0646\u064F\u0651\u0648 \u0643\u064E\u0627\u0646\u064F\u0648\u0627 \u064A\u0652\u0634\u064F\u0648\u0641\u064F\u0648\u0627 \u0643\u064F\u0644\u0651\u0652 \u0648\u064E\u0627\u0634\u0652 \u062F\u064E\u0627\u064A\u064E\u0631\u0652 \u0628\u0650\u064A\u0647\u064E\u0627."] },
+  { "id": "founder", "source": "https://www.qantara-med.org/public/show_document.php?do_id=456&lang=fr", "en": ["Who founded it?", "Hammad ibn Buluggin founded the city in 1007. It became the first capital of the Hammadid emirs. Construction proceeded in stages: the documented completion of the ramparts is dated to 1010."], "fr": ["Qui l\u2019a fond\xE9e ?", "Hammad ibn Bologhine fonde la ville en mille sept. Elle devient la premi\xE8re capitale des \xE9mirs hammadides. Le chantier se fait par \xE9tapes, et l\u2019ach\xE8vement des remparts est dat\xE9 de mille dix."], "ar": ["\u0645\u064E\u0646\u0652 \u0623\u064E\u0633\u064E\u0651\u0633\u064E \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u0623\u064E\u0633\u064E\u0651\u0633\u064E \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064F \u0628\u0652\u0646\u064F \u0628\u064F\u0644\u064F\u0642\u0650\u0651\u064A\u0646\u064E \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u064E \u0633\u064E\u0646\u064E\u0629\u064E \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u0652. \u0648\u064E\u0623\u064E\u0635\u0652\u0628\u064E\u062D\u064E\u062A\u0652 \u0623\u064E\u0648\u064E\u0651\u0644\u064E \u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0629\u064D \u0644\u0650\u0623\u064F\u0645\u064E\u0631\u064E\u0627\u0621\u0650 \u0628\u064E\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0652. \u062A\u064E\u0645\u064E\u0651 \u0627\u0644\u0652\u0628\u0650\u0646\u064E\u0627\u0621\u064F \u0639\u064E\u0644\u064E\u0649 \u0645\u064E\u0631\u064E\u0627\u062D\u0650\u0644\u064E\u060C \u0648\u064E\u064A\u064F\u0624\u064E\u0631\u064E\u0651\u062E\u064F \u0627\u0643\u0652\u062A\u0650\u0645\u064E\u0627\u0644\u064F \u0627\u0644\u0652\u0623\u064E\u0633\u0652\u0648\u064E\u0627\u0631\u0650 \u0628\u0650\u0633\u064E\u0646\u064E\u0629\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0639\u064E\u0634\u064E\u0631\u064E\u0647\u0652."], "dz": ["\u0634\u0652\u0643\u064F\u0648\u0646\u0652 \u0628\u0652\u0646\u064E\u0649 \u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0652 \u0628\u064E\u0646\u0652 \u0628\u064F\u0644\u064F\u0642\u0650\u0651\u064A\u0646\u0652 \u0647\u064F\u0648\u064E \u0644\u0650\u0651\u064A \u0623\u064E\u0633\u064E\u0651\u0633\u0652 \u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629 \u0641\u0650\u064A \u0639\u064E\u0627\u0645\u0652 \u0623\u064E\u0644\u0652\u0641\u0652 \u0648\u0652\u0633\u064E\u0628\u0652\u0639\u064E\u0629. \u0645\u064E\u0646\u0652 \u0628\u064E\u0639\u0652\u062F\u0652 \u0648\u064E\u0644\u064E\u0651\u0627\u062A\u0652 \u0623\u064E\u0648\u064E\u0651\u0644\u0652 \u0639\u064E\u0627\u0635\u0652\u0645\u064E\u0629 \u0644\u0652\u0623\u064F\u0645\u064E\u0631\u064E\u0627 \u0628\u0652\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0652. \u0648\u064E\u0627\u0644\u0628\u0652\u0646\u064E\u0627 \u062F\u064E\u0627\u0631\u064F\u0648\u0647\u0652 \u0634\u0652\u0648\u0650\u064A\u064E\u0651\u0629 \u0628\u0652\u0634\u0652\u0648\u0650\u064A\u064E\u0651\u0629\u060C \u0648\u064E\u0627\u0644\u0633\u064F\u0651\u0648\u0631\u0652 \u0643\u064E\u0645\u0652\u0644\u064F\u0648\u0647\u0652 \u0641\u0650\u064A \u0639\u064E\u0627\u0645\u0652 \u0623\u064E\u0644\u0652\u0641\u0652 \u0648\u0652\u0639\u064E\u0634\u0652\u0631\u064E\u0629."] },
+  { "id": "timeline", "source": "https://whc.unesco.org/en/list/102/", "en": ["How long did it last?", "The city was founded in 1007. UNESCO dates its destruction to 1152. It was inscribed on the World Heritage List in 1980. Those three dates refer to different events in the site\u2019s long history."], "fr": ["Quand la ville a-t-elle exist\xE9 ?", "La ville est fond\xE9e en mille sept. L\u2019UNESCO date sa destruction de onze cent cinquante-deux. Le site entre sur la Liste du patrimoine mondial en mille neuf cent quatre-vingts."], "ar": ["\u0645\u064E\u062A\u064E\u0649 \u0639\u064E\u0627\u0634\u064E\u062A\u0652 \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u061F", "\u062A\u064E\u0623\u064E\u0633\u064E\u0651\u0633\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u064F \u0633\u064E\u0646\u064E\u0629\u064E \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u0652. \u0648\u064E\u062A\u064F\u0624\u064E\u0631\u0650\u0651\u062E\u064F \u0627\u0644\u0652\u064A\u064F\u0648\u0646\u0650\u0633\u0652\u0643\u064F\u0648 \u062A\u064E\u062F\u0652\u0645\u0650\u064A\u0631\u064E\u0647\u064E\u0627 \u0628\u0650\u0633\u064E\u0646\u064E\u0629\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0645\u0650\u0626\u064E\u0629\u064D \u0648\u064E\u0627\u062B\u0652\u0646\u064E\u062A\u064E\u064A\u0652\u0646\u0650 \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u0652. \u0648\u064E\u0623\u064F\u062F\u0652\u0631\u0650\u062C\u064E \u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064F\u0647\u064E\u0627 \u0641\u0650\u064A \u0642\u064E\u0627\u0626\u0650\u0645\u064E\u0629\u0650 \u0627\u0644\u062A\u064F\u0651\u0631\u064E\u0627\u062B\u0650 \u0627\u0644\u0652\u0639\u064E\u0627\u0644\u064E\u0645\u0650\u064A\u0650\u0651 \u0633\u064E\u0646\u064E\u0629\u064E \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062A\u0650\u0633\u0652\u0639\u0650\u0645\u0650\u0626\u064E\u0629\u064D \u0648\u064E\u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u0646\u0652."], "dz": ["\u0648\u064E\u0642\u0652\u062A\u064E\u0627\u0634\u0652 \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629 \u062A\u064E\u0623\u064E\u0633\u064E\u0651\u0633\u064E\u062A\u0652 \u0641\u0650\u064A \u0639\u064E\u0627\u0645\u0652 \u0623\u064E\u0644\u0652\u0641\u0652 \u0648\u0652\u0633\u064E\u0628\u0652\u0639\u064E\u0629. \u062D\u0652\u0633\u064E\u0628\u0652 \u0627\u0644\u064A\u064F\u0648\u0646\u0650\u0633\u0652\u0643\u064F\u0648\u060C \u062A\u0652\u0647\u064E\u062F\u0652\u0645\u064E\u062A\u0652 \u0641\u0650\u064A \u0623\u064E\u0644\u0652\u0641\u0652 \u0648\u0652\u0645\u0652\u064A\u064E\u0629 \u0648\u0652\u062B\u0652\u0646\u0650\u064A\u0646\u0652 \u0648\u0652\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u0652. \u0648\u0652\u0641\u0650\u064A \u0623\u064E\u0644\u0652\u0641\u0652 \u0648\u0652\u062A\u064E\u0633\u0652\u0639\u064E \u0645\u0652\u064A\u064E\u0629 \u0648\u0652\u062B\u0652\u0645\u064E\u0627\u0646\u0650\u064A\u0646\u0652\u060C \u062F\u064E\u062E\u0652\u0644\u064E\u062A\u0652 \u0644\u0652\u0642\u064E\u0627\u064A\u0652\u0645\u064E\u0629 \u0627\u0644\u062A\u064F\u0651\u0631\u064E\u0627\u062B\u0652 \u0627\u0644\u0639\u064E\u0627\u0644\u064E\u0645\u0650\u064A."] },
+  { "id": "walls", "source": "https://www.qantara-med.org/public/show_document.php?do_id=456&lang=fr", "en": ["How was it fortified?", "The wall circuit was about seven kilometres long. The city expanded inside that fortified landscape. Archaeological remains include the mosque and several palace complexes, with separate building campaigns."], "fr": ["Comment \xE9tait-elle fortifi\xE9e ?", "L\u2019enceinte faisait environ sept kilom\xE8tres de p\xE9rim\xE8tre. La ville s\u2019est d\xE9velopp\xE9e dans cet espace fortifi\xE9. Les vestiges conservent la mosqu\xE9e et plusieurs ensembles palatiaux, construits par \xE9tapes."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u062D\u064F\u0635\u0650\u0651\u0646\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u061F", "\u0628\u064E\u0644\u064E\u063A\u064E \u0645\u064F\u062D\u0650\u064A\u0637\u064F \u0627\u0644\u0633\u064F\u0651\u0648\u0631\u0650 \u0646\u064E\u062D\u0652\u0648\u064E \u0633\u064E\u0628\u0652\u0639\u064E\u0629\u0650 \u0643\u0650\u064A\u0644\u064F\u0648\u0645\u0650\u062A\u0652\u0631\u064E\u0627\u062A\u0652. \u0648\u064E\u0646\u064E\u0645\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u064F \u062F\u064E\u0627\u062E\u0650\u0644\u064E \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0652\u0645\u064E\u062C\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u0645\u064F\u062D\u064E\u0635\u064E\u0651\u0646\u0652. \u0648\u064E\u0645\u0650\u0646\u0652 \u0622\u062B\u064E\u0627\u0631\u0650\u0647\u064E\u0627 \u0627\u0644\u0652\u0645\u064E\u0633\u0652\u062C\u0650\u062F\u064F \u0648\u064E\u0639\u0650\u062F\u064E\u0651\u0629\u064F \u0645\u064E\u062C\u0652\u0645\u064F\u0648\u0639\u064E\u0627\u062A\u064D \u0642\u064E\u0635\u0652\u0631\u0650\u064A\u064E\u0651\u0629\u064D \u0628\u064F\u0646\u0650\u064A\u064E\u062A\u0652 \u0639\u064E\u0644\u064E\u0649 \u0645\u064E\u0631\u064E\u0627\u062D\u0650\u0644\u0652."], "dz": ["\u0633\u064F\u0648\u0631\u0652 \u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629", "\u0627\u0644\u0633\u064F\u0651\u0648\u0631\u0652 \u0644\u0650\u0651\u064A \u0643\u064E\u0627\u0646\u0652 \u064A\u0652\u062F\u064F\u0648\u0631\u0652 \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629 \u0637\u064F\u0648\u0644\u064F\u0647\u0652 \u062D\u0652\u0648\u064E\u0627\u0644\u0650\u064A \u0633\u064E\u0628\u0652\u0639\u064E\u0629 \u0643\u0650\u064A\u0644\u064F\u0648\u0645\u0650\u064A\u062A\u0652\u0631\u064E\u0627\u062A\u0652. \u062F\u064E\u0627\u062E\u064E\u0644\u0652 \u0627\u0644\u0633\u064F\u0651\u0648\u0631\u0652 \u062A\u0652\u0648\u064E\u0633\u0652\u0639\u064E\u062A\u0652 \u0627\u0644\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629. \u0648\u0652\u0645\u064E\u0646\u0652 \u0622\u062B\u064E\u0627\u0631\u0652\u0647\u064E\u0627 \u0628\u0652\u0642\u064E\u0627\u0648\u0652 \u0644\u0652\u0646\u064E\u0627 \u0627\u0644\u062C\u064E\u0627\u0645\u064E\u0639\u0652 \u0648\u0652\u0628\u064E\u0632\u064E\u0651\u0627\u0641\u0652 \u0645\u064E\u0646\u0652 \u0623\u064E\u062C\u0652\u0632\u064E\u0627\u0621\u0652 \u0627\u0644\u0642\u0652\u0635\u064F\u0648\u0631\u0652."] },
+  { "id": "living", "source": "https://www.qantara-med.org/public/show_document.php?do_id=456&lang=fr", "en": ["What was life like here?", "A fortified capital depended on water, craftspeople and places for worship and government. Archaeology records ceramics, water installations and palaces. These remains tell us more about how the city worked than about the daily routine of an individual family."], "fr": ["Comment vivait-on ici ?", "Une capitale fortifi\xE9e d\xE9pendait de l\u2019eau, des artisans, des lieux de culte et du pouvoir. Les fouilles ont livr\xE9 des c\xE9ramiques, des am\xE9nagements hydrauliques et des palais. Ces vestiges \xE9clairent l\u2019organisation de la ville et laissent des questions sur la vie des familles."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0639\u064E\u0627\u0634\u064E \u0627\u0644\u0646\u064E\u0651\u0627\u0633\u064F \u0647\u064F\u0646\u064E\u0627\u061F", "\u0627\u062D\u0652\u062A\u064E\u0627\u062C\u064E\u062A\u0650 \u0627\u0644\u0652\u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0629\u064F \u0627\u0644\u0652\u0645\u064F\u062D\u064E\u0635\u064E\u0651\u0646\u064E\u0629\u064F \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0652\u0645\u064E\u0627\u0621\u0650 \u0648\u064E\u0627\u0644\u0652\u062D\u0650\u0631\u064E\u0641\u0650 \u0648\u064E\u0623\u064E\u0645\u064E\u0627\u0643\u0650\u0646\u0650 \u0627\u0644\u0652\u0639\u0650\u0628\u064E\u0627\u062F\u064E\u0629\u0650 \u0648\u064E\u0627\u0644\u0652\u062D\u064F\u0643\u0652\u0645\u0652. \u062A\u064E\u0643\u0652\u0634\u0650\u0641\u064F \u0627\u0644\u0652\u062D\u064E\u0641\u0652\u0631\u0650\u064A\u064E\u0651\u0627\u062A\u064F \u0639\u064E\u0646\u0652 \u062E\u064E\u0632\u064E\u0641\u064D \u0648\u064E\u0645\u064E\u0646\u064E\u0634\u064E\u0622\u062A\u064D \u0645\u064E\u0627\u0626\u0650\u064A\u064E\u0651\u0629\u064D \u0648\u064E\u0642\u064F\u0635\u064F\u0648\u0631\u0652. \u0648\u064E\u062A\u064F\u0633\u064E\u0627\u0639\u0650\u062F\u064F\u0646\u064E\u0627 \u0639\u064E\u0644\u064E\u0649 \u0641\u064E\u0647\u0652\u0645\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u0650 \u0645\u064E\u0639\u064E \u0628\u064E\u0642\u064E\u0627\u0621\u0650 \u0623\u064E\u0633\u0652\u0626\u0650\u0644\u064E\u0629\u064D \u0639\u064E\u0646\u0652 \u062D\u064E\u064A\u064E\u0627\u0629\u0650 \u0627\u0644\u0652\u0623\u064F\u0633\u064E\u0631\u0652."], "dz": ["\u0643\u0650\u064A\u0641\u064E\u0627\u0634\u0652 \u0643\u064E\u0627\u0646\u064F\u0648\u0627 \u064A\u0652\u0639\u0650\u064A\u0634\u064F\u0648\u0627\u061F", "\u0627\u0644\u0639\u064E\u0627\u0635\u0652\u0645\u064E\u0629 \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u062A\u064E\u062D\u0652\u062A\u064E\u0627\u062C\u0652 \u0627\u0644\u0645\u064E\u0627 \u0648\u064E\u0627\u0644\u062D\u064E\u0631\u0652\u0641\u0650\u064A\u0650\u0651\u064A\u0646\u0652\u060C \u0648\u0652\u0628\u0652\u0644\u064E\u0627\u064A\u064E\u0635\u0652 \u0644\u064E\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629 \u0648\u0652\u0644\u064E\u0644\u062D\u064F\u0643\u0652\u0645\u0652. \u0641\u0650\u064A \u0627\u0644\u062D\u064E\u0641\u0652\u0631\u0650\u064A\u064E\u0651\u0627\u062A\u0652 \u0644\u0652\u0642\u064E\u0627\u0648\u0652 \u0641\u064E\u062E\u064E\u0651\u0627\u0631\u0652\u060C \u0648\u0652\u0622\u062B\u064E\u0627\u0631\u0652 \u062A\u064E\u0627\u0639\u0652 \u0645\u064E\u062C\u064E\u0627\u0631\u0650\u064A \u0627\u0644\u0645\u064E\u0627\u060C \u0648\u0652\u0642\u0652\u0635\u064F\u0648\u0631\u0652. \u0647\u064E\u0627\u0630\u064E\u0627 \u064A\u0652\u0639\u064E\u0627\u0648\u064E\u0646\u0652\u0646\u064E\u0627 \u0646\u064E\u0641\u064E\u0647\u0652\u0645\u064F\u0648\u0627 \u0627\u0644\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u060C \u0648\u064E\u062A\u064E\u0628\u0652\u0642\u064E\u0649 \u062A\u064E\u0641\u064E\u0627\u0635\u0650\u064A\u0644\u0652 \u0645\u064E\u0646\u0652 \u0639\u0650\u064A\u0634\u064E\u0629 \u0627\u0644\u0639\u064E\u0627\u064A\u0652\u0644\u064E\u0627\u062A\u0652 \u0645\u064E\u0627 \u0646\u064E\u0639\u064E\u0631\u0652\u0641\u064F\u0648\u0647\u064E\u0627\u0634\u0652."] },
+  { "id": "palaces", "source": "https://www.qantara-med.org/public/show_document.php?do_id=456&lang=fr", "en": ["What survives of the palaces?", "The archaeological site includes several palaces. Among them are the Palace of the Lake and the Manar complex. They help tell the story of a capital with distinct spaces for court life and worship."], "fr": ["Que reste-t-il des palais ?", "Le site comprend plusieurs ensembles palatiaux, dont le palais du Lac et celui du Manar. La cour des \xE9mirs et les lieux de culte occupaient des espaces distincts dans la ville."], "ar": ["\u0645\u064E\u0627\u0630\u064E\u0627 \u0628\u064E\u0642\u0650\u064A\u064E \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0642\u064F\u0635\u064F\u0648\u0631\u061F", "\u064A\u064E\u0636\u064F\u0645\u064F\u0651 \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064F \u0639\u0650\u062F\u064E\u0651\u0629\u064E \u0642\u064F\u0635\u064F\u0648\u0631\u064D\u060C \u0645\u0650\u0646\u0652\u0647\u064E\u0627 \u0642\u064E\u0635\u0652\u0631\u064F \u0627\u0644\u0652\u0628\u064F\u062D\u064E\u064A\u0652\u0631\u064E\u0629\u0650 \u0648\u064E\u0645\u064E\u062C\u0652\u0645\u064F\u0648\u0639\u064E\u0629\u064F \u0627\u0644\u0652\u0645\u064E\u0646\u064E\u0627\u0631\u0652. \u0648\u064E\u062A\u064F\u0633\u064E\u0627\u0639\u0650\u062F\u064F \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0652\u0622\u062B\u064E\u0627\u0631\u064F \u0639\u064E\u0644\u064E\u0649 \u0641\u064E\u0647\u0652\u0645\u0650 \u062A\u064E\u0648\u064E\u0632\u064F\u0651\u0639\u0650 \u0623\u064E\u0645\u064E\u0627\u0643\u0650\u0646\u0650 \u0627\u0644\u0652\u062D\u064F\u0643\u0652\u0645\u0650 \u0648\u064E\u0627\u0644\u0652\u0639\u0650\u0628\u064E\u0627\u062F\u064E\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0647\u0652."], "dz": ["\u0642\u0652\u0635\u064F\u0648\u0631\u0652 \u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629", "\u0641\u0650\u064A \u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629 \u0643\u064E\u0627\u064A\u064E\u0646\u0652 \u0622\u062B\u064E\u0627\u0631\u0652 \u062A\u064E\u0627\u0639\u0652 \u0643\u0652\u062B\u064E\u0631\u0652 \u0645\u064E\u0646\u0652 \u0642\u0652\u0635\u064E\u0631\u0652. \u0645\u064E\u0646\u0652\u0647\u064F\u0645\u0652 \u0642\u064E\u0635\u0652\u0631\u0652 \u0627\u0644\u0628\u0652\u062D\u0650\u064A\u0631\u064E\u0629 \u0648\u0652\u0645\u064E\u062C\u0652\u0645\u064F\u0648\u0639\u064E\u0629 \u0627\u0644\u0645\u064E\u0646\u064E\u0627\u0631\u0652. \u0647\u064E\u0627\u0630\u0652 \u0627\u0644\u0622\u062B\u064E\u0627\u0631\u0652 \u062A\u0652\u0639\u064E\u0627\u0648\u064E\u0646\u0652\u0646\u064E\u0627 \u0646\u064E\u0641\u064E\u0647\u0652\u0645\u064F\u0648\u0627 \u0648\u0650\u064A\u0646\u0652 \u0643\u064E\u0627\u0646\u0652 \u0627\u0644\u062D\u064F\u0643\u0652\u0645\u0652\u060C \u0648\u0652\u0648\u0650\u064A\u0646\u0652 \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0628\u0652\u0644\u064E\u0627\u064A\u064E\u0635\u0652 \u0627\u0644\u0639\u0650\u0628\u064E\u0627\u062F\u064E\u0629."] },
+  { "id": "size", "source": "https://www.qantara-med.org/public/show_document.php?do_id=457&lang=en", "en": ["How big is the mosque?", "The published survey gives the mosque as sixty-four by fifty-six metres. The prayer hall is fifty-three and a half by thirty-four metres, and the courtyard is fifty-three by twenty-seven metres."], "fr": ["Quelles sont ses dimensions ?", "La mosqu\xE9e mesure soixante-quatre m\xE8tres sur cinquante-six. La salle de pri\xE8re mesure cinquante-trois m\xE8tres et demi sur trente-quatre, et la cour cinquante-trois m\xE8tres sur vingt-sept."], "ar": ["\u0645\u064E\u0627 \u0623\u064E\u0628\u0652\u0639\u064E\u0627\u062F\u064F \u0627\u0644\u0652\u0645\u064E\u0633\u0652\u062C\u0650\u062F\u061F", "\u062A\u064E\u0628\u0652\u0644\u064F\u063A\u064F \u0623\u064E\u0628\u0652\u0639\u064E\u0627\u062F\u064F \u0627\u0644\u0652\u0645\u064E\u0633\u0652\u062C\u0650\u062F\u0650 \u0623\u064E\u0631\u0652\u0628\u064E\u0639\u064E\u0629\u064B \u0648\u064E\u0633\u0650\u062A\u0650\u0651\u064A\u0646\u064E \u0641\u0650\u064A \u0633\u0650\u062A\u064E\u0651\u0629\u064D \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u064E \u0645\u0650\u062A\u0652\u0631\u064B\u0627. \u0648\u064E\u062A\u064E\u0628\u0652\u0644\u064F\u063A\u064F \u0623\u064E\u0628\u0652\u0639\u064E\u0627\u062F\u064F \u0642\u064E\u0627\u0639\u064E\u0629\u0650 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629\u0650 \u062B\u064E\u0644\u064E\u0627\u062B\u064E\u0629\u064B \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u064E \u0645\u0650\u062A\u0652\u0631\u064B\u0627 \u0648\u064E\u0646\u0650\u0635\u0652\u0641\u064B\u0627 \u0641\u0650\u064A \u0623\u064E\u0631\u0652\u0628\u064E\u0639\u064E\u0629\u064D \u0648\u064E\u062B\u064E\u0644\u064E\u0627\u062B\u0650\u064A\u0646\u0652. \u0648\u064E\u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u064F \u062B\u064E\u0644\u064E\u0627\u062B\u064E\u0629\u064C \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u064F\u0648\u0646\u064E \u0641\u0650\u064A \u0633\u064E\u0628\u0652\u0639\u064E\u0629\u064D \u0648\u064E\u0639\u0650\u0634\u0652\u0631\u0650\u064A\u0646\u0652."], "dz": ["\u0634\u0652\u062D\u064E\u0627\u0644\u0652 \u0627\u0644\u0642\u0652\u064A\u064E\u0627\u0633\u0652 \u062A\u064E\u0627\u0639\u0652 \u0627\u0644\u062C\u064E\u0627\u0645\u064E\u0639\u0652\u061F", "\u062D\u0652\u0633\u064E\u0628\u0652 \u0627\u0644\u0642\u0652\u064A\u064E\u0627\u0633\u064E\u0627\u062A\u0652 \u0627\u0644\u0645\u064E\u0646\u0652\u0634\u064F\u0648\u0631\u064E\u0629\u060C \u0627\u0644\u062C\u064E\u0627\u0645\u064E\u0639\u0652 \u0623\u064E\u0631\u0652\u0628\u064E\u0639\u064E\u0629 \u0648\u0652\u0633\u0650\u062A\u0650\u0651\u064A\u0646\u0652 \u0645\u0650\u064A\u062A\u0652\u0631\u064F\u0648 \u0639\u064E\u0644\u064E\u0649 \u0633\u0652\u062A\u064E\u0651\u0629 \u0648\u0652\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u0652. \u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629 \u062B\u0652\u0644\u064E\u0627\u062B\u064E\u0629 \u0648\u0652\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u0652 \u0648\u0652\u0646\u064E\u0635\u0651\u0652 \u0639\u064E\u0644\u064E\u0649 \u0631\u064E\u0628\u0652\u0639\u064E\u0629 \u0648\u0652\u062B\u0652\u0644\u064E\u0627\u062B\u0650\u064A\u0646\u0652. \u0648\u064E\u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0652 \u062B\u0652\u0644\u064E\u0627\u062B\u064E\u0629 \u0648\u0652\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u0652 \u0639\u064E\u0644\u064E\u0649 \u0633\u064E\u0628\u0652\u0639\u064E\u0629 \u0648\u0652\u0639\u064E\u0634\u0652\u0631\u0650\u064A\u0646\u0652 \u0645\u0650\u064A\u062A\u0652\u0631\u064F\u0648."] },
+  { "id": "supports", "source": "https://whc.unesco.org/en/list/102/", "en": ["How were the supports arranged?", "The verified layout has thirteen aisles of eight bays. The bays are spaces between supports, not a count of freestanding columns. Wall supports and different phases complicate a single total. The measured plan is the best way to follow the rows."], "fr": ["Comment sont dispos\xE9s les supports ?", "Le plan documente treize nefs de huit trav\xE9es. Une trav\xE9e est un espace entre des supports. Les appuis engag\xE9s dans les murs et les diff\xE9rentes phases de construction compliquent le d\xE9compte des colonnes isol\xE9es."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u062A\u064E\u0648\u064E\u0632\u064E\u0651\u0639\u064E\u062A\u0650 \u0627\u0644\u062F\u064E\u0651\u0639\u064E\u0627\u0626\u0650\u0645\u061F", "\u064A\u064F\u0648\u064E\u062B\u0650\u0651\u0642\u064F \u0627\u0644\u0652\u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064F \u062B\u064E\u0644\u064E\u0627\u062B\u064E \u0639\u064E\u0634\u0652\u0631\u064E\u0629\u064E \u0628\u064E\u0644\u064E\u0627\u0637\u064E\u0629\u064B \u0645\u0650\u0646\u0652 \u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u064E\u0629\u0650 \u0623\u064E\u0633\u064E\u0627\u0643\u0650\u064A\u0628\u0652. \u0627\u0644\u0652\u0623\u064E\u0633\u0652\u0643\u064F\u0648\u0628\u064F \u0641\u064E\u0631\u064E\u0627\u063A\u064C \u0628\u064E\u064A\u0652\u0646\u064E \u0627\u0644\u062F\u064E\u0651\u0639\u064E\u0627\u0626\u0650\u0645\u0652. \u0648\u064E\u064A\u064E\u062E\u0652\u062A\u064E\u0644\u0650\u0641\u064F \u062A\u064E\u0639\u0652\u062F\u064E\u0627\u062F\u064F \u0627\u0644\u0652\u0623\u064E\u0639\u0652\u0645\u0650\u062F\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064F\u0646\u0652\u0641\u064E\u0631\u0650\u062F\u064E\u0629\u0650 \u0639\u064E\u0646\u0652 \u062A\u064E\u0639\u0652\u062F\u064E\u0627\u062F\u0650 \u0627\u0644\u062F\u064E\u0651\u0639\u064E\u0627\u0626\u0650\u0645\u0650 \u0627\u0644\u0652\u0645\u064F\u062A\u064E\u0651\u0635\u0650\u0644\u064E\u0629\u0650 \u0628\u0650\u0627\u0644\u0652\u062C\u064F\u062F\u0652\u0631\u064E\u0627\u0646\u0652."], "dz": ["\u0627\u0644\u062F\u064E\u0651\u0639\u064E\u0627\u064A\u064E\u0645\u0652 \u0648\u064E\u0627\u0644\u0639\u0652\u0645\u064F\u0648\u062F\u0652", "\u0627\u0644\u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u0652 \u064A\u0652\u0628\u064E\u064A\u064E\u0651\u0646\u0652 \u062B\u0652\u0644\u064E\u0627\u0637\u064E\u0627\u0634\u0652 \u0631\u0652\u0648\u064E\u0627\u0642\u0652\u060C \u0648\u0652\u0641\u0650\u064A \u0643\u064F\u0644\u0652 \u0631\u0652\u0648\u064E\u0627\u0642\u0652 \u062B\u0652\u0645\u064E\u0646\u0652\u064A\u064E\u0629 \u0641\u064E\u0636\u064E\u0627\u0621\u064E\u0627\u062A\u0652 \u0628\u064E\u064A\u0652\u0646\u0652 \u0627\u0644\u062F\u064E\u0651\u0639\u064E\u0627\u064A\u064E\u0645\u0652. \u0647\u064E\u0627\u0630\u064E\u0627 \u0627\u0644\u0642\u0652\u064A\u064E\u0627\u0633\u0652 \u064A\u064E\u062D\u0652\u0633\u064E\u0628\u0652 \u0627\u0644\u0641\u064E\u0636\u064E\u0627\u0621\u064E\u0627\u062A\u0652. \u062D\u0652\u0633\u064E\u0627\u0628\u0652 \u0627\u0644\u0639\u0652\u0645\u064F\u0648\u062F\u0652 \u0627\u0644\u0648\u064E\u0627\u0642\u0652\u0641\u0650\u064A\u0646\u0652 \u0648\u064E\u062D\u0652\u062F\u064E\u0647\u064F\u0645\u0652 \u064A\u064E\u062E\u0652\u062A\u064E\u0644\u064E\u0641\u0652 \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u062F\u064E\u0651\u0639\u064E\u0627\u064A\u064E\u0645\u0652 \u0644\u0650\u0651\u064A \u0641\u0650\u064A \u0627\u0644\u062D\u0650\u064A\u0637\u064E\u0627\u0646\u0652."] },
+  { "id": "scale", "source": "https://www.qantara-med.org/public/show_document.php?do_id=457&lang=en", "en": ["How tall is the minaret?", "The documented minaret stands about twenty-five metres high. Its surviving fabric gives us an archaeological reference. The reconstructed upper silhouette includes portions that had to be interpreted."], "fr": ["Quelle hauteur fait le minaret ?", "Le minaret document\xE9 mesure environ vingt-cinq m\xE8tres de haut. Les parties conserv\xE9es servent de r\xE9f\xE9rence arch\xE9ologique. La silhouette haute restitu\xE9e comporte des \xE9l\xE9ments interpr\xE9t\xE9s."], "ar": ["\u0643\u064E\u0645\u0652 \u064A\u064E\u0628\u0652\u0644\u064F\u063A\u064F \u0627\u0631\u0652\u062A\u0650\u0641\u064E\u0627\u0639\u064F \u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u061F", "\u064A\u064E\u0628\u0652\u0644\u064F\u063A\u064F \u0627\u0631\u0652\u062A\u0650\u0641\u064E\u0627\u0639\u064F \u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064F\u0648\u064E\u062B\u064E\u0651\u0642\u0650 \u0646\u064E\u062D\u0652\u0648\u064E \u062E\u064E\u0645\u0652\u0633\u064E\u0629\u064D \u0648\u064E\u0639\u0650\u0634\u0652\u0631\u0650\u064A\u0646\u064E \u0645\u0650\u062A\u0652\u0631\u064B\u0627. \u0648\u064E\u064A\u064F\u0633\u0652\u062A\u064E\u062E\u0652\u062F\u064E\u0645\u064F \u0627\u0644\u0652\u062C\u064F\u0632\u0652\u0621\u064F \u0627\u0644\u0652\u0628\u064E\u0627\u0642\u0650\u064A \u0645\u064E\u0631\u0652\u062C\u0650\u0639\u064B\u0627 \u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064B\u0651\u0627. \u0648\u064E\u062A\u064E\u062D\u0652\u062A\u064E\u0648\u0650\u064A \u0627\u0644\u0635\u064F\u0651\u0648\u0631\u064E\u0629\u064F \u0627\u0644\u0652\u0645\u064F\u0639\u064E\u0627\u062F\u064E\u0629\u064F \u0644\u0650\u0644\u0652\u062C\u064F\u0632\u0652\u0621\u0650 \u0627\u0644\u0652\u0639\u064F\u0644\u0652\u0648\u0650\u064A\u0650\u0651 \u0639\u064E\u0644\u064E\u0649 \u0639\u064E\u0646\u064E\u0627\u0635\u0650\u0631\u064E \u062A\u064E\u0641\u0652\u0633\u0650\u064A\u0631\u0650\u064A\u064E\u0651\u0647\u0652."], "dz": ["\u0634\u0652\u062D\u064E\u0627\u0644\u0652 \u0639\u064F\u0644\u064F\u0648\u0651\u0652 \u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629\u061F", "\u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629 \u0637\u064F\u0648\u0644\u0652\u0647\u064E\u0627 \u062D\u0652\u0648\u064E\u0627\u0644\u0650\u064A \u062E\u064E\u0645\u0652\u0633\u064E\u0629 \u0648\u0652\u0639\u064E\u0634\u0652\u0631\u0650\u064A\u0646\u0652 \u0645\u0650\u064A\u062A\u0652\u0631\u064F\u0648. \u0627\u0644\u062C\u064F\u0632\u0652\u0621\u0652 \u0644\u0650\u0651\u064A \u0628\u0652\u0642\u064E\u0649 \u0647\u064F\u0648\u064E \u0627\u0644\u0645\u064E\u0631\u0652\u062C\u064E\u0639\u0652 \u062A\u064E\u0627\u0639\u0652\u0646\u064E\u0627. \u0648\u064E\u0627\u0644\u0634\u064E\u0651\u0643\u0652\u0644\u0652 \u0644\u0650\u0651\u064A \u064A\u0652\u0628\u064E\u0627\u0646\u0652 \u0641\u064F\u0648\u0642\u0652 \u0641\u0650\u064A\u0647\u0652 \u062A\u064E\u0641\u064E\u0627\u0635\u0650\u064A\u0644\u0652 \u0639\u064E\u0627\u0648\u064E\u062F\u0652\u0646\u064E\u0627\u0647\u064E\u0627 \u0628\u0650\u0627\u0644\u062A\u064E\u0651\u0642\u0652\u0631\u0650\u064A\u0628\u0652."] },
+  { "id": "glaze", "source": "https://www.qantara-med.org/public/show_document.php?do_id=457&lang=en", "en": ["Where did glazed ceramics appear?", "Descriptions and drawings record glazed ceramics in the decorated recesses of the south face of the minaret. Ceramic pieces and their settings help us study the effect of colour on the architecture. Lost tile patterns need to be interpreted."], "fr": ["O\xF9 apparaissait la c\xE9ramique gla\xE7ur\xE9e ?", "Les descriptions et les dessins signalent de la c\xE9ramique gla\xE7ur\xE9e dans les renfoncements d\xE9cor\xE9s de la face sud du minaret. Les fragments renseignent sur la couleur. Les motifs disparus demandent une interpr\xE9tation."], "ar": ["\u0623\u064E\u064A\u0652\u0646\u064E \u0638\u064E\u0647\u064E\u0631\u064E \u0627\u0644\u0652\u062E\u064E\u0632\u064E\u0641\u064F \u0627\u0644\u0652\u0645\u064F\u0632\u064E\u062C\u064E\u0651\u062C\u061F", "\u062A\u064F\u0648\u064E\u062B\u0650\u0651\u0642\u064F \u0627\u0644\u0652\u0623\u064E\u0648\u0652\u0635\u064E\u0627\u0641\u064F \u0648\u064E\u0627\u0644\u0631\u064F\u0651\u0633\u064F\u0648\u0645\u064F \u062E\u064E\u0632\u064E\u0641\u064B\u0627 \u0645\u064F\u0632\u064E\u062C\u064E\u0651\u062C\u064B\u0627 \u0641\u0650\u064A \u0627\u0644\u062A\u064E\u0651\u062C\u064E\u0627\u0648\u0650\u064A\u0641\u0650 \u0627\u0644\u0652\u0645\u064F\u0632\u064E\u062E\u0652\u0631\u064E\u0641\u064E\u0629\u0650 \u0628\u0650\u0627\u0644\u0652\u0648\u064E\u0627\u062C\u0650\u0647\u064E\u0629\u0650 \u0627\u0644\u0652\u062C\u064E\u0646\u064F\u0648\u0628\u0650\u064A\u064E\u0651\u0629\u0650 \u0644\u0650\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0647\u0652. \u0648\u064E\u062A\u064F\u0633\u064E\u0627\u0639\u0650\u062F\u064F \u0627\u0644\u0652\u0642\u0650\u0637\u064E\u0639\u064F \u0639\u064E\u0644\u064E\u0649 \u0641\u064E\u0647\u0652\u0645\u0650 \u062F\u064E\u0648\u0652\u0631\u0650 \u0627\u0644\u0644\u064E\u0651\u0648\u0652\u0646\u0652. \u0623\u064E\u0645\u064E\u0651\u0627 \u0627\u0644\u0652\u0623\u064E\u0646\u0652\u0645\u064E\u0627\u0637\u064F \u0627\u0644\u0652\u0645\u064E\u0641\u0652\u0642\u064F\u0648\u062F\u064E\u0629\u064F \u0641\u064E\u062A\u064E\u062D\u0652\u062A\u064E\u0627\u062C\u064F \u0625\u0650\u0644\u064E\u0649 \u062A\u064E\u0641\u0652\u0633\u0650\u064A\u0631\u0652."], "dz": ["\u0627\u0644\u062E\u0652\u0632\u064E\u0641\u0652 \u0627\u0644\u0645\u0652\u0632\u064E\u0648\u064E\u0651\u0642\u0652", "\u0627\u0644\u0631\u064F\u0651\u0633\u064F\u0648\u0645\u0652 \u0648\u064E\u0627\u0644\u0648\u064E\u0635\u0652\u0641\u0652 \u064A\u0652\u0628\u064E\u064A\u0650\u0651\u0646\u064F\u0648\u0627 \u062E\u0652\u0632\u064E\u0641\u0652 \u0645\u0652\u0632\u064E\u0648\u064E\u0651\u0642\u0652 \u0641\u0650\u064A \u0627\u0644\u062A\u064E\u0651\u062C\u064E\u0627\u0648\u0650\u064A\u0641\u0652 \u062A\u064E\u0627\u0639\u0652 \u0648\u064E\u0627\u062C\u0652\u0647\u064E\u0629 \u0627\u0644\u062C\u0652\u0646\u064F\u0648\u0628\u0652. \u0627\u0644\u0642\u0652\u0637\u064E\u0639\u0652 \u0644\u0650\u0651\u064A \u0628\u0652\u0642\u064E\u0627\u0648\u0652 \u064A\u0652\u0648\u064E\u0631\u064F\u0651\u0648\u0644\u0652\u0646\u064E\u0627 \u0643\u0650\u064A\u0641\u064E\u0627\u0634\u0652 \u062F\u064E\u062E\u064E\u0644\u0652 \u0627\u0644\u0644\u064F\u0651\u0648\u0646\u0652 \u0641\u0650\u064A \u0627\u0644\u0628\u0652\u0646\u064E\u0627. \u0623\u064E\u0634\u0652\u0643\u064E\u0627\u0644\u0652 \u0627\u0644\u0632\u064E\u0651\u0648\u064E\u0627\u0642\u0652 \u0644\u0650\u0651\u064A \u0636\u064E\u0627\u0639\u064F\u0648\u0627 \u0646\u0652\u0642\u064E\u062F\u0652\u0631\u064F\u0648\u0627 \u0646\u0652\u0642\u064E\u0631\u0652\u0628\u064F\u0648\u0647\u064F\u0645\u0652 \u0628\u0650\u0627\u0644\u062A\u064E\u0651\u0641\u0652\u0633\u0650\u064A\u0631\u0652."] },
+  { "id": "zellige", "source": "https://next.archnet.org/sites/16739", "en": ["What does zellige mean here?", "Zellige commonly refers to a decorative surface assembled from glazed pieces. At the Qal\u2019a, the archaeological evidence supports the use of glazed architectural ceramics. The display distinguishes documented placement from reconstructed colours and patterns."], "fr": ["Que signifie le zellige ici ?", "Le zellige d\xE9signe couramment un d\xE9cor assembl\xE9 \xE0 partir de pi\xE8ces gla\xE7ur\xE9es. \xC0 la Qal\u2019a, les vestiges attestent l\u2019usage de c\xE9ramique architecturale. Les emplacements document\xE9s et les motifs restitu\xE9s ont des degr\xE9s de certitude diff\xE9rents."], "ar": ["\u0645\u064E\u0627 \u0627\u0644\u0652\u0645\u064E\u0642\u0652\u0635\u064F\u0648\u062F\u064F \u0628\u0650\u0627\u0644\u0632\u064E\u0651\u0644\u0650\u0651\u064A\u062C\u061F", "\u064A\u064F\u0637\u0652\u0644\u064E\u0642\u064F \u0627\u0644\u0632\u064E\u0651\u0644\u0650\u0651\u064A\u062C\u064F \u0639\u064E\u0627\u062F\u064E\u0629\u064B \u0639\u064E\u0644\u064E\u0649 \u0632\u064E\u062E\u0652\u0631\u064E\u0641\u064E\u0629\u064D \u0645\u064F\u0631\u064E\u0643\u064E\u0651\u0628\u064E\u0629\u064D \u0645\u0650\u0646\u0652 \u0642\u0650\u0637\u064E\u0639\u064D \u062E\u064E\u0632\u064E\u0641\u0650\u064A\u064E\u0651\u0629\u064D \u0645\u064F\u0632\u064E\u062C\u064E\u0651\u062C\u064E\u0647\u0652. \u0648\u064E\u062A\u064F\u062B\u0652\u0628\u0650\u062A\u064F \u0622\u062B\u064E\u0627\u0631\u064F \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u0650 \u0627\u0633\u0652\u062A\u0650\u0639\u0652\u0645\u064E\u0627\u0644\u064E \u0627\u0644\u0652\u062E\u064E\u0632\u064E\u0641\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0639\u0650\u0645\u064E\u0627\u0631\u064E\u0647\u0652. \u0648\u064E\u062A\u064E\u062E\u0652\u062A\u064E\u0644\u0650\u0641\u064F \u062F\u064E\u0631\u064E\u062C\u064E\u0629\u064F \u0627\u0644\u0652\u064A\u064E\u0642\u0650\u064A\u0646\u0650 \u0628\u064E\u064A\u0652\u0646\u064E \u0645\u064E\u0648\u064E\u0627\u0636\u0650\u0639\u0650\u0647\u0650 \u0627\u0644\u0652\u0645\u064F\u0648\u064E\u062B\u064E\u0651\u0642\u064E\u0629\u0650 \u0648\u064E\u0627\u0644\u0631\u064F\u0651\u0633\u064F\u0648\u0645\u0650 \u0627\u0644\u0652\u0645\u064F\u0639\u064E\u0627\u062F\u064E\u0629\u0652."], "dz": ["\u0648\u064E\u0627\u0634\u0652 \u0647\u064F\u0648\u064E \u0627\u0644\u0632\u064E\u0651\u0644\u0650\u0651\u064A\u062C\u0652\u061F", "\u0627\u0644\u0632\u064E\u0651\u0644\u0650\u0651\u064A\u062C\u0652 \u0647\u064F\u0648\u064E \u0632\u064E\u0648\u064E\u0627\u0642\u0652 \u064A\u0652\u0631\u064E\u0643\u0652\u0628\u064F\u0648\u0647\u0652 \u0645\u064E\u0646\u0652 \u0642\u0652\u0637\u064E\u0639\u0652 \u062E\u0652\u0632\u064E\u0641\u0652 \u0645\u0652\u0644\u064E\u0648\u064E\u0651\u0646\u0652. \u0641\u0650\u064A \u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629 \u0644\u0652\u0642\u064E\u0627\u0648\u0652 \u062E\u0652\u0632\u064E\u0641\u0652 \u0643\u064E\u0627\u0646\u0652 \u062F\u064E\u0627\u062E\u064E\u0644\u0652 \u0641\u0650\u064A \u0632\u064E\u0648\u064E\u0627\u0642\u0652 \u0627\u0644\u0628\u0652\u0646\u064E\u0627. \u0643\u064E\u0627\u064A\u064E\u0646\u0652 \u0628\u0652\u0644\u064E\u0627\u064A\u064E\u0635\u0652 \u0646\u064E\u0639\u064E\u0631\u0652\u0641\u064F\u0648\u0647\u064E\u0627 \u0645\u0650\u0646\u064E \u0627\u0644\u0622\u062B\u064E\u0627\u0631\u0652\u060C \u0648\u064E\u0623\u064E\u0634\u0652\u0643\u064E\u0627\u0644\u0652 \u0639\u064E\u0627\u0648\u064E\u062F\u0652\u0646\u064E\u0627\u0647\u064E\u0627 \u0628\u0650\u0627\u0644\u062A\u064E\u0651\u0642\u0652\u0631\u0650\u064A\u0628\u0652."] },
+  { "id": "phases", "source": "https://www.qantara-med.org/public/show_document.php?do_id=457&lang=en", "en": ["Was the mosque built in one phase?", "Qantara dates the first construction to 1007\u20131008. Changes followed in the second half of the eleventh century and again in the second quarter of the twelfth. A single reconstruction has to choose how to represent those phases."], "fr": ["La mosqu\xE9e a-t-elle \xE9t\xE9 construite en une fois ?", "Qantara situe une premi\xE8re construction en mille sept et mille huit. Des modifications suivent dans la seconde moiti\xE9 du onzi\xE8me si\xE8cle, puis au deuxi\xE8me quart du douzi\xE8me. La restitution doit tenir compte de ces phases."], "ar": ["\u0647\u064E\u0644\u0652 \u0628\u064F\u0646\u0650\u064A\u064E \u0627\u0644\u0652\u0645\u064E\u0633\u0652\u062C\u0650\u062F\u064F \u062F\u064F\u0641\u0652\u0639\u064E\u0629\u064B \u0648\u064E\u0627\u062D\u0650\u062F\u064E\u0629\u061F", "\u064A\u064F\u0624\u064E\u0631\u0650\u0651\u062E\u064F \u0645\u064E\u0631\u0652\u062C\u0650\u0639\u064F \u0642\u064E\u0646\u0652\u0637\u064E\u0631\u064E\u0629\u064E \u0627\u0644\u0652\u0628\u0650\u0646\u064E\u0627\u0621\u064E \u0627\u0644\u0652\u0623\u064E\u0648\u064E\u0651\u0644\u064E \u0628\u064E\u064A\u0652\u0646\u064E \u0633\u064E\u0646\u064E\u062A\u064E\u064A\u0652 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u064D \u0648\u064E\u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u064E\u0647\u0652. \u062B\u064F\u0645\u064E\u0651 \u062D\u064E\u062F\u064E\u062B\u064E\u062A\u0652 \u062A\u064E\u0639\u0652\u062F\u0650\u064A\u0644\u064E\u0627\u062A\u064C \u0641\u0650\u064A \u0627\u0644\u0646\u0650\u0651\u0635\u0652\u0641\u0650 \u0627\u0644\u062B\u064E\u0651\u0627\u0646\u0650\u064A \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0642\u064E\u0631\u0652\u0646\u0650 \u0627\u0644\u0652\u062D\u064E\u0627\u062F\u0650\u064A \u0639\u064E\u0634\u064E\u0631\u0652\u060C \u0648\u064E\u0641\u0650\u064A \u0627\u0644\u0631\u064F\u0651\u0628\u0652\u0639\u0650 \u0627\u0644\u062B\u064E\u0651\u0627\u0646\u0650\u064A \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0642\u064E\u0631\u0652\u0646\u0650 \u0627\u0644\u062B\u064E\u0651\u0627\u0646\u0650\u064A \u0639\u064E\u0634\u064E\u0631\u0652."], "dz": ["\u0628\u0652\u0646\u064E\u0627\u0648\u0652\u0647\u0652 \u0641\u0650\u064A \u0645\u064E\u0631\u064E\u0651\u0629 \u0648\u064E\u062D\u0652\u062F\u064E\u0629\u061F", "\u062D\u0652\u0633\u064E\u0628\u0652 \u0645\u064E\u0631\u0652\u062C\u064E\u0639\u0652 \u0642\u064E\u0646\u0652\u0637\u064E\u0631\u064E\u0629\u060C \u0628\u0652\u062F\u064E\u0627\u0648\u0652 \u064A\u064E\u0628\u0652\u0646\u064F\u0648\u0627 \u0627\u0644\u062C\u064E\u0627\u0645\u064E\u0639\u0652 \u0628\u0650\u064A\u0646\u0652 \u0623\u064E\u0644\u0652\u0641\u0652 \u0648\u0652\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u060C \u0648\u0652\u0623\u064E\u0644\u0652\u0641\u0652 \u0648\u0652\u062B\u0652\u0645\u064E\u0646\u0652\u064A\u064E\u0629. \u0628\u064E\u062F\u0652\u0644\u064F\u0648\u0627 \u0641\u0650\u064A\u0647\u0652 \u0641\u0650\u064A \u0627\u0644\u0646\u064E\u0651\u0635\u0651\u0652 \u0627\u0644\u062B\u064E\u0651\u0627\u0646\u0650\u064A \u062A\u064E\u0627\u0639\u0652 \u0627\u0644\u0642\u064E\u0631\u0652\u0646\u0652 \u0627\u0644\u062D\u064E\u0627\u062F\u0650\u064A \u0639\u064E\u0634\u064E\u0631\u0652\u060C \u0648\u064E\u0645\u064E\u0646\u0652 \u0628\u064E\u0639\u0652\u062F\u0652 \u0641\u0650\u064A \u0627\u0644\u0631\u064F\u0651\u0628\u0652\u0639\u0652 \u0627\u0644\u062B\u064E\u0651\u0627\u0646\u0650\u064A \u062A\u064E\u0627\u0639\u0652 \u0627\u0644\u0642\u064E\u0631\u0652\u0646\u0652 \u0627\u0644\u062B\u064E\u0651\u0627\u0646\u0650\u064A \u0639\u064E\u0634\u064E\u0631\u0652."] },
+  { "id": "doors", "source": "https://www.qantara-med.org/public/show_document.php?do_id=457&lang=en", "en": ["What lay beside the mihrab?", "Published descriptions report two doors beside the mihrab. One connected with the room where the pulpit was kept, and the other opened towards the imam\u2019s quarters. The central aisle was wider than the others."], "fr": ["Qu\u2019y avait-il pr\xE8s du mihrab ?", "Les descriptions signalent deux portes de part et d\u2019autre du mihrab. L\u2019une conduisait au local du minbar, l\u2019autre aux appartements de l\u2019imam. La nef centrale \xE9tait plus large que les autres."], "ar": ["\u0645\u064E\u0627\u0630\u064E\u0627 \u0643\u064E\u0627\u0646\u064E \u0628\u0650\u062C\u064E\u0627\u0646\u0650\u0628\u0650 \u0627\u0644\u0652\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u061F", "\u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u0623\u064E\u0648\u0652\u0635\u064E\u0627\u0641\u064F \u0628\u064E\u0627\u0628\u064E\u064A\u0652\u0646\u0650 \u0639\u064E\u0644\u064E\u0649 \u062C\u064E\u0627\u0646\u0650\u0628\u064E\u064A\u0650 \u0627\u0644\u0652\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u0652. \u0643\u064E\u0627\u0646\u064E \u0623\u064E\u062D\u064E\u062F\u064F\u0647\u064F\u0645\u064E\u0627 \u064A\u064F\u0624\u064E\u062F\u0650\u0651\u064A \u0625\u0650\u0644\u064E\u0649 \u0645\u064E\u0643\u064E\u0627\u0646\u0650 \u062D\u0650\u0641\u0652\u0638\u0650 \u0627\u0644\u0652\u0645\u0650\u0646\u0652\u0628\u064E\u0631\u0650\u060C \u0648\u064E\u0627\u0644\u0652\u0622\u062E\u064E\u0631\u064F \u0625\u0650\u0644\u064E\u0649 \u0645\u064E\u0631\u064E\u0627\u0641\u0650\u0642\u0650 \u0627\u0644\u0652\u0625\u0650\u0645\u064E\u0627\u0645\u0652. \u0648\u064E\u0643\u064E\u0627\u0646\u064E\u062A\u0650 \u0627\u0644\u0652\u0628\u064E\u0644\u064E\u0627\u0637\u064E\u0629\u064F \u0627\u0644\u0652\u0648\u064F\u0633\u0652\u0637\u064E\u0649 \u0623\u064E\u0639\u0652\u0631\u064E\u0636\u064E \u0645\u0650\u0646\u0652 \u063A\u064E\u064A\u0652\u0631\u0650\u0647\u064E\u0627."], "dz": ["\u0627\u0644\u0628\u0650\u064A\u0628\u064E\u0627\u0646\u0652 \u062D\u0652\u062F\u064E\u0627 \u0627\u0644\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u0652", "\u0643\u064E\u0627\u0646\u064F\u0648\u0627 \u0632\u064F\u0648\u062C\u0652 \u0628\u0650\u064A\u0628\u064E\u0627\u0646\u0652 \u062D\u0652\u062F\u064E\u0627 \u0627\u0644\u0645\u0650\u062D\u0652\u0631\u064E\u0627\u0628\u0652. \u0648\u064E\u0627\u062D\u064E\u062F\u0652 \u064A\u0652\u062F\u0650\u0651\u064A \u0644\u064E\u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u0627\u0644\u0645\u0650\u0646\u0652\u0628\u064E\u0631\u0652\u060C \u0648\u064E\u0627\u0644\u0622\u062E\u064E\u0631\u0652 \u064A\u0652\u062F\u0650\u0651\u064A \u0644\u064E\u062C\u0650\u064A\u0647\u064E\u0629 \u0627\u0644\u0625\u0650\u0645\u064E\u0627\u0645\u0652. \u0648\u064E\u0627\u0644\u0631\u0652\u0648\u064E\u0627\u0642\u0652 \u0644\u0650\u0651\u064A \u0641\u0650\u064A \u0627\u0644\u0648\u064E\u0633\u0652\u0637\u0652 \u0643\u064E\u0627\u0646\u0652 \u0623\u064E\u0648\u0652\u0633\u064E\u0639\u0652 \u0645\u064E\u0646\u0652 \u0644\u064F\u062E\u0652\u0631\u0650\u064A\u0646\u0652."] },
+  { "id": "preserve", "source": "https://whc.unesco.org/en/list/102/", "en": ["What can you visit today?", "Today the site is an archaeological ruin. The surviving minaret is the most legible part of the mosque above ground. Plans and recorded fragments allow a digital visit to propose how missing spaces may have looked."], "fr": ["Que voit-on aujourd\u2019hui ?", "Le site est aujourd\u2019hui un ensemble de vestiges. Le minaret conserv\xE9 domine les traces de la mosqu\xE9e. Les plans et les fragments document\xE9s permettent d\u2019\xE9voquer les espaces disparus dans la visite num\xE9rique."], "ar": ["\u0645\u064E\u0627\u0630\u064E\u0627 \u0646\u064E\u0632\u064F\u0648\u0631\u064F \u0627\u0644\u0652\u064A\u064E\u0648\u0652\u0645\u061F", "\u0646\u064E\u0632\u064F\u0648\u0631\u064F \u0627\u0644\u0652\u064A\u064E\u0648\u0652\u0645\u064E \u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064B\u0627 \u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064B\u0651\u0627. \u0648\u064E\u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u064F \u0627\u0644\u0652\u0628\u064E\u0627\u0642\u0650\u064A\u064E\u0629\u064F \u0623\u064E\u0628\u0652\u0631\u064E\u0632\u064F \u0645\u064E\u0627 \u064A\u064F\u0631\u064E\u0649 \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u0633\u0652\u062C\u0650\u062F\u0652. \u0648\u064E\u062A\u064F\u0633\u064E\u0627\u0639\u0650\u062F\u064F \u0627\u0644\u0652\u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064E\u0627\u062A\u064F \u0648\u064E\u0627\u0644\u0652\u0642\u0650\u0637\u064E\u0639\u064F \u0627\u0644\u0652\u0645\u064F\u0648\u064E\u062B\u064E\u0651\u0642\u064E\u0629\u064F \u0639\u064E\u0644\u064E\u0649 \u062A\u064E\u0635\u064E\u0648\u064F\u0651\u0631\u0650 \u0627\u0644\u0652\u0641\u064E\u0631\u064E\u0627\u063A\u064E\u0627\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u0641\u0652\u0642\u064F\u0648\u062F\u064E\u0629\u0650 \u0631\u064E\u0642\u0652\u0645\u0650\u064A\u064B\u0651\u0627."], "dz": ["\u0648\u064E\u0627\u0634\u0652 \u0628\u0652\u0642\u064E\u0649 \u0627\u0644\u064A\u064F\u0648\u0645\u0652\u061F", "\u0627\u0644\u064A\u064F\u0648\u0645\u0652 \u0627\u0644\u0642\u064E\u0644\u0652\u0639\u064E\u0629 \u0645\u064E\u0648\u0652\u0642\u064E\u0639\u0652 \u0623\u064E\u062B\u064E\u0631\u0650\u064A. \u0627\u0644\u0645\u0652\u0646\u064E\u0627\u0631\u064E\u0629 \u0647\u0650\u064A\u064E \u0623\u064E\u0643\u0652\u062B\u064E\u0631\u0652 \u062D\u064E\u0627\u062C\u064E\u0629 \u062A\u0652\u0628\u064E\u0627\u0646\u0652 \u0645\u064E\u0646\u0652 \u0627\u0644\u062C\u064E\u0627\u0645\u064E\u0639\u0652. \u0628\u0650\u0627\u0644\u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064E\u0627\u062A\u0652 \u0648\u064E\u0627\u0644\u0642\u0652\u0637\u064E\u0639\u0652 \u0644\u0650\u0651\u064A \u0628\u0652\u0642\u064E\u0627\u0648\u0652\u060C \u0646\u0652\u0642\u064E\u062F\u0652\u0631\u064F\u0648\u0627 \u0646\u0652\u0642\u064E\u0631\u0652\u0628\u064F\u0648\u0644\u0652\u0643\u064F\u0645\u0652 \u0643\u0650\u064A\u0641\u064E\u0627\u0634\u0652 \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0647\u064E\u0627\u0630\u0652 \u0627\u0644\u0628\u0652\u0644\u064E\u0627\u0635\u064E\u0629 \u0645\u064E\u0646\u0652 \u0642\u0652\u0628\u064E\u0644\u0652."] },
+  { "id": "hammad_identity", "source": "https://whc.unesco.org/en/list/102/", "en": ["Who was Hammad ibn Buluggin?", "Hammad ibn Buluggin was a Sanhaja prince and the son of Buluggin ibn Ziri, the founder of Algiers. Acting as a governor in the central Maghrib, he established the Qal'at Bani Hammad around 1007 as his fortified seat and later founded the Hammadid dynasty."], "fr": ["Qui \xE9tait Hammad ibn Buluggin ?", "Hammad ibn Buluggin \xE9tait un prince sanhadjien et le fils de Buluggin ibn Ziri, fondateur d'Alger. Gouverneur dans le Maghreb central, il fonda la Qal'at Bani Hammad vers 1007 comme place forte avant d'\xE9tablir la dynastie hammadide."], "ar": ["\u0645\u064E\u0646\u0652 \u0647\u064F\u0648\u064E \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064F \u0628\u0652\u0646\u064F \u0628\u064F\u0644\u064F\u0643\u0650\u0651\u064A\u0646\u061F", "\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064F \u0628\u0652\u0646\u064F \u0628\u064F\u0644\u064F\u0643\u0650\u0651\u064A\u0646 \u0623\u064E\u0645\u0650\u064A\u0631\u064C \u0635\u064E\u0646\u0652\u0647\u064E\u0627\u062C\u0650\u064A\u064C\u0651 \u0648\u064E\u0627\u0628\u0652\u0646\u064F \u0628\u064F\u0644\u064F\u0643\u0650\u0651\u064A\u0646 \u0628\u0652\u0646\u0650 \u0632\u0650\u064A\u0631\u0650\u064A \u0645\u064F\u0624\u064E\u0633\u0650\u0651\u0633\u0650 \u0627\u0644\u0652\u062C\u064E\u0632\u064E\u0627\u0626\u0650\u0631. \u0639\u064E\u0645\u0650\u0644\u064E \u0648\u064E\u0627\u0644\u0650\u064A\u064B\u0627 \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u063A\u0652\u0631\u0650\u0628\u0650 \u0627\u0644\u0652\u0623\u064E\u0648\u0652\u0633\u064E\u0637\u060C \u0641\u064E\u0623\u064E\u0633\u064E\u0651\u0633\u064E \u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064E \u0628\u064E\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064D \u0646\u064E\u062D\u0652\u0648\u064E \u0639\u064E\u0627\u0645\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u060C \u062B\u064F\u0645\u064E\u0651 \u0623\u064E\u0642\u064E\u0627\u0645\u064E \u0627\u0644\u062F\u064E\u0651\u0648\u0652\u0644\u064E\u0629\u064E \u0627\u0644\u0652\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "sanhaja", "source": "https://sahistory.org.za/sites/default/files/archive-files3/j._d._fage_the_cambridge_history_of_africa_volubook4you.pdf#page=645", "en": ["What does the Sanhaja connection mean?", "Sanhaja refers to the broad Amazigh confederation to which Hammad's ruling family belonged. While it shaped political leadership and military alliances, the city's residents came from diverse towns and backgrounds rather than one single group."], "fr": ["Que signifie l'appartenance aux Sanhadja ?", "Les Sanhadja forment une grande conf\xE9d\xE9ration amazighe dont \xE9tait issue la famille r\xE9gnante de Hammad. Si ce lien structurait le pouvoir et les alliances, les habitants de la cit\xE9 venaient d'origines vari\xE9es et non d'un seul groupe."], "ar": ["\u0645\u064E\u0627 \u0645\u064E\u0639\u0652\u0646\u064E\u0649 \u0627\u0644\u0650\u0627\u0646\u0652\u062A\u0650\u0645\u064E\u0627\u0621\u0650 \u0625\u0650\u0644\u064E\u0649 \u0635\u064E\u0646\u0652\u0647\u064E\u0627\u062C\u064E\u0629\u061F", "\u0635\u064E\u0646\u0652\u0647\u064E\u0627\u062C\u064E\u0629\u064F \u0647\u0650\u064A\u064E \u0627\u0644\u0650\u0627\u062A\u0650\u0651\u062D\u064E\u0627\u062F\u064F \u0627\u0644\u0652\u0623\u064E\u0645\u064E\u0627\u0632\u0650\u064A\u063A\u0650\u064A\u064F\u0651 \u0627\u0644\u0652\u0643\u064E\u0628\u0650\u064A\u0631\u064F \u0627\u0644\u064E\u0651\u0630\u0650\u064A \u0627\u0646\u0652\u062A\u064E\u0645\u064E\u062A\u0652 \u0625\u0650\u0644\u064E\u064A\u0652\u0647\u0650 \u0623\u064F\u0633\u0652\u0631\u064E\u0629\u064F \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064D \u0627\u0644\u0652\u062D\u064E\u0627\u0643\u0650\u0645\u064E\u0629. \u0648\u064E\u0631\u064E\u063A\u0652\u0645\u064E \u062F\u064E\u0648\u0652\u0631\u0650 \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0652\u0642\u064E\u0631\u064E\u0627\u0628\u064E\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0633\u064F\u0651\u0644\u0652\u0637\u064E\u0629\u0650 \u0648\u064E\u0627\u0644\u062A\u064E\u0651\u062D\u064E\u0627\u0644\u064F\u0641\u064E\u0627\u062A\u060C \u0641\u064E\u0625\u0650\u0646\u064E\u0651 \u0633\u064F\u0643\u064E\u0651\u0627\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u0650 \u062C\u064E\u0627\u0624\u064F\u0648\u0627 \u0645\u0650\u0646\u0652 \u062C\u0650\u0647\u064E\u0627\u062A\u064D \u0645\u064F\u062A\u064E\u0646\u064E\u0648\u0650\u0651\u0639\u064E\u0629."] },
+  { "id": "zirid_relation", "source": "https://sahistory.org.za/sites/default/files/archive-files3/j._d._fage_the_cambridge_history_of_africa_volubook4you.pdf#page=645", "en": ["How were the Hammadids related to the Zirids?", "The Hammadids were a western branch of the Zirid dynasty, which governed Ifriqiya and the central Maghrib from the tenth century. Hammad originally served his Zirid cousins before establishing an independent emirate centered on the Qal'a."], "fr": ["Quel lien unissait les Hammadides aux Zirides ?", "Les Hammadides formaient une branche occidentale des Zirides, qui gouvernaient l'Ifriqiya et le Maghreb central depuis le Xe si\xE8cle. Hammad servit d'abord ses cousins zirides avant de fonder un \xE9mirat ind\xE9pendant autour de la Qal'a."], "ar": ["\u0645\u064E\u0627 \u0635\u0650\u0644\u064E\u0629\u064F \u0627\u0644\u0652\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0650\u064A\u0650\u0651\u064A\u0646\u064E \u0628\u0650\u0627\u0644\u0632\u0650\u0651\u064A\u0631\u0650\u064A\u0650\u0651\u064A\u0646\u061F", "\u0643\u064E\u0627\u0646\u064E \u0627\u0644\u0652\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0650\u064A\u064F\u0651\u0648\u0646\u064E \u0641\u064E\u0631\u0652\u0639\u064B\u0627 \u063A\u064E\u0631\u0652\u0628\u0650\u064A\u064B\u0651\u0627 \u0645\u0650\u0646\u064E \u0627\u0644\u0633\u064F\u0651\u0644\u064E\u0627\u0644\u064E\u0629\u0650 \u0627\u0644\u0632\u0650\u0651\u064A\u0631\u0650\u064A\u064E\u0651\u0629\u0650 \u0627\u0644\u064E\u0651\u062A\u0650\u064A \u062D\u064E\u0643\u064E\u0645\u064E\u062A\u0652 \u0625\u0650\u0641\u0652\u0631\u0650\u064A\u0642\u0650\u064A\u064E\u0651\u0629\u064E \u0648\u064E\u0627\u0644\u0652\u0645\u064E\u063A\u0652\u0631\u0650\u0628\u064E \u0627\u0644\u0652\u0623\u064E\u0648\u0652\u0633\u064E\u0637\u064E \u0645\u064F\u0646\u0652\u0630\u064F \u0627\u0644\u0652\u0642\u064E\u0631\u0652\u0646\u0650 \u0627\u0644\u0652\u0639\u064E\u0627\u0634\u0650\u0631. \u062E\u064E\u062F\u064E\u0645\u064E \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064C \u0623\u064E\u0628\u0652\u0646\u064E\u0627\u0621\u064E \u0639\u064F\u0645\u064F\u0648\u0645\u064E\u062A\u0650\u0647\u0650 \u0627\u0644\u0632\u0650\u0651\u064A\u0631\u0650\u064A\u0650\u0651\u064A\u0646\u064E \u0623\u064E\u0648\u064E\u0651\u0644\u064B\u0627\u060C \u062B\u064F\u0645\u064E\u0651 \u0623\u064E\u0633\u064E\u0651\u0633\u064E \u0625\u0650\u0645\u064E\u0627\u0631\u064E\u0629\u064B \u0645\u064F\u0633\u0652\u062A\u064E\u0642\u0650\u0644\u064E\u0651\u0629\u064B \u0639\u064E\u0627\u0635\u0650\u0645\u064E\u062A\u064F\u0647\u064E\u0627 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629."] },
+  { "id": "achir", "source": "https://sahistory.org.za/sites/default/files/archive-files3/j._d._fage_the_cambridge_history_of_africa_volubook4you.pdf#page=645", "en": ["What role did Achir play before the Qal'a?", "Before building the Qal'a, the Zirid family held Achir in the Titteri mountains as their earlier power base. Hammad governed there for years before shifting his center eastward to the Hodna range to secure a new strategic stronghold."], "fr": ["Quel r\xF4le joua Achir avant la Qal'a ?", "Avant la construction de la Qal'a, les Zirides avaient pour base Achir, dans les monts du Titteri. Hammad y gouverna plusieurs ann\xE9es avant de d\xE9placer son centre vers l'est, dans le Hodna, pour \xE9tablir une nouvelle place forte."], "ar": ["\u0645\u064E\u0627 \u062F\u064E\u0648\u0652\u0631\u064F \u0623\u064E\u0634\u0650\u064A\u0631\u064E \u0642\u064E\u0628\u0652\u0644\u064E \u0628\u0650\u0646\u064E\u0627\u0621\u0650 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u0642\u064E\u0628\u0652\u0644\u064E \u062A\u064E\u0623\u0652\u0633\u0650\u064A\u0633\u0650 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u060C \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u064F \u0623\u064E\u0634\u0650\u064A\u0631\u064E \u0641\u0650\u064A \u062C\u0650\u0628\u064E\u0627\u0644\u0650 \u0627\u0644\u062A\u0650\u0651\u064A\u0637\u064E\u0631\u0650\u064A \u0642\u064E\u0627\u0639\u0650\u062F\u064E\u0629\u064E \u0627\u0644\u0652\u062D\u064F\u0643\u0652\u0645\u0650 \u0627\u0644\u0632\u0650\u0651\u064A\u0631\u0650\u064A\u0650\u0651 \u0627\u0644\u0652\u0623\u064F\u0648\u0644\u064E\u0649. \u062D\u064E\u0643\u064E\u0645\u064E \u0641\u0650\u064A\u0647\u064E\u0627 \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064C \u0633\u064E\u0646\u064E\u0648\u064E\u0627\u062A\u064D \u0642\u064E\u0628\u0652\u0644\u064E \u0623\u064E\u0646\u0652 \u064A\u064E\u0646\u0652\u062A\u064E\u0642\u0650\u0644\u064E \u0634\u064E\u0631\u0652\u0642\u064B\u0627 \u0625\u0650\u0644\u064E\u0649 \u062C\u0650\u0628\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u062D\u064F\u0636\u0652\u0646\u064E\u0629\u0650 \u0644\u0650\u064A\u064F\u0642\u0650\u064A\u0645\u064E \u0645\u064E\u0639\u0652\u0642\u0650\u0644\u064B\u0627 \u062C\u064E\u062F\u0650\u064A\u062F\u064B\u0627."] },
+  { "id": "foundation_date", "source": "https://whc.unesco.org/en/list/102/", "en": ["When was Qal'at Bani Hammad founded?", "Historical sources conventionally date the foundation to 1007, corresponding to 398 AH, around 1007\u20131008. Hammad chose the site while still governing for the Zirids, turning the mountain spur into a fortified capital."], "fr": ["Quand la Qal'at Bani Hammad a-t-elle \xE9t\xE9 fond\xE9e ?", "Les sources historiques situent la fondation en 1007, soit 398 de l'H\xE9gire, autour de 1007\u20131008. Hammad choisit ce site alors qu'il gouvernait encore pour les Zirides, transformant l'\xE9peron rocheux en capitale fortifi\xE9e."], "ar": ["\u0645\u064E\u062A\u064E\u0649 \u0623\u064F\u0633\u0650\u0651\u0633\u064E\u062A\u0652 \u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064F \u0628\u064E\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u061F", "\u062A\u064F\u0624\u064E\u0631\u0650\u0651\u062E\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651\u0629\u064F \u062A\u064E\u0623\u0652\u0633\u0650\u064A\u0633\u064E\u0647\u064E\u0627 \u0639\u064E\u0627\u062F\u064E\u0629\u064B \u0628\u0650\u0639\u064E\u0627\u0645\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u060C \u0627\u0644\u0652\u0645\u064F\u0648\u064E\u0627\u0641\u0650\u0642\u0650 \u0644\u0650\u0633\u064E\u0646\u064E\u0629\u0650 \u062B\u064E\u0644\u064E\u0627\u062B\u0650\u0645\u0650\u0627\u0626\u064E\u0629\u064D \u0648\u064E\u062B\u064E\u0645\u064E\u0627\u0646\u064D \u0648\u064E\u062A\u0650\u0633\u0652\u0639\u0650\u064A\u0646\u064E \u0644\u0650\u0644\u0652\u0647\u0650\u062C\u0652\u0631\u064E\u0629\u0650\u060C \u062D\u064E\u0648\u064E\u0627\u0644\u064E\u064A\u0652 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u064D \u0625\u0650\u0644\u064E\u0649 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u064E\u0629. \u0627\u062E\u0652\u062A\u064E\u0627\u0631\u064E \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064C \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064E \u0648\u064E\u0647\u064F\u0648\u064E \u0648\u064E\u0627\u0644\u064D \u0644\u0650\u0644\u0632\u0650\u0651\u064A\u0631\u0650\u064A\u0650\u0651\u064A\u0646\u064E \u0641\u064E\u062D\u064E\u0648\u064E\u0651\u0644\u064E\u0647\u064F \u0625\u0650\u0644\u064E\u0649 \u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0629\u064D \u062D\u064E\u0635\u0650\u064A\u0646\u064E\u0629."] },
+  { "id": "why_fortress", "source": "https://whc.unesco.org/en/list/102/", "en": ["Why was this mountain site chosen?", "Set at about 1,000 meters above sea level in the Maadid mountains, the slope is guarded by steep ravines and cliffs. This natural defense gave the city command over key inland routes across the Hodna region."], "fr": ["Pourquoi avoir choisi ce site montagneux ?", "Situ\xE9e vers 1 000 m\xE8tres d'altitude dans les monts du Ma\xE2did, la pente est prot\xE9g\xE9e par des ravins et des falaises escarp\xE9es. Cette d\xE9fense naturelle permettait de surveiller d'importantes routes int\xE9rieures \xE0 travers la r\xE9gion du Hodna."], "ar": ["\u0644\u0650\u0645\u064E\u0627\u0630\u064E\u0627 \u0627\u062E\u0652\u062A\u0650\u064A\u0631\u064E \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064F \u0627\u0644\u0652\u062C\u064E\u0628\u064E\u0644\u0650\u064A\u0651\u061F", "\u064A\u064E\u0642\u064E\u0639\u064F \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064F \u0639\u064E\u0644\u064E\u0649 \u0627\u0631\u0652\u062A\u0650\u0641\u064E\u0627\u0639\u0650 \u0646\u064E\u062D\u0652\u0648\u0650 \u0623\u064E\u0644\u0652\u0641\u0650 \u0645\u0650\u062A\u0652\u0631\u064D \u0641\u0650\u064A \u062C\u0650\u0628\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u0645\u064E\u0639\u064E\u0627\u0636\u0650\u064A\u062F\u060C \u062A\u064E\u062D\u0652\u0645\u0650\u064A\u0647\u0650 \u0627\u0644\u0652\u0623\u064E\u0648\u0652\u062F\u0650\u064A\u064E\u0629\u064F \u0627\u0644\u0633\u064E\u0651\u062D\u0650\u064A\u0642\u064E\u0629\u064F \u0648\u064E\u0627\u0644\u0652\u062C\u064F\u0631\u064F\u0648\u0641\u064F \u0627\u0644\u0635\u064E\u0651\u062E\u0652\u0631\u0650\u064A\u064E\u0651\u0629. \u0648\u064E\u0642\u064E\u062F\u0652 \u0623\u064E\u062A\u064E\u0627\u062D\u064E\u062A\u0652 \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0652\u062D\u064E\u0635\u064E\u0627\u0646\u064E\u0629\u064F \u0627\u0644\u0637\u064E\u0651\u0628\u0650\u064A\u0639\u0650\u064A\u064E\u0651\u0629\u064F \u0627\u0644\u0652\u0625\u0650\u0634\u0652\u0631\u064E\u0627\u0641\u064E \u0639\u064E\u0644\u064E\u0649 \u0645\u064E\u0633\u064E\u0627\u0644\u0650\u0643\u064E \u062F\u064E\u0627\u062E\u0650\u0644\u0650\u064A\u064E\u0651\u0629\u064D \u0631\u064E\u0626\u0650\u064A\u0633\u0650\u064A\u064E\u0651\u0629\u064D \u0641\u0650\u064A \u0645\u0650\u0646\u0652\u0637\u064E\u0642\u064E\u0629\u0650 \u0627\u0644\u0652\u062D\u064F\u0636\u0652\u0646\u064E\u0629."] },
+  { "id": "settled_people", "source": "https://sahistory.org.za/sites/default/files/archive-files3/j._d._fage_the_cambridge_history_of_africa_volubook4you.pdf#page=645", "en": ["Who first settled inside the new city?", "Medieval chronicles report that Hammad relocated populations from M'Sila, Souq Hamza, and Jarawa groups to populate the new capital. These accounts show how the city grew from diverse regional communities rather than a single origin."], "fr": ["Qui a peupl\xE9 la ville \xE0 ses d\xE9buts ?", "Les chroniques m\xE9di\xE9vales rapportent que Hammad d\xE9pla\xE7a des habitants de M'Sila, de Souq Hamza et des groupes Jarawa pour peupler la capitale. Ces r\xE9cits montrent une population issue de communaut\xE9s r\xE9gionales vari\xE9es."], "ar": ["\u0645\u064E\u0646\u0652 \u0633\u064E\u0643\u064E\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u064E \u0641\u0650\u064A \u0628\u0650\u062F\u064E\u0627\u064A\u064E\u0627\u062A\u0650\u0647\u064E\u0627\u061F", "\u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651\u0629\u064F \u0623\u064E\u0646\u064E\u0651 \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064B\u0627 \u0646\u064E\u0642\u064E\u0644\u064E \u0623\u064F\u0633\u064E\u0631\u064B\u0627 \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u0633\u0650\u064A\u0644\u064E\u0629\u0650 \u0648\u064E\u0633\u064F\u0648\u0642\u0650 \u062D\u064E\u0645\u0652\u0632\u064E\u0629\u064E \u0648\u064E\u062C\u064E\u0631\u064E\u0627\u0648\u064E\u0629\u064E \u0644\u0650\u062A\u064E\u0639\u0652\u0645\u0650\u064A\u0631\u0650 \u0627\u0644\u0652\u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0629\u0650 \u0627\u0644\u0652\u062C\u064E\u062F\u0650\u064A\u062F\u064E\u0629. \u0648\u064E\u062A\u064F\u0628\u064E\u064A\u0650\u0651\u0646\u064F \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0631\u0650\u0651\u0648\u064E\u0627\u064A\u064E\u0627\u062A\u064F \u0623\u064E\u0646\u064E\u0651 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u064E \u062A\u064E\u0634\u064E\u0643\u064E\u0651\u0644\u064E\u062A\u0652 \u0645\u0650\u0646\u0652 \u062C\u064E\u0645\u064E\u0627\u0639\u064E\u0627\u062A\u064D \u0645\u064E\u062D\u064E\u0644\u0650\u0651\u064A\u064E\u0651\u0629\u064D \u0645\u064F\u062A\u064E\u0646\u064E\u0648\u0650\u0651\u0639\u064E\u0629\u064D \u0644\u064E\u0627 \u0645\u0650\u0646\u0652 \u0623\u064E\u0635\u0652\u0644\u064D \u0648\u064E\u0627\u062D\u0650\u062F."] },
+  { "id": "capital_vs_fort", "source": "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Bdz%3BMon01%3B4%3Ben", "en": ["Was the Qal'a only a military fort?", "Although named a fortress, archaeological remains show it was a full royal capital. Within its ramparts stood a congregational mosque, lavish palaces, residential quarters, gardens, and bustling commercial markets."], "fr": ["La Qal'a n'\xE9tait-elle qu'une forteresse militaire ?", "Bien que son nom signifie forteresse, les vestiges arch\xE9ologiques r\xE9v\xE8lent une v\xE9ritable capitale royale. Ses remparts abritaient une grande mosqu\xE9e, des palais, des quartiers d'habitation, des jardins et des march\xE9s actifs."], "ar": ["\u0647\u064E\u0644\u0652 \u0643\u064E\u0627\u0646\u064E\u062A\u0650 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064F \u0645\u064F\u062C\u064E\u0631\u064E\u0651\u062F\u064E \u062D\u0650\u0635\u0652\u0646\u064D \u0639\u064E\u0633\u0652\u0643\u064E\u0631\u0650\u064A\u0651\u061F", "\u0631\u064E\u063A\u0652\u0645\u064E \u062A\u064E\u0633\u0652\u0645\u0650\u064A\u064E\u062A\u0650\u0647\u064E\u0627 \u0628\u0650\u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u060C \u062A\u064F\u062B\u0652\u0628\u0650\u062A\u064F \u0627\u0644\u0652\u0622\u062B\u064E\u0627\u0631\u064F \u0623\u064E\u0646\u064E\u0651\u0647\u064E\u0627 \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0629\u064B \u0645\u064E\u0644\u064E\u0643\u0650\u064A\u064E\u0651\u0629\u064B \u0645\u064F\u062A\u064E\u0643\u064E\u0627\u0645\u0650\u0644\u064E\u0629. \u0641\u064E\u0642\u064E\u062F\u0652 \u0636\u064E\u0645\u064E\u0651\u062A\u0652 \u062F\u064E\u0627\u062E\u0650\u0644\u064E \u0623\u064E\u0633\u0652\u0648\u064E\u0627\u0631\u0650\u0647\u064E\u0627 \u062C\u064E\u0627\u0645\u0650\u0639\u064B\u0627 \u0643\u064E\u0628\u0650\u064A\u0631\u064B\u0627 \u0648\u064E\u0642\u064F\u0635\u064F\u0648\u0631\u064B\u0627 \u0641\u064E\u062E\u0652\u0645\u064E\u0629\u064B \u0648\u064E\u0623\u064E\u062D\u0652\u064A\u064E\u0627\u0621\u064B \u0633\u064E\u0643\u064E\u0646\u0650\u064A\u064E\u0651\u0629\u064B \u0648\u064E\u0623\u064E\u0633\u0652\u0648\u064E\u0627\u0642\u064B\u0627 \u062A\u0650\u062C\u064E\u0627\u0631\u0650\u064A\u064E\u0651\u0629\u064B \u0646\u064E\u0634\u0650\u0637\u064E\u0629."] },
+  { "id": "break_zirids", "source": "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Bdz%3BMon01%3B4%3Ben", "en": ["When did Hammad break with the Zirids?", "While the city's construction began around 1007, Hammad's open political break with the Zirids occurred later, around 1015. Shifting his religious and political allegiance to the Abbasid caliphate in Baghdad sparked a major dynastic war."], "fr": ["Quand Hammad a-t-il rompu avec les Zirides ?", "Si la ville fut fond\xE9e vers 1007, la rupture politique ouverte avec les Zirides eut lieu plus tard, vers 1015. En ralliant le califat abbasside de Bagdad, Hammad d\xE9clencha un conflit majeur entre les deux branches."], "ar": ["\u0645\u064E\u062A\u064E\u0649 \u0627\u0646\u0652\u0641\u064E\u0635\u064E\u0644\u064E \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064C \u0639\u064E\u0646\u0650 \u0627\u0644\u0632\u0650\u0651\u064A\u0631\u0650\u064A\u0650\u0651\u064A\u0646\u061F", "\u0628\u064E\u062F\u064E\u0623\u064E \u0628\u0650\u0646\u064E\u0627\u0621\u064F \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u0650 \u0646\u064E\u062D\u0652\u0648\u064E \u0639\u064E\u0627\u0645\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u060C \u0623\u064E\u0645\u064E\u0651\u0627 \u0627\u0644\u0652\u0642\u064E\u0637\u0650\u064A\u0639\u064E\u0629\u064F \u0627\u0644\u0633\u0650\u0651\u064A\u064E\u0627\u0633\u0650\u064A\u064E\u0651\u0629\u064F \u0645\u064E\u0639\u064E \u0627\u0644\u0632\u0650\u0651\u064A\u0631\u0650\u064A\u0650\u0651\u064A\u0646\u064E \u0641\u064E\u0648\u064E\u0642\u064E\u0639\u064E\u062A\u0652 \u0644\u064E\u0627\u062D\u0650\u0642\u064B\u0627 \u0646\u064E\u062D\u0652\u0648\u064E \u0639\u064E\u0627\u0645\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u064E\u0629\u064E \u0639\u064E\u0634\u064E\u0631. \u0648\u064E\u0623\u064E\u062F\u064E\u0651\u0649 \u0625\u0650\u0639\u0652\u0644\u064E\u0627\u0646\u064F \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064D \u0627\u0644\u0652\u0648\u064E\u0644\u064E\u0627\u0621\u064E \u0644\u0650\u0644\u0652\u062E\u0650\u0644\u064E\u0627\u0641\u064E\u0629\u0650 \u0627\u0644\u0652\u0639\u064E\u0628\u064E\u0651\u0627\u0633\u0650\u064A\u064E\u0651\u0629\u0650 \u0625\u0650\u0644\u064E\u0649 \u062D\u064E\u0631\u0652\u0628\u064D \u0628\u064E\u064A\u0652\u0646\u064E \u0627\u0644\u0652\u0641\u064E\u0631\u0652\u0639\u064E\u064A\u0652\u0646."] },
+  { "id": "zirid_peace", "source": "https://sahistory.org.za/sites/default/files/archive-files3/j._d._fage_the_cambridge_history_of_africa_volubook4you.pdf#page=645", "en": ["How did the conflict with the Zirids end?", "After fierce fighting, Hammad negotiated a peace settlement around 1017\u20131018 with the Zirid ruler al-Mu'izz ibn Badis. The truce effectively recognized Hammadid autonomy in the central Maghrib."], "fr": ["Comment le conflit avec les Zirides s'est-il termin\xE9 ?", "Apr\xE8s de durs combats, Hammad n\xE9gocia une paix vers 1017\u20131018 avec le souverain ziride al-Mu'izz ibn Badis. Cet accord reconnut dans les faits l'autonomie des Hammadides au Maghreb central."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0627\u0646\u0652\u062A\u064E\u0647\u064E\u0649 \u0627\u0644\u0635\u0650\u0651\u0631\u064E\u0627\u0639\u064F \u0645\u064E\u0639\u064E \u0627\u0644\u0632\u0650\u0651\u064A\u0631\u0650\u064A\u0650\u0651\u064A\u0646\u061F", "\u0628\u064E\u0639\u0652\u062F\u064E \u0645\u064E\u0639\u064E\u0627\u0631\u0650\u0643\u064E \u0639\u064E\u0646\u0650\u064A\u0641\u064E\u0629\u060C \u062A\u064E\u0648\u064E\u0635\u064E\u0651\u0644\u064E \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064C \u0625\u0650\u0644\u064E\u0649 \u0635\u064F\u0644\u0652\u062D\u064D \u0646\u064E\u062D\u0652\u0648\u064E \u0639\u064E\u0627\u0645\u064E\u064A\u0652 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u064E \u0639\u064E\u0634\u064E\u0631\u064E \u0648\u064E\u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u064E\u0629\u064E \u0639\u064E\u0634\u064E\u0631\u064E \u0645\u064E\u0639\u064E \u0627\u0644\u0652\u0623\u064E\u0645\u0650\u064A\u0631\u0650 \u0627\u0644\u0632\u0650\u0651\u064A\u0631\u0650\u064A\u0650\u0651 \u0627\u0644\u0652\u0645\u064F\u0639\u0650\u0632\u0650\u0651 \u0628\u0652\u0646\u0650 \u0628\u064E\u0627\u062F\u0650\u064A\u0633. \u0648\u064E\u0623\u064E\u0642\u064E\u0631\u064E\u0651 \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0650\u0627\u062A\u0650\u0651\u0641\u064E\u0627\u0642\u064F \u0628\u0650\u0627\u0633\u0652\u062A\u0650\u0642\u0652\u0644\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0650\u064A\u0650\u0651\u064A\u0646\u064E \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u063A\u0652\u0631\u0650\u0628\u0650 \u0627\u0644\u0652\u0623\u064E\u0648\u0652\u0633\u064E\u0637."] },
+  { "id": "nasir", "source": "https://ghayb.com/wp-content/uploads/2021/03/The_New_Cambridge_History_Of_Islam_Volum-2.pdf#page=110", "en": ["Who was al-Nasir ibn Alannas?", "Ruling from 1062 to 1088, al-Nasir presided over a major phase of Hammadid prosperity and monumental expansion. While the Qal'a flourished with grand palace complexes whose ruins survive today, the original construction of Dar al-Bahr or Qasr al-Manar is not attributed to him with certainty."], "fr": ["Qui \xE9tait al-Nasir ibn Alannas ?", "R\xE9gnant de 1062 \xE0 1088, al-Nasir pr\xE9sida une p\xE9riode de grande prosp\xE9rit\xE9 et d'expansion monumentale hammadide. Si la Qal'a s'orna de vastes palais dont les ruines subsistent, la construction initiale de Dar al-Bahr ou de Qasr al-Manar ne lui est pas attribu\xE9e avec certitude."], "ar": ["\u0645\u064E\u0646\u0652 \u0647\u064F\u0648\u064E \u0627\u0644\u0646\u064E\u0651\u0627\u0635\u0650\u0631\u064F \u0628\u0652\u0646\u064F \u0639\u064E\u0644\u064E\u0646\u064E\u0651\u0627\u0633\u061F", "\u062D\u064E\u0643\u064E\u0645\u064E \u0627\u0644\u0646\u064E\u0651\u0627\u0635\u0650\u0631\u064F \u0645\u0650\u0646\u0652 \u0639\u064E\u0627\u0645\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0627\u062B\u0652\u0646\u064E\u064A\u0652\u0646\u0650 \u0648\u064E\u0633\u0650\u062A\u0650\u0651\u064A\u0646\u064E \u0625\u0650\u0644\u064E\u0649 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u064E\u0629\u064D \u0648\u064E\u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u0646\u064E\u060C \u0648\u064E\u0634\u064E\u0647\u0650\u062F\u064E \u0639\u064E\u0647\u0652\u062F\u064F\u0647\u064F \u0627\u0632\u0652\u062F\u0650\u0647\u064E\u0627\u0631\u064B\u0627 \u0648\u064E\u062A\u064E\u0648\u064E\u0633\u064F\u0651\u0639\u064B\u0627 \u0639\u064F\u0645\u0652\u0631\u064E\u0627\u0646\u0650\u064A\u064B\u0651\u0627 \u0643\u064E\u0628\u0650\u064A\u0631\u064B\u0627. \u0648\u064E\u0631\u064E\u063A\u0652\u0645\u064E \u0628\u064E\u0642\u064E\u0627\u0621\u0650 \u0623\u064E\u0637\u0652\u0644\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u0642\u064F\u0635\u064F\u0648\u0631\u0650 \u0627\u0644\u0652\u0641\u064E\u062E\u0652\u0645\u064E\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u0650\u060C \u0644\u064E\u0627 \u064A\u064F\u0646\u0652\u0633\u064E\u0628\u064F \u0625\u0650\u0644\u064E\u064A\u0652\u0647\u0650 \u0628\u0650\u0627\u0644\u0652\u064A\u064E\u0642\u0650\u064A\u0646\u0650 \u0627\u0644\u062A\u064E\u0651\u0623\u0652\u0633\u0650\u064A\u0633\u064F \u0627\u0644\u0652\u0623\u064E\u0635\u0652\u0644\u0650\u064A\u064F\u0651 \u0644\u0650\u062F\u064E\u0627\u0631\u0650 \u0627\u0644\u0652\u0628\u064E\u062D\u0652\u0631\u0650 \u0623\u064E\u0648\u0652 \u0642\u064E\u0635\u0652\u0631\u0650 \u0627\u0644\u0652\u0645\u064E\u0646\u064E\u0627\u0631."] },
+  { "id": "mansur", "source": "https://ghayb.com/wp-content/uploads/2021/03/The_New_Cambridge_History_Of_Islam_Volum-2.pdf#page=110", "en": ["Why did al-Mansur move the capital?", "Al-Mansur ibn al-Nasir officially transferred the Hammadid seat of government from the Qal'a to coastal B\xE9ja\xEFa around 1090. Inland pressures and the maritime trade opportunities of the Mediterranean port motivated the move, though the coast itself offered no guaranteed security."], "fr": ["Pourquoi al-Mansur a-t-il d\xE9plac\xE9 la capitale ?", "Al-Mansur ibn al-Nasir transf\xE9ra officiellement le si\xE8ge du pouvoir hammadide de la Qal'a vers B\xE9ja\xEFa vers 1090. Les pressions dans l'int\xE9rieur des terres et les perspectives du commerce maritime motiv\xE8rent ce choix, sans garantir une s\xE9curit\xE9 absolue depuis la mer."], "ar": ["\u0644\u0650\u0645\u064E\u0627\u0630\u064E\u0627 \u0646\u064E\u0642\u064E\u0644\u064E \u0627\u0644\u0652\u0645\u064E\u0646\u0652\u0635\u064F\u0648\u0631\u064F \u0627\u0644\u0652\u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0629\u061F", "\u0646\u064E\u0642\u064E\u0644\u064E \u0627\u0644\u0652\u0645\u064E\u0646\u0652\u0635\u064F\u0648\u0631\u064F \u0628\u0652\u0646\u064F \u0627\u0644\u0646\u064E\u0651\u0627\u0635\u0650\u0631\u0650 \u0645\u064E\u0642\u064E\u0631\u064E\u0651 \u0627\u0644\u0652\u062D\u064F\u0643\u0652\u0645\u0650 \u0627\u0644\u0652\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0650\u064A\u0650\u0651 \u0631\u064E\u0633\u0652\u0645\u0650\u064A\u064B\u0651\u0627 \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u0650 \u0625\u0650\u0644\u064E\u0649 \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629\u064E \u0646\u064E\u062D\u0652\u0648\u064E \u0639\u064E\u0627\u0645\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062A\u0650\u0633\u0652\u0639\u0650\u064A\u0646. \u0648\u064E\u062F\u064E\u0641\u064E\u0639\u064E\u062A\u0652 \u0625\u0650\u0644\u064E\u0649 \u0630\u064E\u0644\u0650\u0643\u064E \u0627\u0644\u0636\u064F\u0651\u063A\u064F\u0648\u0637\u064F \u0627\u0644\u062F\u064E\u0651\u0627\u062E\u0650\u0644\u0650\u064A\u064E\u0651\u0629\u064F \u0648\u064E\u0641\u064F\u0631\u064E\u0635\u064F \u0627\u0644\u062A\u0650\u0651\u062C\u064E\u0627\u0631\u064E\u0629\u0650 \u0627\u0644\u0652\u0628\u064E\u062D\u0652\u0631\u0650\u064A\u064E\u0651\u0629\u060C \u0631\u064E\u063A\u0652\u0645\u064E \u0623\u064E\u0646\u064E\u0651 \u0627\u0644\u0633\u064E\u0651\u0627\u062D\u0650\u0644\u064E \u0644\u064E\u0645\u0652 \u064A\u064E\u0643\u064F\u0646\u0652 \u064A\u064E\u0636\u0652\u0645\u064E\u0646\u064F \u0623\u064E\u0645\u064E\u0627\u0646\u064B\u0627 \u0645\u064F\u0637\u0652\u0644\u064E\u0642\u064B\u0627 \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0628\u064E\u062D\u0652\u0631."] },
+  { "id": "nasiriya", "source": "https://www.univ-bejaia.dz/staff/photo/pubs/444-438-Aissani_Amara_Qalaa_Beni_Hammad_EB_2015.pdf#page=4", "en": ["When did B\xE9ja\xEFa first become a Hammadid residence?", "Long before the official capital transfer in 1090, al-Nasir developed and fortified an imperial seat at the preexisting settlement of B\xE9ja\xEFa\u2014named al-Nasiriya\u2014around 1067. He installed court residences there while the Qal'a still served as the main capital."], "fr": ["Quand B\xE9ja\xEFa est-elle devenue une r\xE9sidence hammadide ?", "Bien avant le transfert officiel de 1090, al-Nasir am\xE9nagea et fortifia un si\xE8ge princier sur le site d\xE9j\xE0 existant de B\xE9ja\xEFa \u2014 nomm\xE9 al-Nasiriya \u2014 vers 1067. Il y installa des r\xE9sidences de cour alors que la Qal'a restait encore la capitale."], "ar": ["\u0645\u064E\u062A\u064E\u0649 \u0623\u064E\u0635\u0652\u0628\u064E\u062D\u064E\u062A\u0652 \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629\u064F \u0645\u064E\u0642\u064E\u0631\u064B\u0651\u0627 \u0644\u0650\u0644\u0652\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0650\u064A\u0650\u0651\u064A\u0646\u061F", "\u0642\u064E\u0628\u0652\u0644\u064E \u0646\u064E\u0642\u0652\u0644\u0650 \u0627\u0644\u0652\u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0629\u0650 \u0631\u064E\u0633\u0652\u0645\u0650\u064A\u064B\u0651\u0627 \u0639\u064E\u0627\u0645\u064E \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062A\u0650\u0633\u0652\u0639\u0650\u064A\u0646\u060C \u0623\u064E\u0642\u064E\u0627\u0645\u064E \u0627\u0644\u0646\u064E\u0651\u0627\u0635\u0650\u0631\u064F \u0645\u064E\u0642\u064E\u0631\u064B\u0651\u0627 \u0623\u064E\u0645\u0650\u064A\u0631\u0650\u064A\u064B\u0651\u0627 \u0645\u064F\u062D\u064E\u0635\u064E\u0651\u0646\u064B\u0627 \u0641\u0650\u064A \u0645\u064E\u0648\u0652\u0642\u0650\u0639\u0650 \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629\u064E \u0627\u0644\u0652\u0642\u064E\u0627\u0626\u0650\u0645\u0650 \u2014 \u0648\u064E\u0633\u064E\u0645\u064E\u0651\u0627\u0647\u064F \u0627\u0644\u0646\u064E\u0651\u0627\u0635\u0650\u0631\u0650\u064A\u064E\u0651\u0629\u064E \u2014 \u0646\u064E\u062D\u0652\u0648\u064E \u0639\u064E\u0627\u0645\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u064D \u0648\u064E\u0633\u0650\u062A\u0650\u0651\u064A\u0646. \u0648\u064E\u0623\u064E\u0633\u0652\u0643\u064E\u0646\u064E \u0641\u0650\u064A\u0647\u0650 \u0628\u064E\u0639\u0652\u0636\u064E \u0627\u0644\u0652\u0628\u064E\u0644\u064E\u0627\u0637\u0650 \u0628\u064E\u064A\u0652\u0646\u064E\u0645\u064E\u0627 \u0628\u064E\u0642\u0650\u064A\u064E\u062A\u0650 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064F \u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0629\u064B \u0631\u064E\u0626\u0650\u064A\u0633\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "hilal", "source": "https://sahistory.org.za/sites/default/files/archive-files3/j._d._fage_the_cambridge_history_of_africa_volubook4you.pdf#page=645", "en": ["How did the Banu Hilal affect the Qal'a?", "The arrival of Banu Hilal nomadic groups in the mid-eleventh century disrupted inland caravan routes and strained rural authority. Historians view these political and economic pressures as gradual factors in the inland decline rather than a sudden collapse."], "fr": ["Quel fut l'impact des Banu Hilal sur la Qal'a ?", "L'arriv\xE9e des tribus nomades Banu Hilal au milieu du XIe si\xE8cle perturba les routes caravani\xE8res et fragilisa le contr\xF4le de l'arri\xE8re-pays. Les historiens y voient une pression progressive plut\xF4t qu'une cause unique de d\xE9clin."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0623\u064E\u062B\u064E\u0651\u0631\u064E \u0628\u064E\u0646\u064F\u0648 \u0647\u0650\u0644\u064E\u0627\u0644\u064D \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u0623\u064E\u062F\u064E\u0651\u0649 \u0642\u064F\u062F\u064F\u0648\u0645\u064F \u0642\u064E\u0628\u064E\u0627\u0626\u0650\u0644\u0650 \u0628\u064E\u0646\u0650\u064A \u0647\u0650\u0644\u064E\u0627\u0644\u064D \u0641\u0650\u064A \u0645\u064F\u0646\u0652\u062A\u064E\u0635\u064E\u0641\u0650 \u0627\u0644\u0652\u0642\u064E\u0631\u0652\u0646\u0650 \u0627\u0644\u0652\u062D\u064E\u0627\u062F\u0650\u064A \u0639\u064E\u0634\u064E\u0631\u064E \u0625\u0650\u0644\u064E\u0649 \u0627\u0636\u0652\u0637\u0650\u0631\u064E\u0627\u0628\u0650 \u0637\u064F\u0631\u064F\u0642\u0650 \u0627\u0644\u0652\u0642\u064E\u0648\u064E\u0627\u0641\u0650\u0644\u0650 \u0648\u064E\u0636\u064E\u0639\u0652\u0641\u0650 \u0627\u0644\u0633\u064E\u0651\u064A\u0652\u0637\u064E\u0631\u064E\u0629\u0650 \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u062F\u064E\u0651\u0627\u062E\u0650\u0644. \u0648\u064E\u064A\u064E\u0631\u064E\u0649 \u0627\u0644\u0652\u0645\u064F\u0624\u064E\u0631\u0650\u0651\u062E\u064F\u0648\u0646\u064E \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0636\u064F\u0651\u063A\u064F\u0648\u0637\u064E \u0639\u064E\u0627\u0645\u0650\u0644\u064B\u0627 \u062A\u064E\u062F\u0652\u0631\u0650\u064A\u062C\u0650\u064A\u064B\u0651\u0627 \u0641\u0650\u064A \u0627\u0644\u062A\u064E\u0651\u0631\u064E\u0627\u062C\u064F\u0639\u0650 \u0644\u064E\u0627 \u0633\u064E\u0628\u064E\u0628\u064B\u0627 \u0648\u064E\u062D\u0650\u064A\u062F\u064B\u0627 \u0644\u0650\u0644\u0650\u0627\u0646\u0652\u0647\u0650\u064A\u064E\u0627\u0631."] },
+  { "id": "yahya", "source": "https://ghayb.com/wp-content/uploads/2021/03/The_New_Cambridge_History_Of_Islam_Volum-2.pdf#page=110", "en": ["Who was the last Hammadid ruler?", "Yahya ibn al-Aziz was the last Hammadid emir, ruling until the Almohad advance in 1152, though the exact start of his reign is disputed in historical sources. Faced with the Almohad expansion from the west, he surrendered B\xE9ja\xEFa, ending Hammadid rule."], "fr": ["Qui fut le dernier souverain hammadide ?", "Yahya ibn al-Aziz fut le dernier \xE9mir hammadide, r\xE9gnant jusqu'\xE0 l'avanc\xE9e almohade en 1152, bien que le d\xE9but exact de son r\xE8gne soit d\xE9battu dans les sources. Face \xE0 l'expansion venue de l'ouest, il c\xE9da B\xE9ja\xEFa, mettant fin au pouvoir hammadide."], "ar": ["\u0645\u064E\u0646\u0652 \u0643\u064E\u0627\u0646\u064E \u0622\u062E\u0650\u0631\u064E \u0623\u064F\u0645\u064E\u0631\u064E\u0627\u0621\u0650 \u0628\u064E\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u061F", "\u0643\u064E\u0627\u0646\u064E \u064A\u064E\u062D\u0652\u064A\u064E\u0649 \u0628\u0652\u0646\u064F \u0627\u0644\u0652\u0639\u064E\u0632\u0650\u064A\u0632\u0650 \u0622\u062E\u0650\u0631\u064E \u0623\u064F\u0645\u064E\u0631\u064E\u0627\u0621\u0650 \u0628\u064E\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064D \u062D\u064E\u062A\u064E\u0651\u0649 \u062A\u064E\u0642\u064E\u062F\u064F\u0651\u0645\u0650 \u0627\u0644\u0652\u0645\u064F\u0648\u064E\u062D\u0650\u0651\u062F\u0650\u064A\u0646\u064E \u0639\u064E\u0627\u0645\u064E \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0645\u0650\u0627\u0626\u064E\u0629\u064D \u0648\u064E\u0627\u062B\u0652\u0646\u064E\u062A\u064E\u064A\u0652\u0646\u0650 \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u060C \u0631\u064E\u063A\u0652\u0645\u064E \u0627\u062E\u0652\u062A\u0650\u0644\u064E\u0627\u0641\u0650 \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u0650 \u062D\u064E\u0648\u0652\u0644\u064E \u0628\u0650\u062F\u064E\u0627\u064A\u064E\u0629\u0650 \u062D\u064F\u0643\u0652\u0645\u0650\u0647. \u0648\u064E\u0628\u0650\u062A\u064E\u0633\u0652\u0644\u0650\u064A\u0645\u0650\u0647\u0650 \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629\u064E \u0623\u064E\u0645\u064E\u0627\u0645\u064E \u0627\u0644\u0632\u064E\u0651\u062D\u0652\u0641\u0650 \u0627\u0644\u0652\u0645\u064F\u0648\u064E\u062D\u0650\u0651\u062F\u0650\u064A\u0650\u0651 \u0627\u0646\u0652\u062A\u064E\u0647\u064E\u0649 \u0627\u0644\u0652\u062D\u064F\u0643\u0652\u0645\u064F \u0627\u0644\u0652\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0650\u064A\u0651."] },
+  { "id": "almohad_end", "source": "https://whc.unesco.org/en/list/102/", "en": ["Did the Qal'a fall in 1090 or 1152?", "Those two dates mark different events: in 1090, the Qal'a ceased to be the royal capital when the court moved to B\xE9ja\xEFa. In 1152, Almohad forces captured and heavily damaged the remaining city, a major destructive milestone."], "fr": ["La Qal'a est-elle tomb\xE9e en 1090 ou en 1152 ?", "Ces deux dates marquent deux \xE9tapes distinctes : en 1090, la Qal'a perdit son statut de capitale au profit de B\xE9ja\xEFa. En 1152, les forces almohades prirent et endommag\xE8rent gravement le site encore habit\xE9."], "ar": ["\u0647\u064E\u0644\u0652 \u0633\u064E\u0642\u064E\u0637\u064E\u062A\u0650 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064F \u0639\u064E\u0627\u0645\u064E \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062A\u0650\u0633\u0652\u0639\u0650\u064A\u0646\u064E \u0623\u064E\u0645\u0652 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0645\u0650\u0627\u0626\u064E\u0629\u064D \u0648\u064E\u0627\u062B\u0652\u0646\u064E\u062A\u064E\u064A\u0652\u0646\u0650 \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u061F", "\u064A\u064F\u0634\u0650\u064A\u0631\u064F \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u064E\u0627\u0646\u0650 \u0625\u0650\u0644\u064E\u0649 \u062D\u064E\u062F\u064E\u062B\u064E\u064A\u0652\u0646\u0650 \u0645\u064F\u062E\u0652\u062A\u064E\u0644\u0650\u0641\u064E\u064A\u0652\u0646: \u0641\u064E\u0641\u0650\u064A \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062A\u0650\u0633\u0652\u0639\u0650\u064A\u0646\u064E \u0641\u064E\u0642\u064E\u062F\u064E\u062A\u0650 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064F \u0645\u064E\u0643\u064E\u0627\u0646\u064E\u062A\u064E\u0647\u064E\u0627 \u0643\u064E\u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0629\u064D \u0628\u064E\u0639\u0652\u062F\u064E \u0627\u0644\u0650\u0627\u0646\u0652\u062A\u0650\u0642\u064E\u0627\u0644\u0650 \u0625\u0650\u0644\u064E\u0649 \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629\u060C \u0623\u064E\u0645\u064E\u0651\u0627 \u0641\u0650\u064A \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0645\u0650\u0627\u0626\u064E\u0629\u064D \u0648\u064E\u0627\u062B\u0652\u0646\u064E\u062A\u064E\u064A\u0652\u0646\u0650 \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u064E \u0641\u064E\u0627\u062C\u0652\u062A\u064E\u0627\u062D\u064E\u062A\u0652\u0647\u064E\u0627 \u0642\u064F\u0648\u064E\u0651\u0627\u062A\u064F \u0627\u0644\u0652\u0645\u064F\u0648\u064E\u062D\u0650\u0651\u062F\u0650\u064A\u0646\u064E \u0648\u064E\u0623\u064E\u0644\u0652\u062D\u064E\u0642\u064E\u062A\u0652 \u0628\u0650\u0647\u064E\u0627 \u062F\u064E\u0645\u064E\u0627\u0631\u064B\u0627 \u0643\u064E\u0628\u0650\u064A\u0631\u064B\u0627."] },
+  { "id": "where_hammadids_went", "source": "https://www.univ-bejaia.dz/staff/photo/pubs/444-438-Aissani_Amara_Qalaa_Beni_Hammad_EB_2015.pdf#page=4", "en": ["Where did the Hammadid court go after the Qal'a?", "The ruling court and government relocated to coastal B\xE9ja\xEFa. While officials and elites followed the new seat of power, historical sources do not document a universal exodus of all residents from the mountain city."], "fr": ["O\xF9 la cour hammadide s'est-elle install\xE9e apr\xE8s la Qal'a ?", "La cour dirigeante et le gouvernement se d\xE9plac\xE8rent vers la cit\xE9 c\xF4ti\xE8re de B\xE9ja\xEFa. Si les dignitaires suivirent le nouveau si\xE8ge du pouvoir, les sources ne montrent pas un exode universel de tous les habitants."], "ar": ["\u0625\u0650\u0644\u064E\u0649 \u0623\u064E\u064A\u0652\u0646\u064E \u0627\u0646\u0652\u062A\u064E\u0642\u064E\u0644\u064E \u0627\u0644\u0652\u062D\u064F\u0643\u0652\u0645\u064F \u0627\u0644\u0652\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0650\u064A\u064F\u0651 \u0628\u064E\u0639\u0652\u062F\u064E \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u0627\u0646\u0652\u062A\u064E\u0642\u064E\u0644\u064E \u0627\u0644\u0652\u0628\u064E\u0644\u064E\u0627\u0637\u064F \u0627\u0644\u0652\u062D\u064E\u0627\u0643\u0650\u0645\u064F \u0648\u064E\u0627\u0644\u0652\u062C\u0650\u0647\u064E\u0627\u0632\u064F \u0627\u0644\u0652\u062D\u064F\u0643\u064F\u0648\u0645\u0650\u064A\u064F\u0651 \u0625\u0650\u0644\u064E\u0649 \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629\u064E \u0627\u0644\u0633\u064E\u0651\u0627\u062D\u0650\u0644\u0650\u064A\u064E\u0651\u0629. \u0648\u064E\u0631\u064E\u063A\u0652\u0645\u064E \u062A\u064E\u062D\u064E\u0648\u064F\u0651\u0644\u0650 \u0627\u0644\u0652\u0645\u064E\u0633\u0652\u0624\u064F\u0648\u0644\u0650\u064A\u0646\u064E \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0652\u0645\u064E\u0642\u064E\u0631\u0650\u0651 \u0627\u0644\u0652\u062C\u064E\u062F\u0650\u064A\u062F\u060C \u0644\u064E\u0627 \u062A\u064F\u0648\u064E\u062B\u0650\u0651\u0642\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0631\u064E\u062D\u0650\u064A\u0644\u064B\u0627 \u0634\u064E\u0627\u0645\u0650\u0644\u064B\u0627 \u0644\u0650\u062C\u064E\u0645\u0650\u064A\u0639\u0650 \u0633\u064F\u0643\u064E\u0651\u0627\u0646\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u0650 \u0627\u0644\u0652\u062C\u064E\u0628\u064E\u0644\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "bejaia_port", "source": "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Bdz%3BMon01%3B4%3Ben", "en": ["How did B\xE9ja\xEFa differ from the Qal'a in trade?", "The Qal'a prospered as an inland crossroads linking Saharan and regional caravan routes. By contrast, B\xE9ja\xEFa opened directly onto Mediterranean maritime trade, connecting Hammadid merchants with ports across North Africa and Europe."], "fr": ["En quoi B\xE9ja\xEFa diff\xE9rait-elle de la Qal'a pour le commerce ?", "La Qal'a prosp\xE9rait comme carrefour terrestre entre les routes sahariennes et r\xE9gionales. B\xE9ja\xEFa s'ouvrait directement sur le commerce maritime m\xE9diterran\xE9en, reliant les marchands aux ports d'Afrique du Nord et d'Europe."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0627\u062E\u0652\u062A\u064E\u0644\u064E\u0641\u064E\u062A\u0652 \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629\u064F \u0639\u064E\u0646\u0650 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u0650 \u062A\u0650\u062C\u064E\u0627\u0631\u0650\u064A\u064B\u0651\u0627\u061F", "\u0627\u0632\u0652\u062F\u064E\u0647\u064E\u0631\u064E\u062A\u0650 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064F \u0643\u064E\u0645\u064F\u0644\u0652\u062A\u064E\u0642\u064B\u0649 \u0628\u064E\u0631\u0650\u0651\u064A\u064D\u0651 \u0644\u0650\u0644\u0652\u0642\u064E\u0648\u064E\u0627\u0641\u0650\u0644\u0650 \u0628\u064E\u064A\u0652\u0646\u064E \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0631\u064E\u0627\u0621\u0650 \u0648\u064E\u0627\u0644\u0652\u0645\u064E\u0646\u064E\u0627\u0637\u0650\u0642\u0650 \u0627\u0644\u062F\u064E\u0651\u0627\u062E\u0650\u0644\u0650\u064A\u064E\u0651\u0629. \u0623\u064E\u0645\u064E\u0651\u0627 \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629\u064F \u0641\u064E\u0642\u064E\u062F\u0652 \u0641\u064E\u062A\u064E\u062D\u064E\u062A\u0652 \u0645\u064E\u062C\u064E\u0627\u0644\u064B\u0627 \u0645\u064F\u0628\u064E\u0627\u0634\u0650\u0631\u064B\u0627 \u0644\u0650\u0644\u062A\u0650\u0651\u062C\u064E\u0627\u0631\u064E\u0629\u0650 \u0627\u0644\u0652\u0628\u064E\u062D\u0652\u0631\u0650\u064A\u064E\u0651\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064F\u062A\u064E\u0648\u064E\u0633\u0650\u0651\u0637\u0650 \u0645\u064E\u0639\u064E \u0645\u064E\u0648\u064E\u0627\u0646\u0650\u0626\u0650 \u0627\u0644\u0634\u064E\u0651\u0645\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u0625\u0650\u0641\u0652\u0631\u0650\u064A\u0642\u0650\u064A\u0650\u0651 \u0648\u064E\u0623\u064F\u0648\u0631\u064F\u0648\u0628\u064E\u0651\u0627."] },
+  { "id": "bejaia_names", "source": "https://www.univ-bejaia.dz/staff/photo/pubs/444-438-Aissani_Amara_Qalaa_Beni_Hammad_EB_2015.pdf#page=4", "en": ["Why is B\xE9ja\xEFa also called al-Nasiriya or Bougie?", "Al-Nasir named his imperial seat al-Nasiriya around 1067, alongside the local name Bijaya. European languages later adapted Bijaya as Bougie, a name also linked with wax candles, though the exact date of that association is not established here."], "fr": ["Pourquoi B\xE9ja\xEFa est-elle aussi appel\xE9e al-Nasiriya ou Bougie ?", "Al-Nasir nomma son si\xE8ge princier al-Nasiriya vers 1067, \xE0 c\xF4t\xE9 du nom local de Bijaya. Les langues europ\xE9ennes adapt\xE8rent ensuite Bijaya en Bougie, un mot \xE9galement associ\xE9 aux chandelles de cire sans datation pr\xE9cise \xE9tablie ici."], "ar": ["\u0644\u0650\u0645\u064E\u0627\u0630\u064E\u0627 \u062A\u064F\u0639\u0652\u0631\u064E\u0641\u064F \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629\u064F \u0623\u064E\u064A\u0652\u0636\u064B\u0627 \u0628\u0650\u0627\u0644\u0646\u064E\u0651\u0627\u0635\u0650\u0631\u0650\u064A\u064E\u0651\u0629\u0650 \u0623\u064E\u0648\u0652 \u0628\u064F\u0648\u062C\u0650\u064A\u061F", "\u0633\u064E\u0645\u064E\u0651\u0649 \u0627\u0644\u0646\u064E\u0651\u0627\u0635\u0650\u0631\u064F \u0645\u064E\u0642\u064E\u0631\u064E\u0651\u0647\u064F \u0627\u0644\u0646\u064E\u0651\u0627\u0635\u0650\u0631\u0650\u064A\u064E\u0651\u0629\u064E \u0646\u064E\u062D\u0652\u0648\u064E \u0639\u064E\u0627\u0645\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u064D \u0648\u064E\u0633\u0650\u062A\u0650\u0651\u064A\u0646\u064E \u0625\u0650\u0644\u064E\u0649 \u062C\u064E\u0627\u0646\u0650\u0628\u0650 \u0627\u0644\u0650\u0627\u0633\u0652\u0645\u0650 \u0627\u0644\u0652\u0645\u064E\u062D\u064E\u0644\u0650\u0651\u064A\u0650\u0651 \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629. \u0648\u064E\u0644\u064E\u0627\u062D\u0650\u0642\u064B\u0627 \u0646\u064E\u0642\u064E\u0644\u064E\u062A\u0650 \u0627\u0644\u0644\u064F\u0651\u063A\u064E\u0627\u062A\u064F \u0627\u0644\u0652\u0623\u064F\u0648\u0631\u064F\u0648\u0628\u0650\u0651\u064A\u064E\u0651\u0629\u064F \u0627\u0633\u0652\u0645\u064E \u0628\u0650\u062C\u064E\u0627\u064A\u064E\u0629\u064E \u0625\u0650\u0644\u064E\u0649 \u0628\u064F\u0648\u062C\u0650\u064A\u060C \u0627\u0644\u064E\u0651\u0630\u0650\u064A \u0627\u0631\u0652\u062A\u064E\u0628\u064E\u0637\u064E \u0623\u064E\u064A\u0652\u0636\u064B\u0627 \u0628\u0650\u0627\u0644\u0634\u064E\u0651\u0645\u0652\u0639\u0650 \u062F\u064F\u0648\u0646\u064E \u062A\u064E\u062D\u0652\u062F\u0650\u064A\u062F\u0650 \u062A\u064E\u0627\u0631\u0650\u064A\u062E\u0650 \u0628\u064E\u062F\u0652\u0621\u0650 \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0635\u0650\u0651\u0644\u064E\u0629."] },
+  { "id": "heritage_network", "source": "https://www.qantara-med.org/public/show_document.php?do_id=456&lang=fr", "en": ["How does Qal'at Bani Hammad compare to other medieval sites?", "Scholars note architectural and decorative parallels linking the Qal'a with Ifriqiya, Fatimid Cairo, and Norman Sicily, such as glazed ceramics and niche facades. These shared forms reflect Mediterranean artistic exchange rather than a single linear origin."], "fr": ["Quels parall\xE8les relient la Qal'a \xE0 d'autres sites m\xE9di\xE9vaux ?", "Les chercheurs rel\xE8vent des parent\xE9s architecturales et d\xE9coratives entre la Qal'a, l'Ifriqiya, Le Caire fatimide et la Sicile normande, notamment dans les c\xE9ramiques et les fa\xE7ades \xE0 niches. Elles refl\xE8tent des \xE9changes m\xE9diterran\xE9ens plut\xF4t qu'une filiation unique."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u062A\u064E\u0631\u0652\u062A\u064E\u0628\u0650\u0637\u064F \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064F \u0628\u0650\u0645\u064E\u0648\u064E\u0627\u0642\u0650\u0639\u064E \u0645\u064F\u062A\u064E\u0648\u064E\u0633\u0650\u0651\u0637\u0650\u064A\u064E\u0651\u0629\u064D \u0623\u064F\u062E\u0652\u0631\u064E\u0649\u061F", "\u064A\u064F\u0644\u064E\u0627\u062D\u0650\u0638\u064F \u0627\u0644\u0652\u0628\u064E\u0627\u062D\u0650\u062B\u064F\u0648\u0646\u064E \u062A\u064E\u0634\u064E\u0627\u0628\u064F\u0647\u064E\u0627\u062A\u064D \u0645\u0650\u0639\u0652\u0645\u064E\u0627\u0631\u0650\u064A\u064E\u0651\u0629\u064B \u0648\u064E\u0632\u064F\u062E\u0652\u0631\u064F\u0641\u0650\u064A\u064E\u0651\u0629\u064B \u0628\u064E\u064A\u0652\u0646\u064E \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u0650 \u0648\u064E\u0625\u0650\u0641\u0652\u0631\u0650\u064A\u0642\u0650\u064A\u064E\u0651\u0629\u064E \u0648\u064E\u0627\u0644\u0652\u0642\u064E\u0627\u0647\u0650\u0631\u064E\u0629\u0650 \u0627\u0644\u0652\u0641\u064E\u0627\u0637\u0650\u0645\u0650\u064A\u064E\u0651\u0629\u0650 \u0648\u064E\u0635\u0650\u0642\u0650\u0644\u0650\u0651\u064A\u064E\u0651\u0629\u064E \u0627\u0644\u0646\u064F\u0651\u0648\u0631\u0652\u0645\u064E\u0627\u0646\u0652\u062F\u0650\u064A\u064E\u0651\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u062E\u064E\u0632\u064E\u0641\u0650 \u0648\u064E\u0627\u0644\u0652\u0648\u064E\u0627\u062C\u0647\u064E\u0627\u062A. \u0648\u064E\u062A\u064E\u0639\u0652\u0643\u0650\u0633\u064F \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0635\u0650\u0651\u0644\u064E\u0627\u062A\u064F \u062A\u064E\u0628\u064E\u0627\u062F\u064F\u0644\u064B\u0627 \u0641\u064E\u0646\u0650\u0651\u064A\u064B\u0651\u0627 \u0645\u064F\u062A\u064E\u0648\u064E\u0633\u0650\u0651\u0637\u0650\u064A\u064B\u0651\u0627 \u0644\u064E\u0627 \u0645\u064E\u0633\u064E\u0627\u0631\u064B\u0627 \u0648\u064E\u0627\u062D\u0650\u062F\u064B\u0627 \u062C\u064E\u0627\u0645\u0650\u062F\u064B\u0627."] },
+  { "id": "written_histories", "source": "https://www.univ-bejaia.dz/staff/photo/pubs/444-438-Aissani_Amara_Qalaa_Beni_Hammad_EB_2015.pdf#page=4", "en": ["How do we know the history of the Qal'a?", "Much of our political history comes from later historians such as Ibn Khaldun, who compiled earlier chronicles centuries after the dynasty's fall. Modern scholars cross-check those written accounts against excavated ruins."], "fr": ["Comment conna\xEEt-on l'histoire de la Qal'a ?", "Une grande partie de l'histoire politique repose sur des historiens post\xE9rieurs comme Ibn Khaldoun, qui compil\xE8rent des r\xE9cits plus anciens des si\xE8cles apr\xE8s la chute de la dynastie. Les chercheurs croisent ces textes avec l'arch\xE9ologie."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0646\u064E\u0639\u0652\u0631\u0650\u0641\u064F \u062A\u064E\u0627\u0631\u0650\u064A\u062E\u064E \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u064A\u064E\u0633\u0652\u062A\u064E\u0646\u0650\u062F\u064F \u062C\u064F\u0632\u0652\u0621\u064C \u0643\u064E\u0628\u0650\u064A\u0631\u064C \u0645\u0650\u0646\u064E \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650 \u0627\u0644\u0633\u0650\u0651\u064A\u064E\u0627\u0633\u0650\u064A\u0650\u0651 \u0625\u0650\u0644\u064E\u0649 \u0645\u064F\u0624\u064E\u0631\u0650\u0651\u062E\u0650\u064A\u0646\u064E \u0645\u064F\u062A\u064E\u0623\u064E\u062E\u0650\u0651\u0631\u0650\u064A\u0646\u064E \u0645\u0650\u062B\u0652\u0644\u0650 \u0627\u0628\u0652\u0646\u0650 \u062E\u064E\u0644\u0652\u062F\u064F\u0648\u0646\u064E \u0627\u0644\u064E\u0651\u0630\u0650\u064A \u062C\u064E\u0645\u064E\u0639\u064E \u0631\u0650\u0648\u064E\u0627\u064A\u064E\u0627\u062A\u064D \u0623\u064E\u0642\u0652\u062F\u064E\u0645\u064E \u0628\u064E\u0639\u0652\u062F\u064E \u0642\u064F\u0631\u064F\u0648\u0646\u064D \u0645\u0650\u0646\u0652 \u0632\u064E\u0648\u064E\u0627\u0644\u0650 \u0627\u0644\u062F\u064E\u0651\u0648\u0652\u0644\u064E\u0629. \u0648\u064E\u064A\u064F\u0642\u064E\u0627\u0631\u0650\u0646\u064F \u0627\u0644\u0652\u0628\u064E\u0627\u062D\u0650\u062B\u064F\u0648\u0646\u064E \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0646\u064F\u0651\u0635\u064F\u0648\u0635\u064E \u0628\u0650\u0645\u064E\u0627 \u062A\u064E\u0643\u0652\u0634\u0650\u0641\u064F\u0647\u064F \u0627\u0644\u0652\u062D\u064E\u0641\u0652\u0631\u0650\u064A\u064E\u0651\u0627\u062A\u064F \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "al_bakri", "source": "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Bdz%3BMon01%3B4%3Ben", "en": ["Did the geographer al-Bakri visit the Qal'a?", "Eleventh-century geographer al-Bakri left a vivid account of the city's commerce, stronghold defenses, and travelers. However, he wrote from Andalusia using informants' reports rather than confirmed firsthand residence at the site."], "fr": ["Le g\xE9ographe al-Bakri a-t-il visit\xE9 la Qal'a ?", "Le g\xE9ographe du XIe si\xE8cle al-Bakri d\xE9crivit avec pr\xE9cision le commerce, les d\xE9fenses de la place forte et les voyageurs de la cit\xE9. Toutefois, il r\xE9digea son \u0153uvre depuis l'Andalousie \xE0 partir de t\xE9moignages et non d'un s\xE9jour attest\xE9 sur place."], "ar": ["\u0647\u064E\u0644\u0652 \u0632\u064E\u0627\u0631\u064E \u0627\u0644\u0652\u062C\u064F\u063A\u0652\u0631\u064E\u0627\u0641\u0650\u064A\u064F\u0651 \u0627\u0644\u0652\u0628\u064E\u0643\u0652\u0631\u0650\u064A\u064F\u0651 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u0642\u064E\u062F\u064E\u0651\u0645\u064E \u0627\u0644\u0652\u062C\u064F\u063A\u0652\u0631\u064E\u0627\u0641\u0650\u064A\u064F\u0651 \u0627\u0644\u0652\u0628\u064E\u0643\u0652\u0631\u0650\u064A\u064F\u0651 \u0641\u0650\u064A \u0627\u0644\u0652\u0642\u064E\u0631\u0652\u0646\u0650 \u0627\u0644\u0652\u062D\u064E\u0627\u062F\u0650\u064A \u0639\u064E\u0634\u064E\u0631\u064E \u0648\u064E\u0635\u0652\u0641\u064B\u0627 \u063A\u064E\u0646\u0650\u064A\u064B\u0651\u0627 \u0644\u0650\u062A\u0650\u062C\u064E\u0627\u0631\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u0650 \u0648\u064E\u062D\u064E\u0635\u064E\u0627\u0646\u064E\u062A\u0650\u0647\u064E\u0627 \u0648\u064E\u0645\u064F\u0633\u064E\u0627\u0641\u0650\u0631\u0650\u064A\u0647\u064E\u0627. \u063A\u064E\u064A\u0652\u0631\u064E \u0623\u064E\u0646\u064E\u0651\u0647\u064F \u0643\u064E\u062A\u064E\u0628\u064E \u0630\u064E\u0644\u0650\u0643\u064E \u0641\u0650\u064A \u0627\u0644\u0652\u0623\u064E\u0646\u0652\u062F\u064E\u0644\u064F\u0633\u0650 \u0627\u0639\u0652\u062A\u0650\u0645\u064E\u0627\u062F\u064B\u0627 \u0639\u064E\u0644\u064E\u0649 \u0631\u0650\u0648\u064E\u0627\u064A\u064E\u0627\u062A\u0650 \u0627\u0644\u0652\u0645\u064F\u062E\u0652\u0628\u0650\u0631\u0650\u064A\u0646\u064E \u0648\u064E\u0644\u064E\u0645\u0652 \u064A\u064E\u062B\u0652\u0628\u064F\u062A\u0652 \u0623\u064E\u0646\u064E\u0651\u0647\u064F \u0623\u064E\u0642\u064E\u0627\u0645\u064E \u0628\u0650\u0647\u064E\u0627."] },
+  { "id": "beylie_digs", "source": "https://www.persee.fr/doc/crai_0065-0536_1962_num_106_2_11480", "en": ["Who excavated the ruins of Qal'at Bani Hammad?", "Early excavations began under L\xE9on de Beyli\xE9 in the early twentieth century, uncovering major palaces and ceramics. Later campaigns in the 1950s and 1960s by Lucien Golvin and Rachid Bourouiba greatly expanded archaeological knowledge."], "fr": ["Qui a fouill\xE9 les ruines de la Qal'at Bani Hammad ?", "Les premi\xE8res fouilles furent men\xE9es par L\xE9on de Beyli\xE9 au d\xE9but du XXe si\xE8cle, mettant au jour palais et c\xE9ramiques. Les campagnes des ann\xE9es 1950\u20131960 dirig\xE9es par Lucien Golvin et Rachid Bourouiba approfondirent cette connaissance."], "ar": ["\u0645\u064E\u0646\u0652 \u0646\u064E\u0642\u064E\u0651\u0628\u064E \u0641\u0650\u064A \u0623\u064E\u0637\u0652\u0644\u064E\u0627\u0644\u0650 \u0642\u064E\u0644\u0652\u0639\u064E\u0629\u0650 \u0628\u064E\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u061F", "\u0628\u064E\u062F\u064E\u0623\u064E\u062A\u0650 \u0627\u0644\u0652\u062D\u064E\u0641\u0652\u0631\u0650\u064A\u064E\u0651\u0627\u062A\u064F \u0627\u0644\u0652\u0623\u064F\u0648\u0644\u064E\u0649 \u0639\u064E\u0644\u064E\u0649 \u064A\u064E\u062F\u0650 \u0644\u0650\u064A\u064F\u0648\u0646 \u062F\u064F\u0648 \u0628\u0650\u064A\u0652\u0644\u0650\u064A\u0650\u064A\u0647 \u0641\u0650\u064A \u0645\u064E\u0637\u0652\u0644\u064E\u0639\u0650 \u0627\u0644\u0652\u0642\u064E\u0631\u0652\u0646\u0650 \u0627\u0644\u0652\u0639\u0650\u0634\u0652\u0631\u0650\u064A\u0646\u064E \u0641\u064E\u0643\u064E\u0634\u064E\u0641\u064E\u062A\u0652 \u0639\u064E\u0646\u0652 \u0642\u064F\u0635\u064F\u0648\u0631\u064D \u0648\u064E\u062E\u064E\u0632\u064E\u0641\u0650\u064A\u064E\u0651\u0627\u062A\u064D \u0647\u064E\u0627\u0645\u064E\u0651\u0629. \u062B\u064F\u0645\u064E\u0651 \u0648\u064E\u0633\u064E\u0651\u0639\u064E \u0644\u064F\u0648\u0633\u0652\u064A\u064E\u0627\u0646 \u063A\u064F\u0648\u0644\u0652\u0641\u064E\u0627\u0646 \u0648\u064E\u0631\u064E\u0634\u0650\u064A\u062F \u0628\u064F\u0648\u0631\u064F\u0648\u064E\u064A\u0652\u0628\u064E\u0629\u064E \u0627\u0644\u0652\u0623\u064E\u0628\u0652\u062D\u064E\u0627\u062B\u064E \u0641\u0650\u064A \u0627\u0644\u0652\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u0650\u064A\u064E\u0651\u0627\u062A\u0650 \u0648\u064E\u0627\u0644\u0633\u0650\u0651\u062A\u0650\u0651\u064A\u0646\u0650\u064A\u064E\u0651\u0627\u062A."] },
+  { "id": "after_1152", "source": "https://www.univ-bejaia.dz/staff/photo/pubs/444-438-Aissani_Amara_Qalaa_Beni_Hammad_EB_2015.pdf#page=4", "en": ["Was the site completely deserted after 1152?", "Although the 1152 Almohad attack left lasting damage, written sources report continued local activity and eventual ruin in the following centuries. Without verified excavated occupation layers from later eras, the exact scale of settlement remains uncertain."], "fr": ["Le site fut-il totalement d\xE9sert\xE9 apr\xE8s 1152 ?", "Bien que l'attaque almohade de 1152 ait caus\xE9 de lourds d\xE9g\xE2ts, les sources \xE9crites mentionnent une activit\xE9 ult\xE9rieure et une ruine progressive. Sans couches d'occupation tardives v\xE9rifi\xE9es par la fouille, l'ampleur exacte du peuplement reste incertaine."], "ar": ["\u0647\u064E\u0644\u0652 \u0647\u064F\u062C\u0650\u0631\u064E \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064F \u062A\u064E\u0645\u064E\u0627\u0645\u064B\u0627 \u0628\u064E\u0639\u0652\u062F\u064E \u0639\u064E\u0627\u0645\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0645\u0650\u0627\u0626\u064E\u0629\u064D \u0648\u064E\u0627\u062B\u0652\u0646\u064E\u062A\u064E\u064A\u0652\u0646\u0650 \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u061F", "\u0631\u064E\u063A\u0652\u0645\u064E \u0627\u0644\u062F\u064E\u0651\u0645\u064E\u0627\u0631\u0650 \u0627\u0644\u064E\u0651\u0630\u0650\u064A \u062E\u064E\u0644\u064E\u0651\u0641\u064E\u0647\u064F \u0647\u064F\u062C\u064F\u0648\u0645\u064F \u0639\u064E\u0627\u0645\u0650 \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0645\u0650\u0627\u0626\u064E\u0629\u064D \u0648\u064E\u0627\u062B\u0652\u0646\u064E\u062A\u064E\u064A\u0652\u0646\u0650 \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u060C \u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0643\u0652\u062A\u064F\u0648\u0628\u064E\u0629\u064F \u0627\u0633\u0652\u062A\u0650\u0645\u0652\u0631\u064E\u0627\u0631\u064E \u0646\u064E\u0634\u064E\u0627\u0637\u064D \u0645\u064E\u062D\u064E\u0644\u0650\u0651\u064A\u064D\u0651 \u062B\u064F\u0645\u064E\u0651 \u062A\u064E\u062D\u064E\u0648\u064F\u0651\u0644\u064E \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u0650 \u0625\u0650\u0644\u064E\u0649 \u062E\u064E\u0631\u064E\u0627\u0628. \u0648\u064E\u062F\u064F\u0648\u0646\u064E \u0637\u064E\u0628\u064E\u0642\u064E\u0627\u062A\u0650 \u0633\u064E\u0643\u064E\u0646\u064D \u0645\u064F\u062A\u064E\u0623\u064E\u062E\u0650\u0651\u0631\u064E\u0629\u064D \u0645\u064F\u062B\u0652\u0628\u064E\u062A\u064E\u0629\u064D \u0628\u0650\u0627\u0644\u0652\u062D\u064E\u0641\u0652\u0631\u0650\u060C \u064A\u064E\u0628\u0652\u0642\u064E\u0649 \u062D\u064E\u062C\u0652\u0645\u064F \u0627\u0644\u0650\u0627\u0633\u0652\u062A\u0650\u064A\u0637\u064E\u0627\u0646\u0650 \u063A\u064E\u064A\u0652\u0631\u064E \u0645\u064F\u0624\u064E\u0643\u064E\u0651\u062F."] },
+  { "id": "maadid", "source": "https://whc.unesco.org/en/list/102/", "en": ["Where is the Qal'at Bani Hammad located today?", "The archaeological site lies in the municipality of Ma\xE2did, within M'Sila Province in central-northern Algeria. It sits roughly thirty-six kilometers northeast of the city of M'Sila in the Hodna mountains."], "fr": ["O\xF9 se situe la Kal\xE2a des B\xE9ni Hammad aujourd'hui ?", "Le site arch\xE9ologique se trouve dans la commune de Ma\xE2did, dans la wilaya de M'Sila, au centre-nord de l'Alg\xE9rie. Il est situ\xE9 \xE0 environ trente-six kilom\xE8tres au nord-est de la ville de M'Sila, dans les monts du Hodna."], "ar": ["\u0623\u064E\u064A\u0652\u0646\u064E \u062A\u064E\u0642\u064E\u0639\u064F \u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064F \u0628\u064E\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064D \u0627\u0644\u0652\u064A\u064E\u0648\u0652\u0645\u061F", "\u064A\u064E\u0642\u064E\u0639\u064F \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064F \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064F\u0651 \u0641\u0650\u064A \u0628\u064E\u0644\u064E\u062F\u0650\u064A\u064E\u0651\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u0639\u064E\u0627\u0636\u0650\u064A\u062F\u0650 \u0628\u0650\u0648\u0650\u0644\u064E\u0627\u064A\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u0633\u0650\u064A\u0644\u064E\u0629\u0650 \u0641\u0650\u064A \u0634\u064E\u0645\u064E\u0627\u0644\u0650 \u0648\u064E\u0633\u064E\u0637\u0650 \u0627\u0644\u0652\u062C\u064E\u0632\u064E\u0627\u0626\u0650\u0631. \u0648\u064E\u064A\u064E\u0628\u0652\u0639\u064F\u062F\u064F \u0646\u064E\u062D\u0652\u0648\u064E \u0633\u0650\u062A\u064E\u0651\u0629\u064D \u0648\u064E\u062B\u064E\u0644\u064E\u0627\u062B\u0650\u064A\u0646\u064E \u0643\u0650\u064A\u0644\u064F\u0648\u0645\u0650\u062A\u0652\u0631\u064B\u0627 \u0634\u064E\u0645\u064E\u0627\u0644\u064E \u0634\u064E\u0631\u0652\u0642\u0650\u064A\u064E\u0651 \u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u0633\u0650\u064A\u0644\u064E\u0629\u0650 \u0641\u0650\u064A \u062C\u0650\u0628\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u062D\u064F\u0636\u0652\u0646\u064E\u0629."] },
+  { "id": "hodna", "source": "https://whc.unesco.org/en/list/102/", "en": ["What does the landscape around the fortress look like?", "The ruins overlook the wide Hodna plain stretching to the south while steep mountains rise directly behind them to the north. This position gave the medieval capital broad visibility over the basin and natural backing from the massif."], "fr": ["\xC0 quoi ressemble le paysage autour de la forteresse ?", "Les vestiges dominent la vaste plaine du Hodna au sud, tandis que les reliefs montagneux s'\xE9l\xE8vent juste derri\xE8re au nord. Cette assise offrait \xE0 la cit\xE9 une vue \xE9tendue sur le bassin et un appui naturel contre le massif."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u062A\u064E\u0628\u0652\u062F\u064F\u0648 \u0627\u0644\u0637\u064E\u0651\u0628\u0650\u064A\u0639\u064E\u0629\u064F \u0627\u0644\u0652\u0645\u064F\u062D\u0650\u064A\u0637\u064E\u0629\u064F \u0628\u0650\u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u062A\u064F\u0637\u0650\u0644\u064F\u0651 \u0627\u0644\u0652\u0623\u064E\u0637\u0652\u0644\u064E\u0627\u0644\u064F \u0639\u064E\u0644\u064E\u0649 \u0633\u064E\u0647\u0652\u0644\u0650 \u0627\u0644\u0652\u062D\u064F\u0636\u0652\u0646\u064E\u0629\u0650 \u0627\u0644\u0652\u0641\u064E\u0633\u0650\u064A\u062D\u0650 \u062C\u064E\u0646\u064F\u0648\u0628\u064B\u0627\u060C \u0628\u064E\u064A\u0652\u0646\u064E\u0645\u064E\u0627 \u062A\u064E\u0631\u0652\u062A\u064E\u0641\u0650\u0639\u064F \u0627\u0644\u0652\u062C\u0650\u0628\u064E\u0627\u0644\u064F \u0627\u0644\u0634\u064E\u0651\u0627\u0647\u0650\u0642\u064E\u0629\u064F \u062E\u064E\u0644\u0652\u0641\u064E\u0647\u064E\u0627 \u0645\u064F\u0628\u064E\u0627\u0634\u064E\u0631\u064E\u0629\u064B \u0646\u064E\u062D\u0652\u0648\u064E \u0627\u0644\u0634\u064E\u0651\u0645\u064E\u0627\u0644. \u0645\u064E\u0646\u064E\u062D\u064E \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064F \u0627\u0644\u0652\u0639\u064E\u0627\u0635\u0650\u0645\u064E\u0629\u064E \u0625\u0650\u0634\u0652\u0631\u064E\u0627\u0641\u064B\u0627 \u0648\u064E\u0627\u0633\u0650\u0639\u064B\u0627 \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0633\u064E\u0651\u0647\u0652\u0644\u0650 \u0648\u064E\u062D\u0650\u0645\u064E\u0627\u064A\u064E\u0629\u064B \u0637\u064E\u0628\u0650\u064A\u0639\u0650\u064A\u064E\u0651\u0629\u064B \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0643\u064F\u062A\u0652\u0644\u064E\u0629\u0650 \u0627\u0644\u0652\u062C\u064E\u0628\u064E\u0644\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "height_site", "source": "https://whc.unesco.org/en/list/102/", "en": ["How high above sea level are the ruins?", "The urban ruins sit on a mountain slope at roughly one thousand meters above sea level. Higher peaks of the Hodna range tower above the site, and this elevation describes the terrain rather than the height of the mosque itself."], "fr": ["\xC0 quelle altitude se trouvent les ruines ?", "Les vestiges urbains s'\xE9tagent sur un versant montagneux \xE0 environ mille m\xE8tres d'altitude. Les sommets voisins du Hodna dominent le plateau, et cette mesure concerne bien le terrain et non la hauteur de la mosqu\xE9e."], "ar": ["\u0643\u064E\u0645\u0652 \u064A\u064E\u0628\u0652\u0644\u064F\u063A\u064F \u0627\u0631\u0652\u062A\u0650\u0641\u064E\u0627\u0639\u064F \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u0650 \u0639\u064E\u0646\u0652 \u0633\u064E\u0637\u0652\u062D\u0650 \u0627\u0644\u0652\u0628\u064E\u062D\u0652\u0631\u061F", "\u062A\u064E\u0633\u0652\u062A\u064E\u0642\u0650\u0631\u064F\u0651 \u0627\u0644\u0652\u0623\u064E\u0637\u0652\u0644\u064E\u0627\u0644\u064F \u0639\u064E\u0644\u064E\u0649 \u0645\u064F\u0646\u0652\u062D\u064E\u062F\u064E\u0631\u064D \u062C\u064E\u0628\u064E\u0644\u0650\u064A\u064D\u0651 \u0628\u0650\u0627\u0631\u0652\u062A\u0650\u0641\u064E\u0627\u0639\u064D \u064A\u064F\u0642\u064E\u0627\u0631\u0650\u0628\u064F \u0623\u064E\u0644\u0652\u0641\u064E \u0645\u0650\u062A\u0652\u0631\u064D \u0641\u064E\u0648\u0652\u0642\u064E \u0633\u064E\u0637\u0652\u062D\u0650 \u0627\u0644\u0652\u0628\u064E\u062D\u0652\u0631. \u0648\u064E\u062A\u064E\u0639\u0652\u0644\u064F\u0648\u0647\u064E\u0627 \u0642\u0650\u0645\u064E\u0645\u064F \u062C\u0650\u0628\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u062D\u064F\u0636\u0652\u0646\u064E\u0629\u0650\u060C \u0648\u064E\u064A\u064F\u0634\u0650\u064A\u0631\u064F \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0631\u064E\u0651\u0642\u0652\u0645\u064F \u0625\u0650\u0644\u064E\u0649 \u0645\u064E\u0646\u0652\u0633\u064F\u0648\u0628\u0650 \u0627\u0644\u0652\u0623\u064E\u0631\u0652\u0636\u0650 \u0648\u064E\u0644\u064E\u064A\u0652\u0633\u064E \u0625\u0650\u0644\u064E\u0649 \u0627\u0631\u0652\u062A\u0650\u0641\u064E\u0627\u0639\u0650 \u0627\u0644\u0652\u0645\u064E\u0633\u0652\u062C\u0650\u062F."] },
+  { "id": "oued_fredj", "source": "https://www.qantara-med.org/public/show_document.php?do_id=458", "en": ["What lies immediately east of the Manar complex?", "On the eastern edge of the site, the steep ravine of Oued Fredj drops directly below the Manar palace complex. That deep gorge formed a natural barrier guarding the eastern flank of the medieval city."], "fr": ["Qu'y a-t-il juste \xE0 l'est du complexe du Manar ?", "Sur la bordure orientale du site, le ravin escarp\xE9 de l'oued Fredj s'enfonce juste en contrebas du complexe du Manar. Cette gorge profonde formait un obstacle naturel prot\xE9geant le flanc est de la ville."], "ar": ["\u0645\u064E\u0627\u0630\u064E\u0627 \u064A\u064E\u0642\u064E\u0639\u064F \u0645\u064F\u0628\u064E\u0627\u0634\u064E\u0631\u064E\u0629\u064B \u0634\u064E\u0631\u0652\u0642\u064E \u0645\u064E\u062C\u0652\u0645\u064F\u0648\u0639\u064E\u0629\u0650 \u0642\u064E\u0635\u0652\u0631\u0650 \u0627\u0644\u0652\u0645\u064E\u0646\u064E\u0627\u0631\u061F", "\u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0652\u062D\u064E\u0627\u0641\u064E\u0651\u0629\u0650 \u0627\u0644\u0634\u064E\u0651\u0631\u0652\u0642\u0650\u064A\u064E\u0651\u0629\u0650 \u0644\u0650\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u0650\u060C \u064A\u064E\u0646\u0652\u062D\u064E\u062F\u0650\u0631\u064F \u062E\u064E\u0627\u0646\u0650\u0642\u064F \u0648\u064E\u0627\u062F\u0650\u064A \u0641\u064E\u0631\u064E\u062C\u064D \u0645\u064F\u0628\u064E\u0627\u0634\u064E\u0631\u064E\u0629\u064B \u0623\u064E\u0633\u0652\u0641\u064E\u0644\u064E \u0645\u064E\u062C\u0652\u0645\u064F\u0648\u0639\u064E\u0629\u0650 \u0642\u064E\u0635\u0652\u0631\u0650 \u0627\u0644\u0652\u0645\u064E\u0646\u064E\u0627\u0631. \u0648\u064E\u0642\u064E\u062F\u0652 \u0634\u064E\u0643\u064E\u0651\u0644\u064E \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0634\u0650\u0651\u0639\u0652\u0628\u064F \u0627\u0644\u0652\u0639\u064E\u0645\u0650\u064A\u0642\u064F \u062D\u064E\u0627\u062C\u0650\u0632\u064B\u0627 \u0637\u064E\u0628\u0650\u064A\u0639\u0650\u064A\u064B\u0651\u0627 \u064A\u064E\u062D\u0652\u0645\u0650\u064A \u0627\u0644\u0652\u062C\u064E\u0627\u0646\u0650\u0628\u064E \u0627\u0644\u0634\u064E\u0651\u0631\u0652\u0642\u0650\u064A\u064E\u0651 \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629."] },
+  { "id": "takerboust", "source": "https://archive.org/details/lakalaadesbeniha00beyl", "en": ["What is the ridge visible to the north of the ruins?", "To the north, the Takerboust ridge rises sharply above the urban basin, carrying traces of upper fortifications along its crest. Early surveys recorded defensive walls climbing that slope, though its exact summit figure varies across maps."], "fr": ["Quelle est la cr\xEAte visible au nord des ruines ?", "Au nord, la cr\xEAte du Takerboust s'\xE9l\xE8ve au-dessus de la cuvette urbaine en portant les vestiges de fortifications hautes. Les relev\xE9s anciens y montrent des remparts gravissant la pente, sans cote sommitale unifi\xE9e."], "ar": ["\u0645\u064E\u0627 \u0647\u0650\u064A\u064E \u0627\u0644\u0652\u062D\u064E\u0627\u0641\u064E\u0651\u0629\u064F \u0627\u0644\u0652\u0645\u064F\u0631\u0652\u062A\u064E\u0641\u0650\u0639\u064E\u0629\u064F \u0634\u064E\u0645\u064E\u0627\u0644\u064E \u0627\u0644\u0652\u0623\u064E\u0637\u0652\u0644\u064E\u0627\u0644\u061F", "\u062A\u064E\u0631\u0652\u062A\u064E\u0641\u0650\u0639\u064F \u062D\u064E\u0627\u0641\u064E\u0651\u0629\u064F \u062A\u064E\u0627\u0643\u064E\u0631\u0652\u0628\u064F\u0648\u0633\u0652\u062A\u0652 \u0634\u064E\u0645\u064E\u0627\u0644\u064B\u0627 \u0641\u064E\u0648\u0652\u0642\u064E \u062D\u064E\u0648\u0652\u0636\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u0650\u060C \u0648\u064E\u062A\u064E\u062D\u0652\u0645\u0650\u0644\u064F \u0628\u064E\u0642\u064E\u0627\u064A\u064E\u0627 \u062A\u064E\u062D\u0652\u0635\u0650\u064A\u0646\u064E\u0627\u062A\u064D \u0639\u064F\u0644\u0652\u0648\u0650\u064A\u064E\u0651\u0629\u064D \u062A\u064E\u0635\u0652\u0639\u064E\u062F\u064F \u0627\u0644\u0652\u0645\u064F\u0646\u0652\u062D\u064E\u062F\u064E\u0631. \u0648\u064E\u0642\u064E\u062F\u0652 \u0633\u064E\u062C\u064E\u0651\u0644\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u064F\u0633\u064F\u0648\u062D\u064F \u0627\u0644\u0652\u0642\u064E\u062F\u0650\u064A\u0645\u064E\u0629\u064F \u0623\u064E\u0633\u0652\u0648\u064E\u0627\u0631\u064E\u0647\u064E\u0627 \u0627\u0644\u062F\u0650\u0651\u0641\u064E\u0627\u0639\u0650\u064A\u064E\u0651\u0629\u064E \u062F\u064F\u0648\u0646\u064E \u062A\u064E\u062D\u0652\u062F\u0650\u064A\u062F\u0650 \u0627\u0631\u0652\u062A\u0650\u0641\u064E\u0627\u0639\u064D \u062F\u064E\u0642\u0650\u064A\u0642\u064D \u0645\u064F\u0648\u064E\u062D\u064E\u0651\u062F\u064D \u0644\u0650\u0644\u0652\u0642\u0650\u0645\u064E\u0651\u0629."] },
+  { "id": "maadid_spell", "source": "https://whc.unesco.org/en/list/102/", "en": ["Why is the nearby town spelled both Ma\xE2did and Maadid?", "Both Ma\xE2did and Maadid are spelling variants for the same municipality, known in Arabic as al-Ma'adid. French usage often keeps the circumflex accent, while English texts frequently omit it."], "fr": ["Pourquoi \xE9crit-on tant\xF4t Ma\xE2did et tant\xF4t Maadid ?", "Les graphies Ma\xE2did et Maadid sont des variantes orthographiques d\xE9signant la m\xEAme commune, appel\xE9e al-Ma'adid en arabe. L'usage fran\xE7ais conserve souvent l'accent circonflexe, alors que les textes anglais l'omettent fr\xE9quemment."], "ar": ["\u0644\u0650\u0645\u064E\u0627\u0630\u064E\u0627 \u064A\u064F\u0643\u0652\u062A\u064E\u0628\u064F \u0627\u0633\u0652\u0645\u064F \u0627\u0644\u0652\u0645\u0650\u0646\u0652\u0637\u064E\u0642\u064E\u0629\u0650 \u0628\u0650\u0635\u0650\u064A\u064E\u063A\u064D \u0645\u064F\u062E\u0652\u062A\u064E\u0644\u0650\u0641\u064E\u0629\u064D \u0628\u0650\u0627\u0644\u0652\u062D\u064F\u0631\u064F\u0648\u0641\u0650 \u0627\u0644\u0644\u064E\u0651\u0627\u062A\u0650\u064A\u0646\u0650\u064A\u064E\u0651\u0629\u061F", "\u062A\u064F\u0639\u064E\u062F\u064F\u0651 \u0627\u0644\u0635\u0650\u0651\u064A\u063A\u064E\u062A\u064E\u0627\u0646\u0650 \u0627\u0644\u0644\u064E\u0651\u0627\u062A\u0650\u064A\u0646\u0650\u064A\u064E\u0651\u062A\u064E\u0627\u0646\u0650 \u0645\u064F\u062A\u064E\u063A\u064E\u0627\u064A\u0650\u0631\u064E\u062A\u064E\u064A\u0652\u0646\u0650 \u0625\u0650\u0645\u0652\u0644\u064E\u0627\u0626\u0650\u064A\u064E\u0651\u062A\u064E\u064A\u0652\u0646\u0650 \u0644\u0650\u0646\u064E\u0641\u0652\u0633\u0650 \u0627\u0644\u0652\u0628\u064E\u0644\u064E\u062F\u0650\u064A\u064E\u0651\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u0639\u0652\u0631\u064F\u0648\u0641\u064E\u0629\u0650 \u0628\u0650\u0627\u0644\u0652\u0639\u064E\u0631\u064E\u0628\u0650\u064A\u064E\u0651\u0629\u0650 \u0628\u0650\u0627\u0633\u0652\u0645\u0650 \u0627\u0644\u0652\u0645\u064E\u0639\u064E\u0627\u0636\u0650\u064A\u062F. \u0648\u064E\u064A\u064E\u0634\u0650\u064A\u0639\u064F \u0627\u0633\u0652\u062A\u0650\u062E\u0652\u062F\u064E\u0627\u0645\u064F \u0627\u0644\u0652\u0639\u064E\u0644\u064E\u0627\u0645\u064E\u0629\u0650 \u0641\u064E\u0648\u0652\u0642\u064E \u0627\u0644\u0652\u062D\u064E\u0631\u0652\u0641\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0641\u064E\u0631\u064E\u0646\u0652\u0633\u0650\u064A\u064E\u0651\u0629\u0650 \u0628\u064E\u064A\u0652\u0646\u064E\u0645\u064E\u0627 \u062A\u064F\u062D\u0652\u0630\u064E\u0641\u064F \u063A\u064E\u0627\u0644\u0650\u0628\u064B\u0627 \u0641\u0650\u064A \u0627\u0644\u0652\u0625\u0650\u0646\u0652\u062C\u0650\u0644\u0650\u064A\u0632\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "modern_visit", "source": "https://cartes.patrimoineculturelalgerien.org/fr/lieu/28-msila/1502", "en": ["Is there a museum near the archaeological site?", "Yes, a local site museum stands close to the ruins to display excavated architectural fragments and ceramics. Opening hours and current access conditions are not guaranteed here and should be checked locally before traveling."], "fr": ["Y a-t-il un mus\xE9e pr\xE8s du site arch\xE9ologique ?", "Oui, un mus\xE9e de site se trouve \xE0 proximit\xE9 des ruines pour pr\xE9senter des fragments architecturaux et des c\xE9ramiques issus des fouilles. Ses horaires actuels ne sont pas garantis et doivent \xEAtre v\xE9rifi\xE9s sur place."], "ar": ["\u0647\u064E\u0644\u0652 \u064A\u064F\u0648\u062C\u064E\u062F\u064F \u0645\u064F\u062A\u0652\u062D\u064E\u0641\u064C \u0628\u0650\u0627\u0644\u0652\u0642\u064F\u0631\u0652\u0628\u0650 \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u0650 \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u0651\u061F", "\u0646\u064E\u0639\u064E\u0645\u0652\u060C \u064A\u064E\u0642\u064E\u0639\u064F \u0645\u064F\u062A\u0652\u062D\u064E\u0641\u064F \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u0650 \u0628\u0650\u062C\u0650\u0648\u064E\u0627\u0631\u0650 \u0627\u0644\u0652\u0623\u064E\u0637\u0652\u0644\u064E\u0627\u0644\u0650 \u0644\u0650\u0639\u064E\u0631\u0652\u0636\u0650 \u0642\u0650\u0637\u064E\u0639\u064D \u0645\u0650\u0639\u0652\u0645\u064E\u0627\u0631\u0650\u064A\u064E\u0651\u0629\u064D \u0648\u064E\u062E\u064E\u0632\u064E\u0641\u064D \u0645\u064F\u0643\u0652\u062A\u064E\u0634\u064E\u0641\u064D \u0641\u0650\u064A \u0627\u0644\u0652\u062D\u064E\u0641\u0652\u0631\u0650\u064A\u064E\u0651\u0627\u062A. \u0648\u064E\u0644\u064E\u0627 \u064A\u064F\u0645\u064E\u0643\u0650\u0646\u064F \u0636\u064E\u0645\u064E\u0627\u0646\u064F \u0645\u064E\u0648\u064E\u0627\u0639\u0650\u064A\u062F\u0650 \u0627\u0644\u0652\u0641\u064E\u062A\u0652\u062D\u0650 \u0627\u0644\u0652\u062D\u064E\u0627\u0644\u0650\u064A\u064E\u0651\u0629\u0650\u060C \u0644\u0650\u0630\u064E\u0627 \u064A\u064F\u0646\u0652\u0635\u064E\u062D\u064F \u0628\u0650\u0627\u0644\u062A\u064E\u0651\u062D\u064E\u0642\u064F\u0651\u0642\u0650 \u0645\u064E\u062D\u064E\u0644\u0650\u0651\u064A\u064B\u0651\u0627 \u0642\u064E\u0628\u0652\u0644\u064E \u0627\u0644\u0632\u0650\u0651\u064A\u064E\u0627\u0631\u064E\u0629."] },
+  { "id": "unesco_listing", "source": "https://whc.unesco.org/en/list/102/", "en": ["When was the Qal'at Bani Hammad listed by UNESCO?", "UNESCO inscribed the Qal'at Bani Hammad on the World Heritage List in nineteen eighty under cultural criterion three. The listing recognizes its archaeological ruins as an exceptional testimony to Hammadid civilization."], "fr": ["Quand la Kal\xE2a des B\xE9ni Hammad a-t-elle \xE9t\xE9 inscrite \xE0 l'UNESCO ?", "L'UNESCO a inscrit la Kal\xE2a des B\xE9ni Hammad sur la Liste du patrimoine mondial en mille neuf cent quatre-vingts au titre du crit\xE8re culturel trois. Ce classement salue un t\xE9moignage exceptionnel sur la civilisation hammadide."], "ar": ["\u0645\u064E\u062A\u064E\u0649 \u0623\u064F\u062F\u0652\u0631\u0650\u062C\u064E\u062A\u0652 \u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064F \u0628\u064E\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064D \u0641\u0650\u064A \u0642\u064E\u0627\u0626\u0650\u0645\u064E\u0629\u0650 \u0627\u0644\u0652\u064A\u064F\u0648\u0646\u0650\u0633\u0652\u0643\u064F\u0648\u061F", "\u0623\u064E\u062F\u0652\u0631\u064E\u062C\u064E\u062A\u0652 \u0645\u064F\u0646\u064E\u0638\u064E\u0651\u0645\u064E\u0629\u064F \u0627\u0644\u0652\u064A\u064F\u0648\u0646\u0650\u0633\u0652\u0643\u064F\u0648 \u0642\u064E\u0644\u0652\u0639\u064E\u0629\u064E \u0628\u064E\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064D \u0636\u0650\u0645\u0652\u0646\u064E \u0627\u0644\u062A\u064F\u0651\u0631\u064E\u0627\u062B\u0650 \u0627\u0644\u0652\u0639\u064E\u0627\u0644\u064E\u0645\u0650\u064A\u0650\u0651 \u0639\u064E\u0627\u0645\u064E \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u062A\u0650\u0633\u0652\u0639\u0650\u0645\u0650\u0627\u0626\u064E\u0629\u064D \u0648\u064E\u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u0646\u064E \u0648\u0650\u0641\u0652\u0642\u064E \u0627\u0644\u0652\u0645\u0650\u0639\u0652\u064A\u064E\u0627\u0631\u0650 \u0627\u0644\u062B\u064E\u0651\u0642\u064E\u0627\u0641\u0650\u064A\u0650\u0651 \u0627\u0644\u062B\u064E\u0651\u0627\u0644\u0650\u062B. \u0648\u064E\u064A\u064E\u0639\u0652\u062A\u064E\u0631\u0650\u0641\u064F \u0627\u0644\u062A\u064E\u0651\u0635\u0652\u0646\u0650\u064A\u0641\u064F \u0628\u0650\u0622\u062B\u064E\u0627\u0631\u0650\u0647\u064E\u0627 \u0643\u064E\u0634\u064E\u0627\u0647\u0650\u062F\u064D \u0628\u064E\u0627\u0631\u0650\u0632\u064D \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0652\u062D\u064E\u0636\u064E\u0627\u0631\u064E\u0629\u0650 \u0627\u0644\u0652\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "gates_three", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["How many main gates did the city wall have?", "Medieval chronicles and historical surveys identify at least three main gates in the outer rampart: Bab al-Aqwas, Bab Djerawa, and Bab al-Djenan. Other secondary posterns or vanished openings may have existed along the circuit."], "fr": ["Combien de portes principales comptait l'enceinte ?", "Les chroniques m\xE9di\xE9vales et les relev\xE9s identifient au moins trois portes principales dans le rempart : Bab el-Aqwas, Bab Djerawa et Bab el-Djenan. D'autres acc\xE8s secondaires ont pu exister sans certitude absolue."], "ar": ["\u0643\u064E\u0645\u0652 \u0628\u064E\u0627\u0628\u064B\u0627 \u0631\u064E\u0626\u0650\u064A\u0633\u0650\u064A\u064B\u0651\u0627 \u0643\u064E\u0627\u0646\u064E \u0644\u0650\u0633\u064F\u0648\u0631\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u061F", "\u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651\u0629\u064F \u0648\u064E\u0627\u0644\u062F\u0650\u0651\u0631\u064E\u0627\u0633\u064E\u0627\u062A\u064F \u062B\u064E\u0644\u064E\u0627\u062B\u064E\u0629\u064E \u0623\u064E\u0628\u0652\u0648\u064E\u0627\u0628\u064D \u0631\u064E\u0626\u0650\u064A\u0633\u0650\u064A\u064E\u0651\u0629\u064D \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0652\u0623\u064E\u0642\u064E\u0644\u0650\u0651 \u0641\u0650\u064A \u0627\u0644\u0633\u064F\u0651\u0648\u0631\u0650\u060C \u0648\u064E\u0647\u0650\u064A\u064E \u0628\u064E\u0627\u0628\u064F \u0627\u0644\u0652\u0623\u064E\u0642\u0652\u0648\u064E\u0627\u0633\u0650 \u0648\u064E\u0628\u064E\u0627\u0628\u064F \u062C\u064E\u0631\u064E\u0627\u0648\u064E\u0629\u064E \u0648\u064E\u0628\u064E\u0627\u0628\u064F \u0627\u0644\u0652\u062C\u0650\u0646\u064E\u0627\u0646. \u0648\u064E\u0644\u064E\u0627 \u064A\u064F\u0633\u0652\u062A\u064E\u0628\u0652\u0639\u064E\u062F\u064F \u0648\u064F\u062C\u064F\u0648\u062F\u064F \u0645\u064E\u062F\u064E\u0627\u062E\u0650\u0644\u064E \u062B\u064E\u0627\u0646\u064E\u0648\u0650\u064A\u064E\u0651\u0629\u064D \u0623\u064F\u062E\u0652\u0631\u064E\u0649 \u0644\u064E\u0645\u0652 \u062A\u064E\u0635\u0650\u0644\u0652\u0646\u064E\u0627 \u062A\u064E\u0641\u064E\u0627\u0635\u0650\u064A\u0644\u064F\u0647\u064E\u0627."] },
+  { "id": "gate_aqwas", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["Where was Bab al-Aqwas located on the ramparts?", "Bab al-Aqwas opened on the northeastern sector of the city walls. Historians place it along the defensive line facing the upper slopes and routes leading toward the eastern highlands."], "fr": ["O\xF9 se situait Bab el-Aqwas sur le rempart ?", "Bab el-Aqwas s'ouvrait dans le secteur nord-est de l'enceinte fortifi\xE9e. Les historiens la situent sur le front d\xE9fensif tourn\xE9 vers les pentes hautes et les voies menant vers l'est."], "ar": ["\u0623\u064E\u064A\u0652\u0646\u064E \u0643\u064E\u0627\u0646\u064E \u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064F \u0628\u064E\u0627\u0628\u0650 \u0627\u0644\u0652\u0623\u064E\u0642\u0652\u0648\u064E\u0627\u0633\u0650 \u0641\u0650\u064A \u0627\u0644\u0633\u064F\u0651\u0648\u0631\u061F", "\u0643\u064E\u0627\u0646\u064E \u0628\u064E\u0627\u0628\u064F \u0627\u0644\u0652\u0623\u064E\u0642\u0652\u0648\u064E\u0627\u0633\u0650 \u064A\u064E\u0646\u0652\u0641\u064E\u062A\u0650\u062D\u064F \u0641\u0650\u064A \u0627\u0644\u0652\u0642\u0650\u0637\u064E\u0627\u0639\u0650 \u0627\u0644\u0634\u064E\u0651\u0645\u064E\u0627\u0644\u0650\u064A\u0650\u0651 \u0627\u0644\u0634\u064E\u0651\u0631\u0652\u0642\u0650\u064A\u0650\u0651 \u0645\u0650\u0646\u064E \u0627\u0644\u0633\u064F\u0651\u0648\u0631\u0650 \u0627\u0644\u0652\u0645\u064F\u062D\u064E\u0635\u064E\u0651\u0646. \u0648\u064E\u064A\u064E\u0636\u064E\u0639\u064F\u0647\u064F \u0627\u0644\u0652\u0645\u064F\u0624\u064E\u0631\u0650\u0651\u062E\u064F\u0648\u0646\u064E \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0652\u062C\u064E\u0628\u0652\u0647\u064E\u0629\u0650 \u0627\u0644\u062F\u0650\u0651\u0641\u064E\u0627\u0639\u0650\u064A\u064E\u0651\u0629\u0650 \u0627\u0644\u0652\u0645\u064F\u062A\u064E\u0651\u062C\u0650\u0647\u064E\u0629\u0650 \u0646\u064E\u062D\u0652\u0648\u064E \u0627\u0644\u0652\u0645\u064F\u0631\u0652\u062A\u064E\u0641\u064E\u0639\u064E\u0627\u062A\u0650 \u0648\u064E\u0627\u0644\u0652\u0645\u064E\u0633\u064E\u0627\u0644\u0650\u0643\u0650 \u0627\u0644\u0634\u064E\u0651\u0631\u0652\u0642\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "gate_djerawa", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["Which side of the fortress did Bab Djerawa face?", "Bab Djerawa stood on the southeastern side of the enclosure. According to historical accounts, this gate served travelers approaching from the southern and eastern approaches of the Hodna basin."], "fr": ["Vers quel c\xF4t\xE9 de la cit\xE9 s'ouvrait Bab Djerawa ?", "Bab Djerawa se trouvait sur le flanc sud-est de l'enceinte. D'apr\xE8s les textes historiques, cette porte desservait les acc\xE8s venant du sud et de l'est du bassin du Hodna."], "ar": ["\u0625\u0650\u0644\u064E\u0649 \u0623\u064E\u064A\u0650\u0651 \u062C\u0650\u0647\u064E\u0629\u064D \u0643\u064E\u0627\u0646\u064E \u064A\u064E\u062A\u064E\u0651\u062C\u0650\u0647\u064F \u0628\u064E\u0627\u0628\u064F \u062C\u064E\u0631\u064E\u0627\u0648\u064E\u0629\u061F", "\u0643\u064E\u0627\u0646\u064E \u0628\u064E\u0627\u0628\u064F \u062C\u064E\u0631\u064E\u0627\u0648\u064E\u0629\u064E \u064A\u064E\u0642\u064E\u0639\u064F \u0641\u0650\u064A \u0627\u0644\u0652\u062C\u064E\u0627\u0646\u0650\u0628\u0650 \u0627\u0644\u0652\u062C\u064E\u0646\u064F\u0648\u0628\u0650\u064A\u0650\u0651 \u0627\u0644\u0634\u064E\u0651\u0631\u0652\u0642\u0650\u064A\u0650\u0651 \u0645\u0650\u0646\u064E \u0627\u0644\u0633\u064F\u0651\u0648\u0631. \u0648\u064E\u0648\u0650\u0641\u0652\u0642\u064B\u0627 \u0644\u0650\u0644\u0646\u064F\u0651\u0635\u064F\u0648\u0635\u0650 \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651\u0629\u0650\u060C \u062E\u064E\u062F\u064E\u0645\u064E \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0652\u0628\u064E\u0627\u0628\u064F \u0627\u0644\u0652\u0642\u064E\u0627\u062F\u0650\u0645\u0650\u064A\u0646\u064E \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u062F\u064E\u0627\u062E\u0650\u0644\u0650 \u0627\u0644\u0652\u062C\u064E\u0646\u064F\u0648\u0628\u0650\u064A\u064E\u0651\u0629\u0650 \u0648\u064E\u0627\u0644\u0634\u064E\u0651\u0631\u0652\u0642\u0650\u064A\u064E\u0651\u0629\u0650 \u0644\u0650\u062D\u064E\u0648\u0652\u0636\u0650 \u0627\u0644\u0652\u062D\u064F\u0636\u0652\u0646\u064E\u0629."] },
+  { "id": "gate_djenan", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["Where did Bab al-Djenan lead?", "Bab al-Djenan lay on the southwestern flank of the city wall, facing the descent toward M'Sila. Its name, meaning Gate of the Gardens, likely reflects orchards or watered plots outside the rampart."], "fr": ["O\xF9 menait Bab el-Djenan ?", "Bab el-Djenan s'ouvrait sur le flanc sud-ouest du rempart, face \xE0 la descente vers M'Sila. Son nom, la Porte des Jardins, \xE9voque vraisemblablement des vergers situ\xE9s \xE0 l'ext\xE9rieur de l'enceinte."], "ar": ["\u0625\u0650\u0644\u064E\u0649 \u0623\u064E\u064A\u0652\u0646\u064E \u0643\u064E\u0627\u0646\u064E \u064A\u064F\u0624\u064E\u062F\u0650\u0651\u064A \u0628\u064E\u0627\u0628\u064F \u0627\u0644\u0652\u062C\u0650\u0646\u064E\u0627\u0646\u061F", "\u0642\u064E\u0627\u0645\u064E \u0628\u064E\u0627\u0628\u064F \u0627\u0644\u0652\u062C\u0650\u0646\u064E\u0627\u0646\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u062C\u064E\u0627\u0646\u0650\u0628\u0650 \u0627\u0644\u0652\u062C\u064E\u0646\u064F\u0648\u0628\u0650\u064A\u0650\u0651 \u0627\u0644\u0652\u063A\u064E\u0631\u0652\u0628\u0650\u064A\u0650\u0651 \u0645\u0650\u0646\u064E \u0627\u0644\u0633\u064F\u0651\u0648\u0631\u0650\u060C \u0645\u064F\u062A\u064E\u0651\u062C\u0650\u0647\u064B\u0627 \u0646\u064E\u062D\u0652\u0648\u064E \u0627\u0644\u0637\u064E\u0651\u0631\u0650\u064A\u0642\u0650 \u0627\u0644\u0652\u0645\u064F\u0646\u0652\u062D\u064E\u062F\u0650\u0631\u0650 \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0652\u0645\u064E\u0633\u0650\u064A\u0644\u064E\u0629. \u0648\u064E\u064A\u064F\u062D\u0652\u062A\u064E\u0645\u064E\u0644\u064F \u0623\u064E\u0646\u064E\u0651 \u0627\u0633\u0652\u0645\u064E\u0647\u064F \u064A\u064F\u0634\u0650\u064A\u0631\u064F \u0625\u0650\u0644\u064E\u0649 \u0628\u064E\u0633\u064E\u0627\u062A\u0650\u064A\u0646\u064E \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u062A\u064E\u0645\u0652\u062A\u064E\u062F\u064F\u0651 \u062E\u064E\u0627\u0631\u0650\u062C\u064E \u0627\u0644\u0652\u0623\u064E\u0633\u0652\u0648\u064E\u0627\u0631."] },
+  { "id": "wall_route", "source": "https://whc.unesco.org/en/list/102/", "en": ["How long was the defensive wall around the city?", "The outer rampart traced a circuit of roughly seven kilometers around the urban area. Instead of following a flat geometric line, builders adapted the wall tightly to cliffs, ridges, and natural slopes."], "fr": ["Quelle longueur atteignait le rempart de la ville ?", "L'enceinte ext\xE9rieure d\xE9crivait un p\xE9rim\xE8tre d'environ sept kilom\xE8tres autour de la cit\xE9. Plut\xF4t que de tracer une ligne g\xE9om\xE9trique, les b\xE2tisseurs ont \xE9pous\xE9 les falaises, les cr\xEAtes et les pentes naturelles."], "ar": ["\u0643\u064E\u0645\u0652 \u0643\u064E\u0627\u0646\u064E \u0637\u064F\u0648\u0644\u064F \u0627\u0644\u0633\u064F\u0651\u0648\u0631\u0650 \u0627\u0644\u062F\u0650\u0651\u0641\u064E\u0627\u0639\u0650\u064A\u0650\u0651 \u0627\u0644\u0652\u0645\u064F\u062D\u0650\u064A\u0637\u0650 \u0628\u0650\u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u061F", "\u0627\u0645\u0652\u062A\u064E\u062F\u064E\u0651 \u0627\u0644\u0633\u064F\u0651\u0648\u0631\u064F \u0627\u0644\u0652\u062E\u064E\u0627\u0631\u0650\u062C\u0650\u064A\u064F\u0651 \u0639\u064E\u0644\u064E\u0649 \u0645\u064E\u062D\u0650\u064A\u0637\u064D \u064A\u064F\u0642\u064E\u0627\u0631\u0650\u0628\u064F \u0633\u064E\u0628\u0652\u0639\u064E\u0629\u064E \u0643\u0650\u064A\u0644\u064F\u0648\u0645\u0650\u062A\u0652\u0631\u064E\u0627\u062A\u064D \u062D\u064E\u0648\u0652\u0644\u064E \u0627\u0644\u0646\u0650\u0651\u0637\u064E\u0627\u0642\u0650 \u0627\u0644\u0652\u0639\u064F\u0645\u0652\u0631\u064E\u0627\u0646\u0650\u064A\u0651. \u0648\u064E\u0644\u064E\u0645\u0652 \u064A\u064E\u062A\u064E\u0651\u0628\u0650\u0639\u0652 \u062E\u064E\u0637\u064B\u0651\u0627 \u0647\u064E\u0646\u0652\u062F\u064E\u0633\u0650\u064A\u064B\u0651\u0627 \u0645\u064F\u0633\u0652\u062A\u064E\u0642\u0650\u064A\u0645\u064B\u0627\u060C \u0628\u064E\u0644\u0652 \u062A\u064E\u0643\u064E\u064A\u064E\u0651\u0641\u064E \u0645\u064E\u0639\u064E \u0627\u0644\u0652\u062C\u064F\u0631\u064F\u0648\u0641\u0650 \u0648\u064E\u0627\u0644\u0652\u062D\u064E\u0648\u064E\u0627\u0641\u0650\u0651 \u0648\u064E\u0627\u0644\u0652\u0645\u064F\u0646\u0652\u062D\u064E\u062F\u064E\u0631\u064E\u0627\u062A\u0650 \u0627\u0644\u0637\u064E\u0651\u0628\u0650\u064A\u0639\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "stone_defense", "source": "https://www.qantara-med.org/public/show_document.php?do_id=456&lang=fr", "en": ["What materials were used to build the fortifications?", "Excavated wall sections show masonry built primarily from local stone, combining rough rubble cores with dressed stone where greater strength was needed. The surviving courses reflect practical adaptation to mountain rock."], "fr": ["Avec quels mat\xE9riaux les fortifications ont-elles \xE9t\xE9 b\xE2ties ?", "Les tron\xE7ons conserv\xE9s montrent une ma\xE7onnerie en pierre locale, m\xEAlant blocage de moellons et pierres taill\xE9es aux points exigeant plus de solidit\xE9. Ces assises t\xE9moignent d'une adaptation directe au relief rocheux."], "ar": ["\u0628\u0650\u0623\u064E\u064A\u0650\u0651 \u0645\u064E\u0648\u064E\u0627\u062F\u064E\u0651 \u0628\u064F\u0646\u0650\u064A\u064E\u062A\u0650 \u0627\u0644\u062A\u064E\u0651\u062D\u0652\u0635\u0650\u064A\u0646\u064E\u0627\u062A\u064F \u0627\u0644\u062F\u0650\u0651\u0641\u064E\u0627\u0639\u0650\u064A\u064E\u0651\u0629\u061F", "\u062A\u064F\u0638\u0652\u0647\u0650\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0642\u064E\u0627\u0637\u0650\u0639\u064F \u0627\u0644\u0652\u0645\u064F\u0643\u0652\u062A\u064E\u0634\u064E\u0641\u064E\u0629\u064F \u0628\u0650\u0646\u064E\u0627\u0621\u064B \u0628\u0650\u0627\u0644\u0652\u062D\u0650\u062C\u064E\u0627\u0631\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u062D\u064E\u0644\u0650\u0651\u064A\u064E\u0651\u0629\u0650\u060C \u064A\u064E\u062C\u0652\u0645\u064E\u0639\u064F \u0628\u064E\u064A\u0652\u0646\u064E \u0627\u0644\u062F\u064E\u0651\u0628\u0652\u0634\u0650 \u0648\u064E\u0627\u0644\u0652\u062D\u064E\u062C\u064E\u0631\u0650 \u0627\u0644\u0652\u0645\u064E\u0646\u0652\u062D\u064F\u0648\u062A\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u0648\u064E\u0627\u0636\u0650\u0639\u0650 \u0627\u0644\u064E\u0651\u062A\u0650\u064A \u062A\u064E\u062A\u064E\u0637\u064E\u0644\u064E\u0651\u0628\u064F \u0635\u064E\u0644\u064E\u0627\u0628\u064E\u0629\u064B \u0623\u064E\u0643\u0652\u0628\u064E\u0631. \u0648\u064E\u062A\u064E\u0639\u0652\u0643\u0650\u0633\u064F \u0627\u0644\u0652\u0645\u064E\u062F\u064E\u0627\u0645\u0650\u064A\u0643\u064F \u0627\u0644\u0652\u0645\u064F\u062A\u064E\u0628\u064E\u0642\u0650\u0651\u064A\u064E\u0629\u064F \u062A\u064E\u0643\u0652\u064A\u0650\u064A\u0641\u064B\u0627 \u0639\u064E\u0645\u064E\u0644\u0650\u064A\u064B\u0651\u0627 \u0645\u064E\u0639\u064E \u0635\u064F\u062E\u064F\u0648\u0631\u0650 \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639."] },
+  { "id": "road_topography", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["How did roads connect the mountain city to the plain?", "Ancient access routes likely followed the gentler natural grades and valleys up from the Hodna plain toward the gates. Because few medieval roadbeds survive intact, exact regional links remain partly inferred from topography."], "fr": ["Comment les routes reliaient-elles la cit\xE9 de montagne \xE0 la plaine ?", "Les voies d'acc\xE8s suivaient probablement les pentes plus douces et les vallons reliant la plaine du Hodna aux portes. Comme peu de chauss\xE9es m\xE9di\xE9vales subsistent, certains trac\xE9s restent d\xE9duits de la topographie."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0627\u0631\u0652\u062A\u064E\u0628\u064E\u0637\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u064F \u0627\u0644\u0652\u062C\u064E\u0628\u064E\u0644\u0650\u064A\u064E\u0651\u0629\u064F \u0628\u0650\u0627\u0644\u0637\u064F\u0651\u0631\u064F\u0642\u0650 \u0646\u064E\u062D\u0652\u0648\u064E \u0627\u0644\u0633\u064E\u0651\u0647\u0652\u0644\u061F", "\u064A\u064F\u0631\u064E\u062C\u064E\u0651\u062D\u064F \u0623\u064E\u0646\u064E\u0651 \u0627\u0644\u0652\u0645\u064E\u0633\u064E\u0627\u0644\u0650\u0643\u064E \u0627\u0644\u0652\u0642\u064E\u062F\u0650\u064A\u0645\u064E\u0629\u064E \u0627\u062A\u064E\u0651\u0628\u064E\u0639\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u064F\u0646\u0652\u062D\u064E\u062F\u064E\u0631\u064E\u0627\u062A\u0650 \u0627\u0644\u0652\u0623\u064E\u0642\u064E\u0644\u064E\u0651 \u062D\u0650\u062F\u064E\u0651\u0629\u064B \u0648\u064E\u0627\u0644\u0634\u0650\u0651\u0639\u064E\u0627\u0628\u064E \u0627\u0644\u0635\u064E\u0651\u0627\u0639\u0650\u062F\u064E\u0629\u064E \u0645\u0650\u0646\u0652 \u0633\u064E\u0647\u0652\u0644\u0650 \u0627\u0644\u0652\u062D\u064F\u0636\u0652\u0646\u064E\u0629\u0650 \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0652\u0623\u064E\u0628\u0652\u0648\u064E\u0627\u0628. \u0648\u064E\u0628\u0650\u0645\u064E\u0627 \u0623\u064E\u0646\u064E\u0651 \u0627\u0644\u0652\u0642\u064E\u0644\u0650\u064A\u0644\u064E \u0645\u0650\u0646\u064E \u0627\u0644\u0637\u064F\u0651\u0631\u064F\u0642\u0650 \u0628\u064E\u0642\u0650\u064A\u064E \u0633\u064E\u0644\u0650\u064A\u0645\u064B\u0627\u060C \u064A\u064E\u0628\u0652\u0642\u064E\u0649 \u0628\u064E\u0639\u0652\u0636\u064F \u0627\u0644\u0631\u064E\u0651\u0648\u064E\u0627\u0628\u0650\u0637\u0650 \u0627\u0633\u0652\u062A\u0650\u0646\u0652\u062A\u064E\u0627\u062C\u064B\u0627 \u0637\u064F\u0648\u0628\u064F\u0648\u063A\u0652\u0631\u064E\u0627\u0641\u0650\u064A\u064B\u0651\u0627."] },
+  { "id": "visits_remains", "source": "https://www.archnet.org/sites/20918", "en": ["What ruins can still be seen at the site today?", "Visitors encounter ruins rather than standing buildings: the Great Mosque minaret, courtyard foundations, palace traces, and scattered wall lines. Open access across every sector is not guaranteed due to terrain and conservation work."], "fr": ["Quels vestiges sont encore visibles sur le site aujourd'hui ?", "On y d\xE9couvre des ruines et non des \xE9difices intacts : le minaret de la Grande Mosqu\xE9e, les assises de sa cour et des traces de palais. L'acc\xE8s libre \xE0 tous les secteurs n'est pas garanti selon le relief et les travaux."], "ar": ["\u0645\u064E\u0627 \u0647\u0650\u064A\u064E \u0627\u0644\u0652\u0622\u062B\u064E\u0627\u0631\u064F \u0627\u0644\u064E\u0651\u062A\u0650\u064A \u0644\u064E\u0627 \u062A\u064E\u0632\u064E\u0627\u0644\u064F \u0645\u064E\u0631\u0652\u0626\u0650\u064A\u064E\u0651\u0629\u064B \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u0650 \u0627\u0644\u0652\u064A\u064E\u0648\u0652\u0645\u061F", "\u064A\u064F\u0634\u064E\u0627\u0647\u0650\u062F\u064F \u0627\u0644\u0632\u064E\u0651\u0627\u0626\u0650\u0631\u064F \u0623\u064E\u0637\u0652\u0644\u064E\u0627\u0644\u064B\u0627 \u0644\u064E\u0627 \u0645\u064E\u0628\u064E\u0627\u0646\u0650\u064A\u064E \u0642\u064E\u0627\u0626\u0650\u0645\u064E\u0629\u064B\u060C \u0623\u064E\u0628\u0652\u0631\u064E\u0632\u064F\u0647\u064E\u0627 \u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u064F \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u0650 \u0627\u0644\u0652\u0643\u064E\u0628\u0650\u064A\u0631\u0650 \u0648\u064E\u0623\u064E\u0633\u064E\u0627\u0633\u064E\u0627\u062A\u064F \u0635\u064E\u062D\u0652\u0646\u0650\u0647\u0650 \u0648\u064E\u0628\u064E\u0642\u064E\u0627\u064A\u064E\u0627 \u0627\u0644\u0652\u0642\u064F\u0635\u064F\u0648\u0631. \u0648\u064E\u0644\u064E\u0627 \u064A\u064F\u0636\u0652\u0645\u064E\u0646\u064F \u0627\u0644\u0652\u0648\u064F\u0644\u064F\u0648\u062C\u064F \u0625\u0650\u0644\u064E\u0649 \u0643\u064F\u0644\u0650\u0651 \u0627\u0644\u0652\u0623\u064E\u062C\u0652\u0632\u064E\u0627\u0621\u0650 \u062A\u064E\u0628\u064E\u0639\u064B\u0627 \u0644\u0650\u0648\u064F\u0639\u064F\u0648\u0631\u064E\u0629\u0650 \u0627\u0644\u062A\u064E\u0651\u0636\u064E\u0627\u0631\u0650\u064A\u0633\u0650 \u0648\u064E\u0623\u064E\u0639\u0652\u0645\u064E\u0627\u0644\u0650 \u0627\u0644\u0635\u0650\u0651\u064A\u064E\u0627\u0646\u064E\u0629."] },
+  { "id": "lake_palace", "source": "https://ndl.ethernet.edu.et/bitstream/123456789/7140/1/39.pdf#page=149", "en": ["Where was the Palace of the Lake situated?", "The Palace of the Lake, or Qasr al-Bahr, lay north of the Great Mosque on rising ground. Excavations show a terraced residential complex organized around a monumental central water basin."], "fr": ["O\xF9 se trouvait le palais du Lac ?", "Le palais du Lac, ou Qasr al-Bahr, s'\xE9tendait au nord de la Grande Mosqu\xE9e sur un terrain en pente. Les fouilles r\xE9v\xE8lent un ensemble r\xE9sidentiel en terrasses articul\xE9 autour d'un vaste bassin central."], "ar": ["\u0623\u064E\u064A\u0652\u0646\u064E \u0643\u064E\u0627\u0646\u064E \u064A\u064E\u0642\u064E\u0639\u064F \u0642\u064E\u0635\u0652\u0631\u064F \u0627\u0644\u0652\u0628\u064E\u062D\u0652\u0631\u061F", "\u0627\u0645\u0652\u062A\u064E\u062F\u064E\u0651 \u0642\u064E\u0635\u0652\u0631\u064F \u0627\u0644\u0652\u0628\u064E\u062D\u0652\u0631\u0650 \u0634\u064E\u0645\u064E\u0627\u0644\u064E \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u0650 \u0627\u0644\u0652\u0643\u064E\u0628\u0650\u064A\u0631\u0650 \u0639\u064E\u0644\u064E\u0649 \u0623\u064E\u0631\u0652\u0636\u064D \u0645\u064F\u062A\u064E\u062F\u064E\u0631\u0650\u0651\u062C\u064E\u0629\u0650 \u0627\u0644\u0650\u0627\u0631\u0652\u062A\u0650\u0641\u064E\u0627\u0639. \u0648\u064E\u062A\u064E\u0643\u0652\u0634\u0650\u0641\u064F \u0627\u0644\u0652\u062D\u064E\u0641\u0652\u0631\u0650\u064A\u064E\u0651\u0627\u062A\u064F \u0639\u064E\u0646\u0652 \u0645\u064E\u062C\u0652\u0645\u064E\u0639\u064D \u0633\u064E\u0643\u064E\u0646\u0650\u064A\u064D\u0651 \u0645\u064F\u0642\u064E\u0633\u064E\u0651\u0645\u064D \u0625\u0650\u0644\u064E\u0649 \u0645\u064E\u0635\u064E\u0627\u0637\u0650\u0628\u064E \u062A\u064E\u062A\u064E\u0645\u064E\u062D\u0652\u0648\u064E\u0631\u064F \u062D\u064E\u0648\u0652\u0644\u064E \u062D\u064E\u0648\u0652\u0636\u064D \u0645\u064E\u0627\u0626\u0650\u064A\u064D\u0651 \u0645\u064E\u0631\u0652\u0643\u064E\u0632\u0650\u064A\u064D\u0651 \u0643\u064E\u0628\u0650\u064A\u0631."] },
+  { "id": "lake_basin", "source": "https://ndl.ethernet.edu.et/bitstream/123456789/7140/1/39.pdf#page=149", "en": ["How big was the basin inside the Palace of the Lake?", "Archaeological measurements reported by Felix Arnold place the water basin itself at sixty-eight by forty-eight meters, with a depth around one point three meters. It sat inside a slightly larger paved court of seventy-one by fifty-one meters."], "fr": ["Quelles \xE9taient les dimensions du bassin du palais du Lac ?", "Les relev\xE9s cit\xE9s par Felix Arnold donnent au bassin proprement dit soixante-huit m\xE8tres sur quarante-huit, pour environ un m\xE8tre trente de profondeur. Il s'inscrivait dans une cour un peu plus large de soixante-et-onze sur cinquante-et-un m\xE8tres."], "ar": ["\u0645\u064E\u0627 \u0647\u0650\u064A\u064E \u0623\u064E\u0628\u0652\u0639\u064E\u0627\u062F\u064F \u0627\u0644\u0652\u062D\u064E\u0648\u0652\u0636\u0650 \u062F\u064E\u0627\u062E\u0650\u0644\u064E \u0642\u064E\u0635\u0652\u0631\u0650 \u0627\u0644\u0652\u0628\u064E\u062D\u0652\u0631\u061F", "\u062A\u064F\u0642\u064E\u062F\u0650\u0651\u0631\u064F \u0627\u0644\u0652\u0642\u0650\u064A\u064E\u0627\u0633\u064E\u0627\u062A\u064F \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064E\u0651\u0629\u064F \u0627\u0644\u064E\u0651\u062A\u0650\u064A \u0623\u064E\u0648\u0652\u0631\u064E\u062F\u064E\u0647\u064E\u0627 \u0641\u0650\u064A\u0644\u0650\u064A\u0643\u0652\u0633 \u0623\u064E\u0631\u0652\u0646\u064F\u0648\u0644\u0652\u062F \u062D\u064E\u0648\u0652\u0636\u064E \u0627\u0644\u0652\u0645\u064E\u0627\u0621\u0650 \u0628\u0650\u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u064E\u0629\u064D \u0648\u064E\u0633\u0650\u062A\u0650\u0651\u064A\u0646\u064E \u0641\u0650\u064A \u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A\u064E\u0629\u064D \u0648\u064E\u0623\u064E\u0631\u0652\u0628\u064E\u0639\u0650\u064A\u0646\u064E \u0645\u0650\u062A\u0652\u0631\u064B\u0627\u060C \u0628\u0650\u0639\u064F\u0645\u0652\u0642\u064D \u064A\u064F\u0642\u064E\u0627\u0631\u0650\u0628\u064F \u0645\u0650\u062A\u0652\u0631\u064B\u0627 \u0648\u064E\u062B\u064E\u0644\u064E\u0627\u062B\u0650\u064A\u0646\u064E \u0633\u064E\u0646\u0652\u062A\u0650\u064A\u0645\u0650\u062A\u0652\u0631\u064B\u0627. \u0648\u064E\u0643\u064E\u0627\u0646\u064E \u064A\u064E\u062A\u064E\u0648\u064E\u0633\u064E\u0651\u0637\u064F \u0633\u064E\u0627\u062D\u064E\u0629\u064B \u0623\u064E\u0648\u0652\u0633\u064E\u0639\u064E \u062A\u064E\u0628\u0652\u0644\u064F\u063A\u064F \u0648\u064E\u0627\u062D\u0650\u062F\u064B\u0627 \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u0650\u064A\u0646\u064E \u0641\u0650\u064A \u0648\u064E\u0627\u062D\u0650\u062F\u064D \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u064E \u0645\u0650\u062A\u0652\u0631\u064B\u0627."] },
+  { "id": "lake_uses", "source": "https://www.persee.fr/doc/antaf_0066-4871_2004_num_40_1_1392?pageId=T1_271", "en": ["How was the artificial lake used at the palace?", "Medieval written accounts describe courtly receptions, leisure, and staged water jousts on the artificial lake. While those texts highlight royal spectacle, archaeology mainly confirms the basin's hydraulic form rather than specific performances."], "fr": ["\xC0 quoi servait le bassin artificiel du palais ?", "Les r\xE9cits m\xE9di\xE9vaux \xE9voquent des r\xE9ceptions princi\xE8res, des loisirs et des joutes nautiques sur ce plan d'eau. Si ces textes c\xE9l\xE8brent le faste de la cour, l'arch\xE9ologie atteste surtout la structure hydraulique du bassin."], "ar": ["\u0641\u0650\u064A\u0645\u064E \u0627\u0633\u0652\u062A\u064F\u062E\u0652\u062F\u0650\u0645\u064E\u062A\u0650 \u0627\u0644\u0652\u0628\u064F\u062D\u064E\u064A\u0652\u0631\u064E\u0629\u064F \u0627\u0644\u0650\u0627\u0635\u0652\u0637\u0650\u0646\u064E\u0627\u0639\u0650\u064A\u064E\u0651\u0629\u064F \u0641\u0650\u064A \u0627\u0644\u0652\u0642\u064E\u0635\u0652\u0631\u061F", "\u062A\u064E\u0635\u0650\u0641\u064F \u0627\u0644\u0631\u0650\u0651\u0648\u064E\u0627\u064A\u064E\u0627\u062A\u064F \u0627\u0644\u0652\u0645\u064E\u0643\u0652\u062A\u064F\u0648\u0628\u064E\u0629\u064F \u0645\u064E\u062C\u064E\u0627\u0644\u0650\u0633\u064E \u0627\u0633\u0652\u062A\u0650\u0642\u0652\u0628\u064E\u0627\u0644\u064D \u0648\u064E\u0646\u064F\u0632\u064E\u0647\u064B\u0627 \u0648\u064E\u0645\u064F\u0628\u064E\u0627\u0631\u064E\u064A\u064E\u0627\u062A\u064D \u0645\u064E\u0627\u0626\u0650\u064A\u064E\u0651\u0629\u064B \u0644\u0650\u0644\u0652\u0623\u064F\u0645\u064E\u0631\u064E\u0627\u0621\u0650 \u0639\u064E\u0644\u064E\u0649 \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0652\u062D\u064E\u0648\u0652\u0636. \u0648\u064E\u062A\u064F\u0624\u064E\u0643\u0650\u0651\u062F\u064F \u0627\u0644\u0652\u0623\u064E\u0628\u0652\u062D\u064E\u0627\u062B\u064F \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064E\u0651\u0629\u064F \u0627\u0644\u062A\u064E\u0651\u0635\u0652\u0645\u0650\u064A\u0645\u064E \u0627\u0644\u0652\u0647\u064E\u0646\u0652\u062F\u064E\u0633\u0650\u064A\u064E\u0651 \u0644\u0650\u0644\u0652\u0628\u064F\u062D\u064E\u064A\u0652\u0631\u064E\u0629\u0650\u060C \u0628\u064E\u064A\u0652\u0646\u064E\u0645\u064E\u0627 \u062A\u064E\u0628\u0652\u0642\u064E\u0649 \u062A\u064E\u0641\u064E\u0627\u0635\u0650\u064A\u0644\u064F \u0627\u0644\u0652\u0639\u064F\u0631\u064F\u0648\u0636\u0650 \u0645\u064E\u0631\u0652\u0648\u0650\u064A\u064E\u0651\u0627\u062A\u064D \u062A\u064E\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "manar_donjon", "source": "https://www.qantara-med.org/public/show_document.php?do_id=458", "en": ["What are the dimensions of the Manar keep?", "The Manar keep, or donjon, has a square ground plan measuring roughly twenty meters on each side, standing on a solid stone base. Its upper walls are ruined today, so its exact original height is no longer known."], "fr": ["Quelles sont les dimensions du donjon du Manar ?", "Le donjon du Manar pr\xE9sente un plan carr\xE9 d'environ vingt m\xE8tres de c\xF4t\xE9, assis sur un massif soubassement de pierre. Ses parties hautes \xE9tant ruin\xE9es, sa hauteur d'origine exacte demeure inconnue."], "ar": ["\u0645\u064E\u0627 \u0647\u0650\u064A\u064E \u0645\u064E\u0642\u064E\u0627\u064A\u0650\u064A\u0633\u064F \u0628\u064F\u0631\u0652\u062C\u0650 \u0642\u064E\u0635\u0652\u0631\u0650 \u0627\u0644\u0652\u0645\u064E\u0646\u064E\u0627\u0631\u061F", "\u064A\u064E\u062A\u064E\u0651\u062E\u0650\u0630\u064F \u0628\u064F\u0631\u0652\u062C\u064F \u0627\u0644\u0652\u0645\u064E\u0646\u064E\u0627\u0631\u0650 \u0645\u064E\u0633\u0652\u0642\u064E\u0637\u064B\u0627 \u0645\u064F\u0631\u064E\u0628\u064E\u0651\u0639\u064B\u0627 \u064A\u064E\u0628\u0652\u0644\u064F\u063A\u064F \u0637\u064F\u0648\u0644\u064F \u0636\u0650\u0644\u0652\u0639\u0650\u0647\u0650 \u0646\u064E\u062D\u0652\u0648\u064E \u0639\u0650\u0634\u0652\u0631\u0650\u064A\u0646\u064E \u0645\u0650\u062A\u0652\u0631\u064B\u0627 \u0641\u064E\u0648\u0652\u0642\u064E \u0642\u064E\u0627\u0639\u0650\u062F\u064E\u0629\u064D \u062D\u064E\u062C\u064E\u0631\u0650\u064A\u064E\u0651\u0629\u064D \u0635\u064E\u0644\u0652\u0628\u064E\u0629. \u0648\u064E\u0646\u064E\u0638\u064E\u0631\u064B\u0627 \u0644\u0650\u062A\u064E\u0647\u064E\u062F\u064F\u0651\u0645\u0650 \u0623\u064E\u062C\u0652\u0632\u064E\u0627\u0626\u0650\u0647\u0650 \u0627\u0644\u0652\u0639\u064F\u0644\u0652\u064A\u064E\u0627\u060C \u0644\u064E\u0627 \u064A\u064F\u0639\u0652\u0631\u064E\u0641\u064F \u0627\u0631\u0652\u062A\u0650\u0641\u064E\u0627\u0639\u064F\u0647\u064F \u0627\u0644\u0652\u0623\u064E\u0635\u0652\u0644\u0650\u064A\u064F\u0651 \u0628\u0650\u062F\u0650\u0642\u064E\u0651\u0629\u064D \u062D\u064E\u062A\u064E\u0651\u0649 \u0627\u0644\u0652\u064A\u064E\u0648\u0652\u0645."] },
+  { "id": "manar_palace", "source": "https://www.academiacolecciones.com/arquitectura/inventario.php?id=AA-627_05", "en": ["Is Qasr al-Manar the same building as the mosque minaret?", "No, Qasr al-Manar is a distinct fortified palace complex on the eastern edge, not the Great Mosque's minaret. Beyond its central keep, surveys document surrounding enclosure walls, rooms, and an open court."], "fr": ["Le Qasr al-Manar est-il le m\xEAme \xE9difice que le minaret de la mosqu\xE9e ?", "Non, Qasr al-Manar est un palais fortifi\xE9 distinct \xE0 l'est du site, et non le minaret de la Grande Mosqu\xE9e. Autour de son donjon, les relev\xE9s montrent des murs d'enceinte, des salles et une cour."], "ar": ["\u0647\u064E\u0644\u0652 \u0642\u064E\u0635\u0652\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0646\u064E\u0627\u0631\u0650 \u0647\u064F\u0648\u064E \u0646\u064E\u0641\u0652\u0633\u064F\u0647\u064F \u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u064F \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u061F", "\u0644\u064E\u0627\u060C \u0641\u064E\u0642\u064E\u0635\u0652\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0646\u064E\u0627\u0631\u0650 \u0645\u064E\u062C\u0652\u0645\u064E\u0639\u064C \u0642\u064E\u0635\u0652\u0631\u0650\u064A\u064C\u0651 \u0645\u064F\u062D\u064E\u0635\u064E\u0651\u0646\u064C \u0645\u064F\u0633\u0652\u062A\u064E\u0642\u0650\u0644\u064C\u0651 \u0634\u064E\u0631\u0652\u0642\u064E \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u0650\u060C \u0648\u064E\u0644\u064E\u064A\u0652\u0633\u064E \u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u064E \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u0650 \u0627\u0644\u0652\u0643\u064E\u0628\u0650\u064A\u0631. \u0648\u064E\u0625\u0650\u0644\u064E\u0649 \u062C\u064E\u0627\u0646\u0650\u0628\u0650 \u0628\u064F\u0631\u0652\u062C\u0650\u0647\u0650\u060C \u062A\u064F\u0648\u064E\u062B\u0650\u0651\u0642\u064F \u0627\u0644\u0652\u0645\u064F\u0633\u064F\u0648\u062D\u064F \u0623\u064E\u0633\u0652\u0648\u064E\u0627\u0631\u064B\u0627 \u0645\u064F\u062D\u0650\u064A\u0637\u064E\u0629\u064B \u0648\u064E\u063A\u064F\u0631\u064E\u0641\u064B\u0627 \u0648\u064E\u0633\u064E\u0627\u062D\u064E\u0629\u064B \u062F\u064E\u0627\u062E\u0650\u0644\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "salam_palace", "source": "https://archive.org/details/lakalaadesbeniha00beyl", "en": ["Where was the Palace of Peace located?", "The Palace of Peace, or Qasr al-Salam, is placed on site plans in the western sector of the city near Bab al-Djenan. Far fewer architectural details survive there than at the Lake or Manar palaces."], "fr": ["O\xF9 se situait le palais du Salut ?", "Le palais du Salut, ou Qasr al-Salam, figure sur les plans du site dans le secteur ouest, pr\xE8s de Bab el-Djenan. Il y subsiste bien moins de d\xE9tails architecturaux qu'au palais du Lac ou au Manar."], "ar": ["\u0623\u064E\u064A\u0652\u0646\u064E \u0643\u064E\u0627\u0646\u064E \u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064F \u0642\u064E\u0635\u0652\u0631\u0650 \u0627\u0644\u0633\u064E\u0651\u0644\u064E\u0627\u0645\u061F", "\u064A\u064E\u0638\u0652\u0647\u064E\u0631\u064F \u0642\u064E\u0635\u0652\u0631\u064F \u0627\u0644\u0633\u064E\u0651\u0644\u064E\u0627\u0645\u0650 \u0641\u0650\u064A \u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064E\u0627\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u0650 \u0636\u0650\u0645\u0652\u0646\u064E \u0627\u0644\u0652\u0642\u0650\u0637\u064E\u0627\u0639\u0650 \u0627\u0644\u0652\u063A\u064E\u0631\u0652\u0628\u0650\u064A\u0650\u0651 \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u0650 \u0628\u0650\u0627\u0644\u0652\u0642\u064F\u0631\u0652\u0628\u0650 \u0645\u0650\u0646\u0652 \u0628\u064E\u0627\u0628\u0650 \u0627\u0644\u0652\u062C\u0650\u0646\u064E\u0627\u0646. \u0648\u064E\u0644\u064E\u0645\u0652 \u064A\u064E\u0628\u0652\u0642\u064E \u0645\u0650\u0646\u0652\u0647\u064F \u0633\u0650\u0648\u064E\u0649 \u062A\u064E\u0641\u064E\u0627\u0635\u0650\u064A\u0644\u064E \u0645\u0650\u0639\u0652\u0645\u064E\u0627\u0631\u0650\u064A\u064E\u0651\u0629\u064D \u0642\u064E\u0644\u0650\u064A\u0644\u064E\u0629\u064D \u0645\u064F\u0642\u064E\u0627\u0631\u064E\u0646\u064E\u0629\u064B \u0628\u0650\u0642\u064E\u0635\u0652\u0631\u064E\u064A\u0650 \u0627\u0644\u0652\u0628\u064E\u062D\u0652\u0631\u0650 \u0648\u064E\u0627\u0644\u0652\u0645\u064E\u0646\u064E\u0627\u0631."] },
+  { "id": "star_palace", "source": "https://archive.org/details/lakalaadesbeniha00beyl", "en": ["What do we know about the Palace of the Star?", "Medieval sources mention a Palace of the Star, or Qasr al-Kawkab, among the royal residences of the Qal'at. However, its exact boundaries and attribution on the ground remain uncertain in modern archaeological surveys."], "fr": ["Que sait-on du palais de l'\xC9toile ?", "Les textes m\xE9di\xE9vaux citent un palais de l'\xC9toile, ou Qasr al-Kawkab, parmi les demeures princi\xE8res de la Kal\xE2a. Toutefois, son emprise exacte et son identification pr\xE9cise sur le terrain restent incertaines."], "ar": ["\u0645\u064E\u0627\u0630\u064E\u0627 \u0646\u064E\u0639\u0652\u0631\u0650\u0641\u064F \u0639\u064E\u0646\u0652 \u0642\u064E\u0635\u0652\u0631\u0650 \u0627\u0644\u0652\u0643\u064E\u0648\u0652\u0643\u064E\u0628\u061F", "\u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651\u0629\u064F \u0642\u064E\u0635\u0652\u0631\u064E \u0627\u0644\u0652\u0643\u064E\u0648\u0652\u0643\u064E\u0628\u0650 \u0636\u0650\u0645\u0652\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u0642\u064E\u0627\u0631\u0650\u0651 \u0627\u0644\u0652\u0623\u064E\u0645\u0650\u064A\u0631\u0650\u064A\u064E\u0651\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629. \u063A\u064E\u064A\u0652\u0631\u064E \u0623\u064E\u0646\u064E\u0651 \u062D\u064F\u062F\u064F\u0648\u062F\u064E\u0647\u064F \u0627\u0644\u062F\u064E\u0651\u0642\u0650\u064A\u0642\u064E\u0629\u064E \u0648\u064E\u0646\u0650\u0633\u0652\u0628\u064E\u062A\u064E\u0647\u064F \u0627\u0644\u0652\u0645\u064E\u064A\u0652\u062F\u064E\u0627\u0646\u0650\u064A\u064E\u0651\u0629\u064E \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0652\u0623\u064E\u0631\u0652\u0636\u0650 \u0644\u064E\u0627 \u062A\u064E\u0632\u064E\u0627\u0644\u064F \u063A\u064E\u064A\u0652\u0631\u064E \u0645\u064E\u062D\u0652\u0633\u064F\u0648\u0645\u064E\u0629\u064D \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064F\u0633\u064F\u0648\u062D\u0650 \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "hammam", "source": "https://www.qantara-med.org/public/show_document.php?do_id=456&lang=fr", "en": ["Were public or palace baths found at the Qal'at?", "Archaeological investigations uncovered indications of bathhouse structures, or hammams, integrated into the palace quarters. Because only partial remains survive, historians avoid proposing complete room-by-room floor plans."], "fr": ["A-t-on retrouv\xE9 des bains ou hammams \xE0 la Kal\xE2a ?", "Les recherches arch\xE9ologiques ont r\xE9v\xE9l\xE9 des indices de bains, ou hammams, associ\xE9s aux quartiers palatiaux. Seuls des vestiges partiels subsistant, les sp\xE9cialistes \xE9vitent de restituer un plan complet d\xE9taill\xE9."], "ar": ["\u0647\u064E\u0644\u0650 \u0627\u0643\u0652\u062A\u064F\u0634\u0650\u0641\u064E\u062A\u0652 \u062D\u064E\u0645\u064E\u0651\u0627\u0645\u064E\u0627\u062A\u064C \u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064E\u0651\u0629\u064C \u0641\u0650\u064A \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u0643\u064E\u0634\u064E\u0641\u064E\u062A\u0650 \u0627\u0644\u0652\u0623\u064E\u0628\u0652\u062D\u064E\u0627\u062B\u064F \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064E\u0651\u0629\u064F \u0639\u064E\u0646\u0652 \u062F\u064E\u0644\u064E\u0627\u0626\u0650\u0644\u064E \u0644\u0650\u0648\u064F\u062C\u064F\u0648\u062F\u0650 \u062D\u064E\u0645\u064E\u0651\u0627\u0645\u064E\u0627\u062A\u064D \u0645\u064F\u0644\u0652\u062D\u064E\u0642\u064E\u0629\u064D \u0628\u0650\u0627\u0644\u0652\u0623\u064E\u062D\u0652\u064A\u064E\u0627\u0621\u0650 \u0627\u0644\u0652\u0642\u064E\u0635\u0652\u0631\u0650\u064A\u064E\u0651\u0629. \u0648\u064E\u0628\u0650\u0633\u064E\u0628\u064E\u0628\u0650 \u062A\u064E\u0628\u064E\u0642\u0650\u0651\u064A \u0623\u064E\u062C\u0652\u0632\u064E\u0627\u0621\u064D \u0645\u064E\u062D\u0652\u062F\u064F\u0648\u062F\u064E\u0629\u064D \u0641\u064E\u0642\u064E\u0637\u0652\u060C \u064A\u064E\u062A\u064E\u062C\u064E\u0646\u064E\u0651\u0628\u064F \u0627\u0644\u0652\u0628\u064E\u0627\u062D\u0650\u062B\u064F\u0648\u0646\u064E \u0631\u064E\u0633\u0652\u0645\u064E \u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064E\u0627\u062A\u064D \u062A\u064E\u0641\u0652\u0635\u0650\u064A\u0644\u0650\u064A\u064E\u0651\u0629\u064D \u0645\u064F\u0641\u0652\u062A\u064E\u0631\u064E\u0636\u064E\u0629\u064D \u0644\u0650\u063A\u064F\u0631\u064E\u0641\u0650\u0647\u064E\u0627."] },
+  { "id": "clothes", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["What did people wear here?", "Medieval geographer al-Idrisi records that residents wore kisa wraps noted for fine weaving. Because no complete garments survive on site, a full everyday outfit cannot be reconstructed with certainty."], "fr": ["Que portaient les habitants ici ?", "Le g\xE9ographe al-Idrisi rapporte que les habitants portaient des kisa, des draps au tissage fin. Aucun v\xEAtement complet ne subsistant sur place, une tenue quotidienne enti\xE8re ne peut \xEAtre restitu\xE9e avec certitude."], "ar": ["\u0645\u064E\u0627\u0630\u064E\u0627 \u0643\u064E\u0627\u0646\u064E \u064A\u064E\u0631\u0652\u062A\u064E\u062F\u0650\u064A \u0627\u0644\u0633\u064F\u0651\u0643\u064E\u0651\u0627\u0646\u064F \u0647\u064F\u0646\u064E\u0627\u061F", "\u064A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u062C\u064F\u063A\u0652\u0631\u064E\u0627\u0641\u0650\u064A\u064F\u0651 \u0627\u0644\u0652\u0625\u0650\u062F\u0652\u0631\u0650\u064A\u0633\u0650\u064A\u064F\u0651 \u0623\u064E\u0646\u064E\u0651 \u0627\u0644\u0633\u064F\u0651\u0643\u064E\u0651\u0627\u0646\u064E \u0643\u064E\u0627\u0646\u064F\u0648\u0627 \u064A\u064E\u0631\u0652\u062A\u064E\u062F\u064F\u0648\u0646\u064E \u0623\u064E\u0643\u0652\u0633\u0650\u064A\u064E\u0629\u064B \u062A\u064F\u0639\u0652\u0631\u064E\u0641\u064F \u0628\u0650\u062C\u064E\u0648\u0652\u062F\u064E\u0629\u0650 \u0646\u064E\u0633\u0652\u062C\u0650\u0647\u064E\u0627. \u0648\u064E\u0644\u0650\u0623\u064E\u0646\u064E\u0651\u0647\u064F \u0644\u064E\u0645\u0652 \u062A\u064E\u0628\u0652\u0642\u064E \u0645\u064E\u0644\u064E\u0627\u0628\u0650\u0633\u064F \u0643\u064E\u0627\u0645\u0650\u0644\u064E\u0629\u064C \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u060C \u0644\u064E\u0627 \u064A\u064F\u0645\u0652\u0643\u0650\u0646\u064F \u0625\u0650\u0639\u064E\u0627\u062F\u064E\u0629\u064F \u062A\u064E\u0635\u064E\u0648\u064F\u0651\u0631\u0650 \u0632\u0650\u064A\u064D\u0651 \u064A\u064E\u0648\u0652\u0645\u0650\u064A\u064D\u0651 \u0645\u064F\u062A\u064E\u0643\u064E\u0627\u0645\u0650\u0644\u064D \u0628\u0650\u062F\u0650\u0642\u064E\u0651\u0629."] },
+  { "id": "textile_work", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["Were textiles made in the city?", "Written accounts by al-Idrisi praise the city's fine woven wraps and thick felt saddle cloths. These crafts are known from texts rather than preserved fabric remains in the ruins."], "fr": ["Fabriquait-on des textiles dans la cit\xE9 ?", "Les \xE9crits d'al-Idrisi vantent les fins voiles tiss\xE9s et les feutres de selle \xE9pais de la ville. Ces savoir-faire sont connus par les textes plut\xF4t que par des tissus conserv\xE9s."], "ar": ["\u0647\u064E\u0644\u0652 \u0643\u064E\u0627\u0646\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u0646\u0652\u0633\u064F\u0648\u062C\u064E\u0627\u062A\u064F \u062A\u064F\u0635\u0652\u0646\u064E\u0639\u064F \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u061F", "\u062A\u064E\u0635\u0650\u0641\u064F \u0646\u064F\u0635\u064F\u0648\u0635\u064F \u0627\u0644\u0652\u0625\u0650\u062F\u0652\u0631\u0650\u064A\u0633\u0650\u064A\u0650\u0651 \u0623\u064E\u0643\u0652\u0633\u0650\u064A\u064E\u0629\u064B \u0631\u064E\u0641\u0650\u064A\u0639\u064E\u0629\u064B \u0648\u064E\u0644\u064F\u0628\u064F\u0648\u062F\u064B\u0627 \u0645\u064E\u062A\u0650\u064A\u0646\u064E\u0629\u064B \u0644\u0650\u0644\u0633\u064F\u0651\u0631\u064F\u0648\u062C\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629. \u062A\u064E\u0639\u0652\u062A\u064E\u0645\u0650\u062F\u064F \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0652\u0645\u064E\u0639\u0652\u0631\u0650\u0641\u064E\u0629\u064F \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0631\u0650\u0651\u0648\u064E\u0627\u064A\u064E\u0627\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u0643\u0652\u062A\u064F\u0648\u0628\u064E\u0629\u0650 \u0644\u064E\u0627 \u0639\u064E\u0644\u064E\u0649 \u0628\u064E\u0642\u064E\u0627\u064A\u064E\u0627 \u0623\u064E\u0642\u0652\u0645\u0650\u0634\u064E\u0629\u064D \u0645\u064E\u062D\u0652\u0641\u064F\u0648\u0638\u064E\u0629."] },
+  { "id": "travel", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["How did people travel to and around Qal'at?", "Within the steep mountain city, moving on foot or using horses and pack animals is plausible given the terrain. Medieval sources also document long-distance trade caravans reaching the city."], "fr": ["Comment se d\xE9pla\xE7ait-on vers et dans la Qal'a ?", "Dans cette cit\xE9 escarp\xE9e, se d\xE9placer \xE0 pied ou avec des chevaux et des b\xEAtes de somme para\xEEt plausible vu le relief. Les sources m\xE9di\xE9vales attestent aussi l'arriv\xE9e de caravanes marchandes."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0643\u064E\u0627\u0646\u064E \u0627\u0644\u062A\u064E\u0651\u0646\u064E\u0642\u064F\u0651\u0644\u064F \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u0650 \u0648\u064E\u062F\u064E\u0627\u062E\u0650\u0644\u064E\u0647\u064E\u0627\u061F", "\u0641\u0650\u064A \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u0650 \u0627\u0644\u0652\u062C\u064E\u0628\u064E\u0644\u0650\u064A\u064E\u0651\u0629\u0650 \u0627\u0644\u0652\u0648\u064E\u0639\u0652\u0631\u064E\u0629\u0650\u060C \u064A\u064F\u0631\u064E\u062C\u064E\u0651\u062D\u064F \u0627\u0644\u062A\u064E\u0651\u0646\u064E\u0642\u064F\u0651\u0644\u064F \u0645\u064E\u0634\u0652\u064A\u064B\u0627 \u0623\u064E\u0648\u0652 \u0628\u0650\u0627\u0633\u0652\u062A\u0650\u062E\u0652\u062F\u064E\u0627\u0645\u0650 \u0627\u0644\u0652\u062E\u064E\u064A\u0652\u0644\u0650 \u0648\u064E\u0627\u0644\u062F\u064E\u0651\u0648\u064E\u0627\u0628\u0651. \u0643\u064E\u0645\u064E\u0627 \u062A\u064F\u0648\u064E\u062B\u0650\u0651\u0642\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651\u0629\u064F \u0648\u064F\u0635\u064F\u0648\u0644\u064E \u0642\u064E\u0648\u064E\u0627\u0641\u0650\u0644\u064E \u062A\u0650\u062C\u064E\u0627\u0631\u0650\u064A\u064E\u0651\u0629\u064D \u0628\u064E\u0639\u0650\u064A\u062F\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u064E\u0649 \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629."] },
+  { "id": "caravan_origins", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["Where did trade caravans come from?", "Medieval chronicles report caravans arriving from across the Maghreb, Egypt, the Levant, and Iraq. These wide trade links come from written histories rather than surviving road markers."], "fr": ["D'o\xF9 venaient les caravanes marchandes ?", "Les chroniques m\xE9di\xE9vales signalent des caravanes venues du Maghreb, d'\xC9gypte, du Levant et d'Irak. Ces \xE9changes lointains reposent sur les textes et non sur des bornes conserv\xE9es."], "ar": ["\u0645\u0650\u0646\u0652 \u0623\u064E\u064A\u0652\u0646\u064E \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u062A\u064E\u0623\u0652\u062A\u0650\u064A \u0627\u0644\u0652\u0642\u064E\u0648\u064E\u0627\u0641\u0650\u0644\u064F \u0627\u0644\u062A\u0650\u0651\u062C\u064E\u0627\u0631\u0650\u064A\u064E\u0651\u0629\u061F", "\u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651\u0629\u064F \u0648\u064F\u0641\u064F\u0648\u062F\u064E \u0642\u064E\u0648\u064E\u0627\u0641\u0650\u0644\u064E \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u063A\u0652\u0631\u0650\u0628\u0650 \u0648\u064E\u0645\u0650\u0635\u0652\u0631\u064E \u0648\u064E\u0627\u0644\u0634\u064E\u0651\u0627\u0645\u0650 \u0648\u064E\u0627\u0644\u0652\u0639\u0650\u0631\u064E\u0627\u0642. \u062A\u064E\u0633\u0652\u062A\u064E\u0646\u0650\u062F\u064F \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0631\u064E\u0651\u0648\u064E\u0627\u0628\u0650\u0637\u064F \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0631\u0650\u0651\u0648\u064E\u0627\u064A\u064E\u0627\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u0643\u0652\u062A\u064F\u0648\u0628\u064E\u0629\u0650 \u0644\u064E\u0627 \u0625\u0650\u0644\u064E\u0649 \u0645\u064E\u0639\u064E\u0627\u0644\u0650\u0645\u064E \u0637\u064F\u0631\u064F\u0642\u064D \u0628\u064E\u0627\u0642\u0650\u064A\u064E\u0629."] },
+  { "id": "markets_where", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["Where were the city markets located?", "Texts mention busy markets, and scholars suggest they may have stood on the southern terraces or near the Great Mosque. These locations remain hypotheses until further excavation confirms them."], "fr": ["O\xF9 se trouvaient les march\xE9s de la ville ?", "Les textes \xE9voquent des souks actifs, et les chercheurs proposent les terrasses sud ou les abords de la Grande Mosqu\xE9e. Ces emplacements restent des hypoth\xE8ses sans fouille d\xE9cisive."], "ar": ["\u0623\u064E\u064A\u0652\u0646\u064E \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u062A\u064E\u0642\u064E\u0639\u064F \u0623\u064E\u0633\u0652\u0648\u064E\u0627\u0642\u064F \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u061F", "\u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0646\u064F\u0651\u0635\u064F\u0648\u0635\u064F \u0623\u064E\u0633\u0652\u0648\u064E\u0627\u0642\u064B\u0627 \u0646\u064E\u0634\u0650\u0637\u064E\u0629\u064B\u060C \u0648\u064E\u064A\u064E\u0631\u0652\u062C\u0650\u062D\u064F \u0627\u0644\u0652\u0628\u064E\u0627\u062D\u0650\u062B\u064F\u0648\u0646\u064E \u0648\u064F\u062C\u064F\u0648\u062F\u064E\u0647\u064E\u0627 \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0652\u0645\u064F\u062F\u064E\u0631\u064E\u0651\u062C\u064E\u0627\u062A\u0650 \u0627\u0644\u0652\u062C\u064E\u0646\u064F\u0648\u0628\u0650\u064A\u064E\u0651\u0629\u0650 \u0623\u064E\u0648\u0652 \u0642\u064F\u0631\u0652\u0628\u064E \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u0650 \u0627\u0644\u0652\u0643\u064E\u0628\u0650\u064A\u0631. \u062A\u064E\u0628\u0652\u0642\u064E\u0649 \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0652\u0645\u064E\u0648\u064E\u0627\u0642\u0650\u0639\u064F \u0641\u064E\u0631\u064E\u0636\u0650\u064A\u064E\u0651\u0627\u062A\u064D \u0628\u064E\u062D\u0652\u062A\u064E\u0629\u064B \u062F\u064F\u0648\u0646\u064E \u062A\u064E\u0623\u0652\u0643\u0650\u064A\u062F\u064D \u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064D\u0651 \u0642\u064E\u0627\u0637\u0650\u0639."] },
+  { "id": "grain_storage", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["How was grain stored in Qal'at?", "Al-Idrisi writes that residents kept wheat in underground silos for long-term storage. While this practice is documented in writing, no specific preserved silo is mapped in this model."], "fr": ["Comment stockait-on les c\xE9r\xE9ales \xE0 la Qal'a ?", "Al-Idrisi rapporte que les habitants conservaient le bl\xE9 dans des silos souterrains. Si cette pratique est attest\xE9e par \xE9crit, aucun silo conserv\xE9 n'est localis\xE9 dans cette maquette."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0643\u064E\u0627\u0646\u064E \u064A\u064F\u062E\u064E\u0632\u064E\u0651\u0646\u064F \u0627\u0644\u0652\u062D\u064E\u0628\u064F\u0651 \u0641\u0650\u064A \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u061F", "\u064A\u064E\u0635\u0650\u0641\u064F \u0627\u0644\u0652\u0625\u0650\u062F\u0652\u0631\u0650\u064A\u0633\u0650\u064A\u064F\u0651 \u062A\u064E\u062E\u0652\u0632\u0650\u064A\u0646\u064E \u0627\u0644\u0633\u064F\u0651\u0643\u064E\u0651\u0627\u0646\u0650 \u0644\u0650\u0644\u0652\u0642\u064E\u0645\u0652\u062D\u0650 \u0641\u0650\u064A \u0645\u064E\u0637\u064E\u0627\u0645\u0650\u064A\u0631\u064E \u062A\u064E\u062D\u0652\u062A\u064E \u0627\u0644\u0652\u0623\u064E\u0631\u0652\u0636. \u0648\u064E\u0645\u064E\u0639\u064E \u062A\u064E\u0648\u0652\u062B\u0650\u064A\u0642\u0650 \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0637\u064E\u0651\u0631\u0650\u064A\u0642\u064E\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0646\u064F\u0651\u0635\u064F\u0648\u0635\u0650\u060C \u0644\u064E\u0627 \u064A\u064F\u0645\u0652\u0646\u064E\u062D\u064F \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0646\u064E\u0651\u0645\u064F\u0648\u0630\u064E\u062C\u064F \u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064B\u0627 \u0645\u064F\u062D\u064E\u062F\u064E\u0651\u062F\u064B\u0627 \u0644\u0650\u0645\u064E\u0637\u0652\u0645\u064F\u0648\u0631\u064E\u0629\u064D \u0628\u064E\u0627\u0642\u0650\u064A\u064E\u0629."] },
+  { "id": "homes", "source": "https://whc.unesco.org/en/list/102/", "en": ["What were ordinary houses like?", "Excavations focused mainly on the palaces and Great Mosque, leaving most domestic house plans uncertain. Ordinary families did not live in the lavishly decorated residences of the rulers."], "fr": ["\xC0 quoi ressemblaient les maisons ordinaires ?", "Les fouilles ont surtout \xE9tudi\xE9 les palais et la Grande Mosqu\xE9e, laissant la plupart des plans domestiques incertains. Toutes les familles ne vivaient pas dans de riches demeures orn\xE9es."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0645\u064E\u0646\u064E\u0627\u0632\u0650\u0644\u064F \u0627\u0644\u0652\u0639\u064E\u0627\u0645\u064E\u0651\u0629\u0650 \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u061F", "\u0631\u064E\u0643\u064E\u0651\u0632\u064E\u062A\u0650 \u0627\u0644\u0652\u062D\u064E\u0641\u0652\u0631\u0650\u064A\u064E\u0651\u0627\u062A\u064F \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0652\u0642\u064F\u0635\u064F\u0648\u0631\u0650 \u0648\u064E\u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u0650 \u0627\u0644\u0652\u0643\u064E\u0628\u0650\u064A\u0631\u0650\u060C \u0644\u0650\u0630\u064E\u0627 \u062A\u064E\u0628\u0652\u0642\u064E\u0649 \u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064E\u0627\u062A\u064F \u0623\u064E\u063A\u0652\u0644\u064E\u0628\u0650 \u0627\u0644\u0652\u0645\u064E\u0633\u064E\u0627\u0643\u0650\u0646\u0650 \u063A\u064E\u064A\u0652\u0631\u064E \u0645\u064F\u0624\u064E\u0643\u064E\u0651\u062F\u064E\u0629. \u0648\u064E\u0644\u064E\u0645\u0652 \u062A\u064E\u0643\u064F\u0646\u0652 \u062C\u064E\u0645\u0650\u064A\u0639\u064F \u0627\u0644\u0652\u0623\u064F\u0633\u064E\u0631\u0650 \u062A\u064E\u0639\u0650\u064A\u0634\u064F \u0641\u0650\u064A \u062F\u064F\u0648\u0631\u064D \u0641\u064E\u062E\u0652\u0645\u064E\u0629\u064D \u0645\u064F\u0632\u064E\u062E\u0652\u0631\u064E\u0641\u064E\u0629."] },
+  { "id": "meals", "source": "https://www.asadlis-amazigh.com/fr/wp-content/uploads/livres/La%20berberie%20orientale%20sous%20les%20Zirides%202.pdf#page=91", "en": ["What did people eat daily?", "Historical records mention abundant wheat around the city. However, limited archaeological food evidence prevents reconstructing full daily menus or exact recipes."], "fr": ["Que mangeait-on au quotidien ?", "Les r\xE9cits historiques mentionnent l'abondance du bl\xE9 autour de la cit\xE9. Toutefois, le peu de vestiges alimentaires emp\xEAche de restituer des repas quotidiens complets ou des recettes exactes."], "ar": ["\u0645\u064E\u0627\u0630\u064E\u0627 \u0643\u064E\u0627\u0646\u064E \u064A\u064E\u0623\u0652\u0643\u064F\u0644\u064F \u0627\u0644\u0633\u064F\u0651\u0643\u064E\u0651\u0627\u0646\u064F \u064A\u064E\u0648\u0652\u0645\u0650\u064A\u064B\u0651\u0627\u061F", "\u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0631\u0650\u0651\u0648\u064E\u0627\u064A\u064E\u0627\u062A\u064F \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651\u0629\u064F \u0648\u064E\u0641\u0652\u0631\u064E\u0629\u064E \u0627\u0644\u0652\u0642\u064E\u0645\u0652\u062D\u0650 \u0641\u0650\u064A \u0645\u064F\u062D\u0650\u064A\u0637\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629. \u063A\u064E\u064A\u0652\u0631\u064E \u0623\u064E\u0646\u064E\u0651 \u0645\u064E\u062D\u0652\u062F\u064F\u0648\u062F\u0650\u064A\u064E\u0651\u0629\u064E \u0627\u0644\u0652\u0623\u064E\u062F\u0650\u0644\u064E\u0651\u0629\u0650 \u0627\u0644\u0652\u063A\u0650\u0630\u064E\u0627\u0626\u0650\u064A\u064E\u0651\u0629\u0650 \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064E\u0651\u0629\u0650 \u0644\u064E\u0627 \u062A\u064E\u0633\u0652\u0645\u064E\u062D\u064F \u0628\u0650\u0627\u0633\u0652\u062A\u0650\u0639\u064E\u0627\u062F\u064E\u0629\u0650 \u0627\u0644\u0652\u0648\u064E\u062C\u064E\u0628\u064E\u0627\u062A\u0650 \u0627\u0644\u0652\u064A\u064E\u0648\u0652\u0645\u0650\u064A\u064E\u0651\u0629\u0650 \u0623\u064E\u0648\u0650 \u0627\u0644\u0652\u0648\u064E\u0635\u064E\u0641\u064E\u0627\u062A\u0650 \u0627\u0644\u062F\u064E\u0651\u0642\u0650\u064A\u0642\u064E\u0629."] },
+  { "id": "inhabitants", "source": "https://www.qantara-med.org/public/show_document.php?do_id=456&lang=fr", "en": ["Who lived in Qal'at Bani Hammad?", "The Hammadid ruling lineage founded the capital, while texts record residents including families transferred from M'sila and Hamza. No census or exact population shares are preserved."], "fr": ["Qui habitait \xE0 la Qal'a des B\xE9ni Hammad ?", "La lign\xE9e hammadide fonda la capitale, et les textes signalent des habitants d\xE9plac\xE9s depuis M'sila et Hamza. Aucun recensement ni pourcentage d\xE9mographique pr\xE9cis n'est conserv\xE9."], "ar": ["\u0645\u064E\u0646\u0652 \u0633\u064E\u0643\u064E\u0646\u064E \u0641\u0650\u064A \u0642\u064E\u0644\u0652\u0639\u064E\u0629\u0650 \u0628\u064E\u0646\u0650\u064A \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u061F", "\u0623\u064E\u0633\u064E\u0651\u0633\u064E\u062A\u0652\u0647\u064E\u0627 \u0627\u0644\u0633\u064F\u0651\u0644\u064E\u0627\u0644\u064E\u0629\u064F \u0627\u0644\u0652\u062D\u064E\u0645\u064E\u0651\u0627\u062F\u0650\u064A\u064E\u0651\u0629\u064F\u060C \u0648\u064E\u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0646\u064E\u0642\u0652\u0644\u064E \u0633\u064F\u0643\u064E\u0651\u0627\u0646\u064D \u0625\u0650\u0644\u064E\u064A\u0652\u0647\u064E\u0627 \u0645\u0650\u0646\u0652 \u0645\u064E\u062F\u0650\u064A\u0646\u064E\u062A\u064E\u064A\u0650 \u0627\u0644\u0652\u0645\u064E\u0633\u0650\u064A\u0644\u064E\u0629\u0650 \u0648\u064E\u062D\u064E\u0645\u0652\u0632\u064E\u0629. \u0648\u064E\u0644\u064E\u0627 \u062A\u064F\u0648\u062C\u064E\u062F\u064F \u0625\u0650\u062D\u0652\u0635\u064E\u0627\u0621\u064E\u0627\u062A\u064C \u0623\u064E\u0648\u0652 \u0646\u0650\u0633\u064E\u0628\u064C \u0645\u0650\u0626\u064E\u0648\u0650\u064A\u064E\u0651\u0629\u064C \u062F\u064E\u0642\u0650\u064A\u0642\u064E\u0629\u064C \u0644\u0650\u062A\u064E\u0631\u0652\u0643\u0650\u064A\u0628\u064E\u0629\u0650 \u0627\u0644\u0633\u064F\u0651\u0643\u064E\u0651\u0627\u0646."] },
+  { "id": "scholars", "source": "https://www.qantara-med.org/public/show_document.php?do_id=456&lang=fr", "en": ["Were scholars active in the city?", "Historical records note scholars at Qal'at, including the grammarian Ibn al-Nahwi and Abd al-Rahim ibn Ishaq. Their exact teaching rooms have not been identified in the ruins."], "fr": ["Des savants fr\xE9quentaient-ils la cit\xE9 ?", "Les sources citent des lettr\xE9s \xE0 la Qal'a, dont le grammairien Ibn al-Nahwi et Abd al-Rahim ibn Ishaq. Leurs lieux d'enseignement pr\xE9cis ne sont pas identifi\xE9s dans les ruines."], "ar": ["\u0647\u064E\u0644\u0652 \u0646\u064E\u0634\u0650\u0637\u064E \u0627\u0644\u0652\u0639\u064F\u0644\u064E\u0645\u064E\u0627\u0621\u064F \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u061F", "\u062A\u064E\u0630\u0652\u0643\u064F\u0631\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0639\u064F\u0644\u064E\u0645\u064E\u0627\u0621\u064E \u0641\u0650\u064A \u0627\u0644\u0652\u0642\u064E\u0644\u0652\u0639\u064E\u0629\u0650\u060C \u0645\u0650\u0646\u0652\u0647\u064F\u0645\u064F \u0627\u0644\u0646\u064E\u0651\u062D\u0652\u0648\u0650\u064A\u064F\u0651 \u0627\u0628\u0652\u0646\u064F \u0627\u0644\u0646\u064E\u0651\u062D\u0652\u0648\u0650\u064A\u0650\u0651 \u0648\u064E\u0639\u064E\u0628\u0652\u062F\u064F \u0627\u0644\u0631\u064E\u0651\u062D\u0650\u064A\u0645\u0650 \u0628\u0652\u0646\u064F \u0625\u0650\u0633\u0652\u062D\u064E\u0627\u0642. \u0648\u064E\u0644\u064E\u0645\u0652 \u062A\u064F\u062D\u064E\u062F\u064E\u0651\u062F\u0652 \u0642\u064E\u0627\u0639\u064E\u0627\u062A\u064F \u062A\u064E\u062F\u0652\u0631\u0650\u064A\u0633\u0650\u0647\u0650\u0645\u0652 \u0628\u0650\u062F\u0650\u0642\u064E\u0651\u0629\u064D \u0641\u0650\u064A \u0627\u0644\u0652\u0623\u064E\u0637\u0652\u0644\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u062D\u064E\u0627\u0644\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "workshops", "source": "https://www.persee.fr/doc/antaf_0066-4871_2004_num_40_1_1392?pageId=T1_271", "en": ["What craft workshops existed here?", "Glazed ceramics and carved stucco found on site show active building and craft traditions. Still, not every luxury ceramic or ornament recovered there was necessarily made locally."], "fr": ["Quels ateliers artisanaux existaient ici ?", "Les c\xE9ramiques gla\xE7ur\xE9es et stucs sculpt\xE9s retrouv\xE9s sur place t\xE9moignent d'actifs m\xE9tiers du b\xE2ti et du d\xE9cor. Pourtant, chaque pi\xE8ce luxueuse d\xE9couverte n'a pas forc\xE9ment \xE9t\xE9 fabriqu\xE9e localement."], "ar": ["\u0645\u064E\u0627 \u0647\u0650\u064A\u064E \u0627\u0644\u0652\u062D\u0650\u0631\u064E\u0641\u064F \u0627\u0644\u064E\u0651\u062A\u0650\u064A \u0648\u064F\u062C\u0650\u062F\u064E\u062A\u0652 \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u061F", "\u062A\u064E\u062F\u064F\u0644\u064F\u0651 \u0628\u064E\u0642\u064E\u0627\u064A\u064E\u0627 \u0627\u0644\u0652\u062E\u064E\u0632\u064E\u0641\u0650 \u0627\u0644\u0652\u0645\u064F\u0632\u064E\u062C\u064E\u0651\u062C\u0650 \u0648\u064E\u0627\u0644\u0652\u062C\u0650\u0635\u0650\u0651 \u0627\u0644\u0652\u0645\u064E\u0646\u0652\u0642\u064F\u0648\u0634\u0650 \u0639\u064E\u0644\u064E\u0649 \u062D\u0650\u0631\u064E\u0641\u064D \u0646\u064E\u0634\u0650\u0637\u064E\u0629\u064D \u0641\u0650\u064A \u0627\u0644\u0652\u0628\u0650\u0646\u064E\u0627\u0621\u0650 \u0648\u064E\u0627\u0644\u0632\u064E\u0651\u062E\u0652\u0631\u064E\u0641\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u0650\u0639\u0652\u0645\u064E\u0627\u0631\u0650\u064A\u064E\u0651\u0629. \u0645\u064E\u0639\u064E \u0630\u064E\u0644\u0650\u0643\u064E\u060C \u0644\u064E\u0627 \u064A\u064F\u0645\u0652\u0643\u0650\u0646\u064F \u0627\u0644\u0652\u062C\u064E\u0632\u0652\u0645\u064F \u0628\u0650\u0623\u064E\u0646\u064E\u0651 \u0643\u064F\u0644\u064E\u0651 \u0642\u0650\u0637\u0652\u0639\u064E\u0629\u064D \u0641\u064E\u0627\u062E\u0650\u0631\u064E\u0629\u064D \u0639\u064F\u062B\u0650\u0631\u064E \u0639\u064E\u0644\u064E\u064A\u0652\u0647\u064E\u0627 \u0635\u064F\u0646\u0650\u0639\u064E\u062A\u0652 \u0645\u064E\u062D\u064E\u0644\u0650\u0651\u064A\u064B\u0651\u0627."] },
+  { "id": "water_city", "source": "https://www.persee.fr/doc/antaf_0066-4871_2004_num_40_1_1392?pageId=T1_271", "en": ["How did the city manage water?", "Archaeological remains document water channels, basins, and cisterns built across the city slopes. However, neither the full city-wide distribution network nor how all runoff was captured is completely verified."], "fr": ["Comment la ville g\xE9rait-elle l'eau ?", "Les vestiges arch\xE9ologiques attestent des canaux, bassins et citernes am\xE9nag\xE9s sur les pentes de la cit\xE9. Toutefois, ni le r\xE9seau complet de distribution ni la captation du ruissellement ne sont enti\xE8rement v\xE9rifi\xE9s."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0643\u064E\u0627\u0646\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u064F \u062A\u064F\u062F\u0650\u064A\u0631\u064F \u0627\u0644\u0652\u0645\u0650\u064A\u064E\u0627\u0647\u061F", "\u062A\u064F\u0648\u064E\u062B\u0650\u0651\u0642\u064F \u0627\u0644\u0652\u0622\u062B\u064E\u0627\u0631\u064F \u0648\u064F\u062C\u064F\u0648\u062F\u064E \u0642\u064E\u0646\u064E\u0648\u064E\u0627\u062A\u064D \u0648\u064E\u0623\u064E\u062D\u0652\u0648\u064E\u0627\u0636\u064D \u0648\u064E\u0635\u064E\u0647\u064E\u0627\u0631\u0650\u064A\u062C\u064E \u0645\u064E\u0627\u0626\u0650\u064A\u064E\u0651\u0629\u064D \u0639\u064E\u0644\u064E\u0649 \u0633\u064F\u0641\u064F\u0648\u062D\u0650 \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629. \u063A\u064E\u064A\u0652\u0631\u064E \u0623\u064E\u0646\u064E\u0651 \u0634\u064E\u0628\u064E\u0643\u064E\u0629\u064E \u0627\u0644\u062A\u064E\u0651\u0648\u0652\u0632\u0650\u064A\u0639\u0650 \u0627\u0644\u0652\u0643\u064E\u0627\u0645\u0650\u0644\u064E\u0629\u064E \u0648\u064E\u0643\u064E\u064A\u0652\u0641\u0650\u064A\u064E\u0651\u0629\u064E \u062A\u064E\u0635\u0652\u0631\u0650\u064A\u0641\u0650 \u0627\u0644\u0633\u064F\u0651\u064A\u064F\u0648\u0644\u0650 \u0644\u064E\u0645\u0652 \u062A\u064F\u062B\u0652\u0628\u064E\u062A\u064E\u0627 \u0628\u0650\u0634\u064E\u0643\u0652\u0644\u064D \u0642\u064E\u0627\u0637\u0650\u0639."] },
+  { "id": "qibla_direction", "source": "https://next.archnet.org/sites/16739", "en": ["Which way does the qibla wall face?", "Oriented toward Mecca, the original qibla wall faces south with a slight turn to the east. This reconstruction follows the historic ruin layout, which differs from a modern geodesic bearing."], "fr": ["Vers o\xF9 est orient\xE9 le mur de la qibla ?", "Tourn\xE9 vers La Mecque, le mur de la qibla d'origine s'oriente au sud avec une l\xE9g\xE8re d\xE9viation \xE0 l'est. Cette restitution suit le plan historique, distinct d'un rel\xE8vement g\xE9od\xE9sique moderne."], "ar": ["\u0625\u0650\u0644\u064E\u0649 \u0623\u064E\u064A\u0650\u0651 \u0627\u062A\u0650\u0651\u062C\u064E\u0627\u0647\u064D \u064A\u064E\u062A\u064E\u0651\u062C\u0650\u0647\u064F \u062C\u0650\u062F\u064E\u0627\u0631\u064F \u0627\u0644\u0652\u0642\u0650\u0628\u0652\u0644\u064E\u0629\u061F", "\u064A\u064E\u062A\u064E\u0651\u062C\u0650\u0647\u064F \u062C\u0650\u062F\u064E\u0627\u0631\u064F \u0627\u0644\u0652\u0642\u0650\u0628\u0652\u0644\u064E\u0629\u0650 \u0627\u0644\u0652\u0623\u064E\u0635\u0652\u0644\u0650\u064A\u064F\u0651 \u0646\u064E\u062D\u0652\u0648\u064E \u0645\u064E\u0643\u064E\u0651\u0629\u064E\u060C \u062C\u064E\u0646\u064F\u0648\u0628\u064B\u0627 \u0645\u064E\u0639\u064E \u0645\u064E\u064A\u064E\u0644\u064E\u0627\u0646\u064D \u064A\u064E\u0633\u0650\u064A\u0631\u064D \u0646\u064E\u062D\u0652\u0648\u064E \u0627\u0644\u0634\u064E\u0651\u0631\u0652\u0642. \u0648\u064E\u062A\u064E\u062A\u0652\u0628\u064E\u0639\u064F \u0647\u064E\u0630\u0650\u0647\u0650 \u0627\u0644\u0652\u0625\u0650\u0639\u064E\u0627\u062F\u064E\u0629\u064F \u0627\u0644\u062A\u064E\u0651\u062E\u0652\u0637\u0650\u064A\u0637\u064E \u0627\u0644\u062A\u064E\u0651\u0627\u0631\u0650\u064A\u062E\u0650\u064A\u064E\u0651 \u0644\u0650\u0644\u0652\u0623\u064E\u0637\u0652\u0644\u064E\u0627\u0644\u0650 \u0627\u0644\u064E\u0651\u0630\u0650\u064A \u064A\u064E\u062E\u0652\u062A\u064E\u0644\u0650\u0641\u064F \u0639\u064E\u0646\u0650 \u0627\u0644\u0633\u064E\u0651\u0645\u0652\u062A\u0650 \u0627\u0644\u0652\u062C\u064F\u064A\u064F\u0648\u062F\u0650\u064A\u0633\u0650\u064A\u0650\u0651 \u0627\u0644\u0652\u062D\u064E\u062F\u0650\u064A\u062B."] },
+  { "id": "mosque_entry_sides", "source": "https://next.archnet.org/sites/16739", "en": ["Where were the mosque entrances?", "Archaeological plans show doorways opening into the courtyard from both the east and west perimeter walls. This side-entry layout is reconstructed from surviving foundation walls."], "fr": ["O\xF9 se trouvaient les entr\xE9es de la mosqu\xE9e ?", "Les plans arch\xE9ologiques montrent des portes ouvrant sur la cour depuis les murs est et ouest. Cette disposition lat\xE9rale est restitu\xE9e d'apr\xE8s les assises conserv\xE9es."], "ar": ["\u0623\u064E\u064A\u0652\u0646\u064E \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0645\u064E\u062F\u064E\u0627\u062E\u0650\u0644\u064F \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u061F", "\u062A\u064F\u0638\u0652\u0647\u0650\u0631\u064F \u0627\u0644\u0652\u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064E\u0627\u062A\u064F \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064E\u0651\u0629\u064F \u0648\u064F\u062C\u064F\u0648\u062F\u064E \u0623\u064E\u0628\u0652\u0648\u064E\u0627\u0628\u064D \u062A\u064E\u0641\u0652\u062A\u064E\u062D\u064F \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0650 \u0645\u0650\u0646\u064E \u0627\u0644\u0652\u062C\u0650\u0647\u064E\u062A\u064E\u064A\u0652\u0646\u0650 \u0627\u0644\u0634\u064E\u0651\u0631\u0652\u0642\u0650\u064A\u064E\u0651\u0629\u0650 \u0648\u064E\u0627\u0644\u0652\u063A\u064E\u0631\u0652\u0628\u0650\u064A\u064E\u0651\u0629. \u0648\u064E\u064A\u064E\u0633\u0652\u062A\u064E\u0646\u0650\u062F\u064F \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u062A\u064E\u0651\u0648\u0652\u0632\u0650\u064A\u0639\u064F \u0625\u0650\u0644\u064E\u0649 \u0628\u064E\u0642\u064E\u0627\u064A\u064E\u0627 \u0627\u0644\u0652\u062C\u064F\u062F\u0652\u0631\u064E\u0627\u0646\u0650 \u0627\u0644\u0652\u0645\u064E\u0643\u0652\u0634\u064F\u0648\u0641\u064E\u0629."] },
+  { "id": "prayer_layout", "source": "https://next.archnet.org/sites/16739", "en": ["How was the prayer hall arranged?", "The covered prayer hall was divided into thirteen naves perpendicular to the qibla wall and eight bays deep. This rhythm is known from excavated pier and column foundations rather than standing roofs."], "fr": ["Comment \xE9tait organis\xE9e la salle de pri\xE8re ?", "La salle de pri\xE8re comptait treize nefs perpendiculaires \xE0 la qibla sur huit trav\xE9es de profondeur. Ce plan est d\xE9duit des bases fouill\xE9es plut\xF4t que de toitures conserv\xE9es."], "ar": ["\u0643\u064E\u064A\u0652\u0641\u064E \u0643\u064E\u0627\u0646\u064E\u062A\u0652 \u0642\u064E\u0627\u0639\u064E\u0629\u064F \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629\u0650 \u0645\u064F\u062E\u064E\u0637\u064E\u0651\u0637\u064E\u0629\u064B\u061F", "\u062A\u064E\u062A\u064E\u0643\u064E\u0648\u064E\u0651\u0646\u064F \u0642\u064E\u0627\u0639\u064E\u0629\u064F \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629\u0650 \u0645\u0650\u0646\u0652 \u062B\u064E\u0644\u064E\u0627\u062B\u064E \u0639\u064E\u0634\u0652\u0631\u064E\u0629\u064E \u0628\u064E\u0644\u064E\u0627\u0637\u064E\u0629\u064B \u0645\u064F\u062A\u064E\u0639\u064E\u0627\u0645\u0650\u062F\u064E\u0629\u064B \u0645\u064E\u0639\u064E \u0627\u0644\u0652\u0642\u0650\u0628\u0652\u0644\u064E\u0629\u0650 \u0648\u064E\u062B\u064E\u0645\u064E\u0627\u0646\u0650\u064A \u0623\u064E\u0633\u064E\u0627\u0643\u0650\u064A\u0628\u064E \u0639\u064F\u0645\u0652\u0642\u064B\u0627. \u0648\u064E\u064A\u064E\u0633\u0652\u062A\u064E\u0646\u0650\u062F\u064F \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u062A\u064E\u0651\u062E\u0652\u0637\u0650\u064A\u0637\u064F \u0625\u0650\u0644\u064E\u0649 \u0623\u064E\u0633\u064E\u0627\u0633\u064E\u0627\u062A\u0650 \u0627\u0644\u062F\u064E\u0651\u0639\u064E\u0627\u0626\u0650\u0645\u0650 \u0627\u0644\u0652\u0645\u064E\u0643\u0652\u0634\u064F\u0648\u0641\u064E\u0629\u0650 \u0644\u064E\u0627 \u0625\u0650\u0644\u064E\u0649 \u0633\u064F\u0642\u064F\u0648\u0641\u064D \u0628\u064E\u0627\u0642\u0650\u064A\u064E\u0629."] },
+  { "id": "maqsura", "source": "https://next.archnet.org/sites/16739", "en": ["What was the maqsura enclosure?", "Near the qibla wall stood the maqsura, a controlled enclosure for the ruler's safety. Archnet describes it as a rectangle five bays wide and four deep based on archaeological traces."], "fr": ["Qu'\xE9tait l'enclos de la maqsura ?", "Pr\xE8s de la qibla se trouvait la maqsura, un espace clos r\xE9serv\xE9 au souverain. Archnet la d\xE9crit comme un rectangle de cinq trav\xE9es sur quatre selon les vestiges relev\xE9s."], "ar": ["\u0645\u064E\u0627 \u0647\u0650\u064A\u064E \u0627\u0644\u0652\u0645\u064E\u0642\u0652\u0635\u064F\u0648\u0631\u064E\u0629\u064F \u0641\u0650\u064A \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u061F", "\u0642\u064F\u0631\u0652\u0628\u064E \u062C\u0650\u062F\u064E\u0627\u0631\u0650 \u0627\u0644\u0652\u0642\u0650\u0628\u0652\u0644\u064E\u0629\u0650 \u0648\u064F\u062C\u0650\u062F\u064E\u062A\u0650 \u0627\u0644\u0652\u0645\u064E\u0642\u0652\u0635\u064F\u0648\u0631\u064E\u0629\u064F\u060C \u0648\u064E\u0647\u0650\u064A\u064E \u062D\u064E\u064A\u0650\u0651\u0632\u064C \u0645\u064F\u062D\u064E\u0627\u0637\u064C \u0644\u0650\u0623\u064E\u0645\u0652\u0646\u0650 \u0627\u0644\u0652\u062D\u064E\u0627\u0643\u0650\u0645. \u0648\u064E\u064A\u064E\u0635\u0650\u0641\u064F\u0647\u064E\u0627 \u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064F \u0623\u064E\u0631\u0652\u0643\u0650\u0646\u0650\u062A\u0652 \u0643\u064E\u0645\u064F\u0633\u0652\u062A\u064E\u0637\u0650\u064A\u0644\u064D \u0628\u0650\u0639\u064E\u0631\u0652\u0636\u0650 \u062E\u064E\u0645\u0652\u0633\u0650 \u0628\u064E\u0644\u064E\u0627\u0637\u064E\u0627\u062A\u064D \u0648\u064E\u0639\u064F\u0645\u0652\u0642\u0650 \u0623\u064E\u0631\u0652\u0628\u064E\u0639\u064D \u0648\u064E\u0641\u0652\u0642\u064E \u0627\u0644\u0652\u0622\u062B\u064E\u0627\u0631."] },
+  { "id": "mosque_builders", "source": "https://whc.unesco.org/en/list/102/", "en": ["Who built and altered the mosque?", "Hammad ibn Buluggin founded the city in 1007, and the Great Mosque underwent later alterations under subsequent rulers. No single named architect or building crew is recorded."], "fr": ["Qui a b\xE2ti et modifi\xE9 la mosqu\xE9e ?", "Hammad ibn Buluggin fonda la cit\xE9 en 1007, et la Grande Mosqu\xE9e connut des remaniements ult\xE9rieurs. Aucun nom d'architecte ou de ma\xEEtre d'\u0153uvre pr\xE9cis n'est conserv\xE9."], "ar": ["\u0645\u064E\u0646\u0652 \u0628\u064E\u0646\u064E\u0649 \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u064E \u0648\u064E\u0639\u064E\u062F\u064E\u0651\u0644\u064E\u0647\u061F", "\u0623\u064E\u0633\u064E\u0651\u0633\u064E \u062D\u064E\u0645\u064E\u0651\u0627\u062F\u064F \u0628\u0652\u0646\u064F \u0628\u064F\u0644\u064F\u0643\u0650\u0651\u064A\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u062F\u0650\u064A\u0646\u064E\u0629\u064E \u0639\u064E\u0627\u0645\u064E \u0623\u064E\u0644\u0652\u0641\u064D \u0648\u064E\u0633\u064E\u0628\u0652\u0639\u064E\u0629\u064D\u060C \u0648\u064E\u0634\u064E\u0647\u0650\u062F\u064E \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u064F \u0627\u0644\u0652\u0643\u064E\u0628\u0650\u064A\u0631\u064F \u062A\u064E\u0639\u0652\u062F\u0650\u064A\u0644\u064E\u0627\u062A\u064D \u0644\u064E\u0627\u062D\u0650\u0642\u064E\u0629. \u0648\u064E\u0644\u064E\u0627 \u062A\u064E\u062D\u0652\u0641\u064E\u0638\u064F \u0627\u0644\u0652\u0645\u064E\u0635\u064E\u0627\u062F\u0650\u0631\u064F \u0627\u0633\u0652\u0645\u064E \u0645\u0650\u0639\u0652\u0645\u064E\u0627\u0631\u0650\u064A\u064D\u0651 \u0648\u064E\u0627\u062D\u0650\u062F\u064D \u0628\u0650\u0639\u064E\u064A\u0652\u0646\u0650\u0647."] },
+  { "id": "minaret_faces", "source": "https://www.academiacolecciones.com/arquitectura/inventario.php?id=AA-627_01", "en": ["Why is the minaret's south face richer?", "The south fa\xE7ade facing the courtyard is the minaret's principal front, decorated with tall recessed panels and niches. Surviving masonry shows the other three walls were built much plainer."], "fr": ["Pourquoi la face sud du minaret est-elle plus orn\xE9e ?", "La fa\xE7ade sud tourn\xE9e vers la cour forme le front principal du minaret, anim\xE9 de panneaux et de niches. Les murs conserv\xE9s montrent que les trois autres faces restaient plus sobres."], "ar": ["\u0644\u0650\u0645\u064E\u0627\u0630\u064E\u0627 \u062A\u064E\u062A\u064E\u0645\u064E\u064A\u064E\u0651\u0632\u064F \u0627\u0644\u0652\u0648\u064E\u0627\u062C\u0650\u0647\u064E\u0629\u064F \u0627\u0644\u0652\u062C\u064E\u0646\u064F\u0648\u0628\u0650\u064A\u064E\u0651\u0629\u064F \u0644\u0650\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u061F", "\u062A\u064F\u0639\u064E\u062F\u064F\u0651 \u0627\u0644\u0652\u0648\u064E\u0627\u062C\u0650\u0647\u064E\u0629\u064F \u0627\u0644\u0652\u062C\u064E\u0646\u064F\u0648\u0628\u0650\u064A\u064E\u0651\u0629\u064F \u0627\u0644\u0652\u0645\u064F\u0637\u0650\u0644\u064E\u0651\u0629\u064F \u0639\u064E\u0644\u064E\u0649 \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u0650 \u0627\u0644\u0652\u0648\u064E\u0627\u062C\u0650\u0647\u064E\u0629\u064E \u0627\u0644\u0631\u064E\u0651\u0626\u0650\u064A\u0633\u0650\u064A\u064E\u0651\u0629\u064E \u0628\u0650\u0645\u0650\u0634\u0652\u0643\u064E\u0627\u0648\u064E\u0627\u062A\u0650\u0647\u064E\u0627 \u0648\u064E\u0623\u064E\u0644\u0652\u0648\u064E\u0627\u062D\u0650\u0647\u064E\u0627 \u0627\u0644\u0652\u063A\u064E\u0627\u0626\u0650\u0631\u064E\u0629. \u0648\u064E\u062A\u064F\u0638\u0652\u0647\u0650\u0631\u064F \u0627\u0644\u0652\u062C\u064F\u062F\u0652\u0631\u064E\u0627\u0646\u064F \u0627\u0644\u0652\u0628\u064E\u0627\u0642\u0650\u064A\u064E\u0629\u064F \u0623\u064E\u0646\u064E\u0651 \u0627\u0644\u0652\u0648\u064F\u062C\u064F\u0648\u0647\u064E \u0627\u0644\u062B\u064E\u0651\u0644\u064E\u0627\u062B\u064E\u0629\u064E \u0627\u0644\u0652\u0623\u064F\u062E\u0652\u0631\u064E\u0649 \u0623\u064E\u0642\u064E\u0644\u064F\u0651 \u0632\u064E\u062E\u0652\u0631\u064E\u0641\u064E\u0629."] },
+  { "id": "minaret_top", "source": "https://www.academiacolecciones.com/arquitectura/inventario.php?id=AA-627_01", "en": ["Is the minaret's top original?", "The original upper crown of the minaret has been lost over the centuries. In this 3D view, the top tiers are an archaeological reconstruction guided by surviving walls and regional parallels."], "fr": ["Le sommet du minaret est-il d'origine ?", "Le couronnement sup\xE9rieur d'origine du minaret a disparu au fil des si\xE8cles. Dans cette vue 3D, le haut de la tour est une restitution guid\xE9e par les vestiges et des parall\xE8les r\xE9gionaux."], "ar": ["\u0647\u064E\u0644\u0652 \u0642\u0650\u0645\u064E\u0651\u0629\u064F \u0627\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u0650 \u0623\u064E\u0635\u0652\u0644\u0650\u064A\u064E\u0651\u0629\u061F", "\u0641\u064F\u0642\u0650\u062F\u064E \u0627\u0644\u0652\u062C\u064F\u0632\u0652\u0621\u064F \u0627\u0644\u0652\u0639\u064F\u0644\u0652\u0648\u0650\u064A\u064F\u0651 \u0627\u0644\u0652\u0623\u064E\u0635\u0652\u0644\u0650\u064A\u064F\u0651 \u0644\u0650\u0644\u0652\u0645\u0650\u0626\u0652\u0630\u064E\u0646\u064E\u0629\u0650 \u0639\u064E\u0628\u0652\u0631\u064E \u0627\u0644\u0652\u0639\u064F\u0635\u064F\u0648\u0631. \u0623\u064E\u0645\u064E\u0651\u0627 \u0627\u0644\u0652\u0642\u0650\u0645\u064E\u0651\u0629\u064F \u0627\u0644\u0638\u064E\u0651\u0627\u0647\u0650\u0631\u064E\u0629\u064F \u0647\u064F\u0646\u064E\u0627 \u0641\u064E\u0647\u0650\u064A\u064E \u0625\u0650\u0639\u064E\u0627\u062F\u064E\u0629\u064F \u062A\u064E\u0635\u064E\u0648\u064F\u0651\u0631\u064D \u062A\u064E\u0633\u0652\u062A\u064E\u0646\u0650\u062F\u064F \u0625\u0650\u0644\u064E\u0649 \u0627\u0644\u0652\u0623\u064E\u062F\u0650\u0644\u064E\u0651\u0629\u0650 \u0627\u0644\u0652\u0623\u064E\u062B\u064E\u0631\u0650\u064A\u064E\u0651\u0629\u0650 \u0648\u064E\u0627\u0644\u0646\u064E\u0651\u0638\u064E\u0627\u0626\u0650\u0631\u0650 \u0627\u0644\u0652\u0645\u064E\u063A\u064E\u0627\u0631\u0650\u0628\u0650\u064A\u064E\u0651\u0629."] },
+  { "id": "mosque_footprint", "source": "https://next.archnet.org/sites/16739", "en": ["How large is the Great Mosque?", "According to Archnet, the Great Mosque occupies an outer rectangular footprint of roughly 56 by 64 meters. That single enclosure holds both the open courtyard and the covered prayer hall."], "fr": ["Quelle est la taille de la Grande Mosqu\xE9e ?", "Selon Archnet, la Grande Mosqu\xE9e couvre un rectangle ext\xE9rieur d'environ 56 m\xE8tres sur 64. Cette enceinte rassemble la cour \xE0 ciel ouvert et la salle de pri\xE8re couverte."], "ar": ["\u0645\u064E\u0627 \u0645\u0650\u0633\u064E\u0627\u062D\u064E\u0629\u064F \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u0650 \u0627\u0644\u0652\u0643\u064E\u0628\u0650\u064A\u0631\u061F", "\u0648\u064E\u0641\u0652\u0642\u064B\u0627 \u0644\u0650\u0623\u064E\u0631\u0652\u0643\u0650\u0646\u0650\u062A\u0652\u060C \u064A\u064E\u0634\u0652\u063A\u064E\u0644\u064F \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u064F \u0627\u0644\u0652\u0643\u064E\u0628\u0650\u064A\u0631\u064F \u0645\u064F\u0633\u0652\u062A\u064E\u0637\u0650\u064A\u0644\u064B\u0627 \u062E\u064E\u0627\u0631\u0650\u062C\u0650\u064A\u064B\u0651\u0627 \u064A\u064E\u0628\u0652\u0644\u064F\u063A\u064F \u0646\u064E\u062D\u0652\u0648\u064E \u0633\u0650\u062A\u064E\u0651\u0629\u064D \u0648\u064E\u062E\u064E\u0645\u0652\u0633\u0650\u064A\u0646\u064E \u0641\u0650\u064A \u0623\u064E\u0631\u0652\u0628\u064E\u0639\u064E\u0629\u064D \u0648\u064E\u0633\u0650\u062A\u0650\u0651\u064A\u0646\u064E \u0645\u0650\u062A\u0652\u0631\u064B\u0627. \u0648\u064E\u064A\u064E\u0636\u064F\u0645\u064F\u0651 \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0633\u064F\u0651\u0648\u0631\u064F \u0627\u0644\u0635\u064E\u0651\u062D\u0652\u0646\u064E \u0627\u0644\u0652\u0645\u064E\u0643\u0652\u0634\u064F\u0648\u0641\u064E \u0648\u064E\u0642\u064E\u0627\u0639\u064E\u0629\u064E \u0627\u0644\u0635\u064E\u0651\u0644\u064E\u0627\u0629\u0650 \u0645\u064E\u0639\u064B\u0627."] },
+  { "id": "floor_evidence", "source": "https://next.archnet.org/sites/16739", "en": ["Are the mosque floors original?", "Only scattered stone and ceramic paving fragments survive in the ruins today. The continuous courtyard flagstones and interior floors shown here use chosen reconstruction textures rather than exact excavated surfaces."], "fr": ["Les sols de la mosqu\xE9e sont-ils d'origine ?", "Seuls quelques fragments de dallage en pierre et c\xE9ramique subsistent dans les ruines. Les sols continus de la cour et de la salle utilisent ici des textures choisies pour la restitution plut\xF4t que les dalles d'origine."], "ar": ["\u0647\u064E\u0644\u0652 \u0623\u064E\u0631\u0652\u0636\u0650\u064A\u064E\u0651\u0627\u062A\u064F \u0627\u0644\u0652\u062C\u064E\u0627\u0645\u0650\u0639\u0650 \u0623\u064E\u0635\u0652\u0644\u0650\u064A\u064E\u0651\u0629\u061F", "\u0644\u064E\u0645\u0652 \u064A\u064E\u0628\u0652\u0642\u064E \u0641\u0650\u064A \u0627\u0644\u0652\u0623\u064E\u0637\u0652\u0644\u064E\u0627\u0644\u0650 \u0627\u0644\u0652\u064A\u064E\u0648\u0652\u0645\u064E \u0633\u0650\u0648\u064E\u0649 \u0634\u064E\u0630\u064E\u0631\u064E\u0627\u062A\u064D \u0645\u064F\u062A\u064E\u0641\u064E\u0631\u0650\u0651\u0642\u064E\u0629\u064D \u0645\u0650\u0646\u064E \u0627\u0644\u062A\u064E\u0651\u0628\u0652\u0644\u0650\u064A\u0637\u0650 \u0627\u0644\u0652\u062D\u064E\u062C\u064E\u0631\u0650\u064A\u0650\u0651 \u0648\u064E\u0627\u0644\u0652\u062E\u064E\u0632\u064E\u0641\u0650\u064A\u0651. \u0623\u064E\u0645\u064E\u0651\u0627 \u0627\u0644\u0652\u0623\u064E\u0631\u0652\u0636\u0650\u064A\u064E\u0651\u0627\u062A\u064F \u0627\u0644\u0652\u0645\u064F\u062A\u064E\u0651\u0635\u0650\u0644\u064E\u0629\u064F \u0647\u064F\u0646\u064E\u0627 \u0641\u064E\u062A\u064E\u0633\u0652\u062A\u064E\u062E\u0652\u062F\u0650\u0645\u064F \u0625\u0650\u0643\u0652\u0633\u064E\u0627\u0621\u064E\u0627\u062A\u064D \u0645\u064F\u062E\u0652\u062A\u064E\u0627\u0631\u064E\u0629\u064B \u0644\u0650\u0644\u062A\u064E\u0651\u0635\u064E\u0648\u064F\u0651\u0631\u0650 \u0648\u064E\u0644\u064E\u064A\u0652\u0633\u064E\u062A\u0652 \u0646\u064F\u0633\u0652\u062E\u064E\u0629\u064B \u0637\u0650\u0628\u0652\u0642\u064E \u0627\u0644\u0652\u0623\u064E\u0635\u0652\u0644\u0650 \u0639\u064E\u0646\u0650 \u0627\u0644\u0652\u0642\u0650\u0637\u064E\u0639\u0650 \u0627\u0644\u0652\u0645\u064F\u0643\u0652\u062A\u064E\u0634\u064E\u0641\u064E\u0629."] },
+  { "id": "tile_craft", "source": "https://www.persee.fr/doc/antaf_0066-4871_2004_num_40_1_1392?pageId=T1_271", "en": ["What glazed tiles were found here?", "Excavations uncovered polychrome glazed ceramic tiles used in architectural decoration. They are major early Maghrebi examples, without claiming the site invented glazed tilework."], "fr": ["Quels carreaux gla\xE7ur\xE9s a-t-on trouv\xE9s ?", "Les fouilles ont livr\xE9 des carreaux de c\xE9ramique polychrome gla\xE7ur\xE9e destin\xE9s au d\xE9cor architectural. Ce sont des t\xE9moins majeurs au Maghreb, sans pr\xE9tendre que le site ait invent\xE9 la technique."], "ar": ["\u0645\u064E\u0627 \u0647\u064F\u0648\u064E \u0627\u0644\u0652\u062E\u064E\u0632\u064E\u0641\u064F \u0627\u0644\u0652\u0645\u064F\u0632\u064E\u062C\u064E\u0651\u062C\u064F \u0627\u0644\u0652\u0645\u064F\u0643\u0652\u062A\u064E\u0634\u064E\u0641\u064F \u0647\u064F\u0646\u064E\u0627\u061F", "\u0643\u064E\u0634\u064E\u0641\u064E\u062A\u0650 \u0627\u0644\u0652\u062D\u064E\u0641\u0652\u0631\u0650\u064A\u064E\u0651\u0627\u062A\u064F \u0639\u064E\u0646\u0652 \u0628\u064E\u0644\u064E\u0627\u0637\u064E\u0627\u062A\u064D \u062E\u064E\u0632\u064E\u0641\u0650\u064A\u064E\u0651\u0629\u064D \u0645\u064F\u0632\u064E\u062C\u064E\u0651\u062C\u064E\u0629\u064D \u0645\u064F\u062A\u064E\u0639\u064E\u062F\u0650\u0651\u062F\u064E\u0629\u0650 \u0627\u0644\u0652\u0623\u064E\u0644\u0652\u0648\u064E\u0627\u0646\u0650 \u0644\u0650\u0644\u0632\u064E\u0651\u062E\u0652\u0631\u064E\u0641\u064E\u0629\u0650 \u0627\u0644\u0652\u0645\u0650\u0639\u0652\u0645\u064E\u0627\u0631\u0650\u064A\u064E\u0651\u0629. \u0648\u064E\u0647\u0650\u064A\u064E \u0646\u064E\u0645\u064E\u0627\u0630\u0650\u062C\u064F \u0645\u064E\u063A\u064E\u0627\u0631\u0650\u0628\u0650\u064A\u064E\u0651\u0629\u064C \u0645\u064F\u0628\u064E\u0643\u0650\u0651\u0631\u064E\u0629\u064C \u0645\u064F\u0647\u0650\u0645\u064E\u0651\u0629\u064C \u062F\u064F\u0648\u0646\u064E \u0627\u062F\u0650\u0651\u0639\u064E\u0627\u0621\u0650 \u0623\u064E\u0646\u064E\u0651 \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u064E \u0627\u0628\u0652\u062A\u064E\u0643\u064E\u0631\u064E \u0647\u064E\u0630\u064E\u0627 \u0627\u0644\u0652\u0641\u064E\u0646\u0651."] },
+  { "id": "lustreware", "source": "https://www.persee.fr/doc/antaf_0066-4871_2004_num_40_1_1392?pageId=T1_271", "en": ["What is the lustreware found on site?", "Archaeologists found lustreware fragments, ceramic decorated with a thin metallic sheen fired onto the glaze. Because only shards survive, exact workshop firing recipes cannot be extrapolated."], "fr": ["Qu'est-ce que la c\xE9ramique lustr\xE9e trouv\xE9e sur place ?", "Les fouilles ont mis au jour des tessons \xE0 lustre m\xE9tallique, un d\xE9cor aux reflets iris\xE9s cuit sur gla\xE7ure. Seuls des fragments subsistent, sans permettre de d\xE9duire les recettes d'atelier."], "ar": ["\u0645\u064E\u0627 \u0647\u064F\u0648\u064E \u0627\u0644\u0652\u062E\u064E\u0632\u064E\u0641\u064F \u0630\u064F\u0648 \u0627\u0644\u0652\u0628\u064E\u0631\u0650\u064A\u0642\u0650 \u0627\u0644\u0652\u0645\u064E\u0639\u0652\u062F\u0650\u0646\u0650\u064A\u0650\u0651 \u0627\u0644\u0652\u0645\u064F\u0643\u0652\u062A\u064E\u0634\u064E\u0641\u061F", "\u0639\u064E\u062B\u064E\u0631\u064E \u0627\u0644\u0652\u0622\u062B\u064E\u0627\u0631\u0650\u064A\u064F\u0651\u0648\u0646\u064E \u0639\u064E\u0644\u064E\u0649 \u0643\u0650\u0633\u064E\u0631\u0650 \u062E\u064E\u0632\u064E\u0641\u064D \u0630\u0650\u064A \u0628\u064E\u0631\u0650\u064A\u0642\u064D \u0645\u064E\u0639\u0652\u062F\u0650\u0646\u0650\u064A\u064D\u0651 \u0645\u064F\u0632\u064E\u062C\u064E\u0651\u062C\u064D \u064A\u064E\u0639\u0652\u0643\u0650\u0633\u064F \u0627\u0644\u0636\u064E\u0651\u0648\u0652\u0621. \u0648\u064E\u0644\u0650\u0623\u064E\u0646\u064E\u0651\u0647\u064E\u0627 \u0634\u064E\u0630\u064E\u0631\u064E\u0627\u062A\u064C \u0641\u064E\u0642\u064E\u0637\u0652\u060C \u0644\u064E\u0627 \u064A\u064F\u0645\u0652\u0643\u0650\u0646\u064F \u0627\u0633\u0652\u062A\u0650\u0646\u0652\u062A\u064E\u0627\u062C\u064F \u0648\u064E\u0635\u064E\u0641\u064E\u0627\u062A\u0650 \u0627\u0644\u0635\u0650\u0651\u0646\u064E\u0627\u0639\u064E\u0629\u0650 \u0627\u0644\u062F\u064E\u0651\u0642\u0650\u064A\u0642\u064E\u0629\u0650 \u0645\u0650\u0646\u0652\u0647\u064E\u0627."] },
+  { "id": "museum_findings", "source": "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Bdz%3BMon01%3B4%3Ben", "en": ["What original pieces are in the museum?", "The site museum and regional collections preserve ceramic pavement fragments, carved stucco reliefs, and palace stone decor. The 3D scene adopts chosen architectural textures and motifs as a visual approximation rather than reproducing those exact fragments."], "fr": ["Quelles pi\xE8ces originales sont au mus\xE9e ?", "Le mus\xE9e du site et les collections r\xE9gionales conservent des fragments de pavement c\xE9ramique, de stucs sculpt\xE9s et de d\xE9cors palatiaux. La sc\xE8ne 3D emploie des textures et motifs choisis \xE0 titre \xE9vocateur plut\xF4t que de reproduire ces pi\xE8ces exactes."], "ar": ["\u0645\u064E\u0627 \u0647\u0650\u064A\u064E \u0627\u0644\u0652\u0642\u0650\u0637\u064E\u0639\u064F \u0627\u0644\u0652\u0623\u064E\u0635\u0652\u0644\u0650\u064A\u064E\u0651\u0629\u064F \u0627\u0644\u0652\u0645\u064E\u062D\u0652\u0641\u064F\u0648\u0638\u064E\u0629\u064F \u0641\u0650\u064A \u0627\u0644\u0652\u0645\u064E\u062A\u0652\u062D\u064E\u0641\u061F", "\u064A\u064E\u062D\u0652\u0641\u064E\u0638\u064F \u0645\u064E\u062A\u0652\u062D\u064E\u0641\u064F \u0627\u0644\u0652\u0645\u064E\u0648\u0652\u0642\u0650\u0639\u0650 \u0648\u064E\u0627\u0644\u0652\u0645\u064E\u062C\u0652\u0645\u064F\u0648\u0639\u064E\u0627\u062A\u064F \u0627\u0644\u0652\u0625\u0650\u0642\u0652\u0644\u0650\u064A\u0645\u0650\u064A\u064E\u0651\u0629\u064F \u0634\u064E\u0630\u064E\u0631\u064E\u0627\u062A\u0650 \u0628\u064E\u0644\u064E\u0627\u0637\u064D \u062E\u064E\u0632\u064E\u0641\u0650\u064A\u064D\u0651 \u0648\u064E\u0646\u064F\u0642\u064F\u0648\u0634\u064B\u0627 \u062C\u0650\u0635\u0650\u0651\u064A\u064E\u0651\u0629\u064B \u0648\u064E\u0632\u064E\u062E\u064E\u0627\u0631\u0650\u0641\u064E \u062D\u064E\u062C\u064E\u0631\u0650\u064A\u064E\u0651\u0629. \u0648\u064E\u064A\u064E\u0639\u0652\u062A\u064E\u0645\u0650\u062F\u064F \u0627\u0644\u0652\u0645\u064E\u0634\u0652\u0647\u064E\u062F\u064F \u062B\u064F\u0644\u064E\u0627\u062B\u0650\u064A\u064F\u0651 \u0627\u0644\u0652\u0623\u064E\u0628\u0652\u0639\u064E\u0627\u062F\u0650 \u0625\u0650\u0643\u0652\u0633\u064E\u0627\u0621\u064E\u0627\u062A\u064D \u0645\u064F\u062E\u0652\u062A\u064E\u0627\u0631\u064E\u0629\u064B \u062A\u064E\u0642\u0652\u0631\u0650\u064A\u0628\u0650\u064A\u064E\u0651\u0629\u064B \u0644\u064E\u0627 \u0646\u064E\u0633\u0652\u062E\u064B\u0627 \u062F\u064E\u0642\u0650\u064A\u0642\u064B\u0627 \u0644\u0650\u062A\u0650\u0644\u0652\u0643\u064E \u0627\u0644\u0652\u0642\u0650\u0637\u064E\u0639\u0650 \u0628\u0650\u0639\u064E\u064A\u0652\u0646\u0650\u0647\u064E\u0627."] }
+];
+
+// server/src/ai/guide/project-ar-stops.ts
+var mosque = [
+  { id: "courtyard", stand: [1.5, -15.5], lookAt: [0, -9], cards: ["court", "courtstone", "founder"] },
+  { id: "minaret", stand: [0, -22], lookAt: [0, -28], cards: ["tower", "toweruse", "scale", "stairs", "window", "glaze"] },
+  { id: "cistern", stand: [2, -17.5], lookAt: [6.4, -17.5], cards: ["cistern", "waterstone", "rain"] },
+  { id: "hall", stand: [0, 13.5], lookAt: [0, 25], cards: ["hall", "hallstone", "size", "supports"] },
+  { id: "mihrab", stand: [1.5, 24.5], lookAt: [0, 30], cards: ["mihrab", "mihrabstone", "qibla"] }
+];
+var market = [
+  { id: "gate", stand: [-0.5, 7], lookAt: [-0.2, 10], cards: ["gate", "inscription"] },
+  { id: "court", stand: [-3, 3.5], lookAt: [0, -1], cards: ["paving", "tholos"] },
+  { id: "shops", stand: [-6.5, -0.5], lookAt: [-8, -0.5], cards: ["portico-west", "shop-W3", "side-door"] },
+  { id: "north", stand: [-2, -7.5], lookAt: [0, -13], cards: ["portico-north", "niche-N3", "wall-north"] }
+];
+function guideStops(site) {
+  return site === "qala" ? mosque : market;
+}
+
+// ../../server/node_modules/ws/wrapper.mjs
+var import_stream = __toESM(require_stream(), 1);
+var import_extension = __toESM(require_extension(), 1);
+var import_permessage_deflate = __toESM(require_permessage_deflate(), 1);
+var import_receiver = __toESM(require_receiver(), 1);
+var import_sender = __toESM(require_sender(), 1);
+var import_subprotocol = __toESM(require_subprotocol(), 1);
+var import_websocket = __toESM(require_websocket(), 1);
+var import_websocket_server = __toESM(require_websocket_server(), 1);
+var wrapper_default = import_websocket.default;
+
+// server/src/ai/guide/project-ar-agent.ts
+var PROJECT_AR_AGENT_TAG = "immersival-project-ar-ahmed";
+var projectARAgents = {
+  qala: { name: "Ahmed - Immersival Project AR - Qala", env: "WAI_AGENTS_PROJECT_AR_QALA_ID" },
+  "market-scan": { name: "Ahmed - Immersival Project AR - Djemila Scan", env: "WAI_AGENTS_PROJECT_AR_SCAN_ID" },
+  "market-rebuilt": { name: "Ahmed - Immersival Project AR - Djemila Rebuilt", env: "WAI_AGENTS_PROJECT_AR_REBUILT_ID" }
+};
+function elevenAgentRequest(path6, init) {
+  const apiKey = process.env.ELEVENLABS_AGENTS_API_KEY;
+  if (!apiKey) throw new Error("ElevenLabs Agents API key is unavailable");
+  return fetch(`https://api.elevenlabs.io/v1/convai/${path6}`, {
+    ...init,
+    headers: { "xi-api-key": apiKey, ...init?.body ? { "Content-Type": "application/json" } : {} },
+    signal: init?.signal ?? AbortSignal.timeout(1e4)
+  });
+}
+async function findProjectARAgent(site, signal) {
+  const { name, env } = projectARAgents[site];
+  const configured = process.env[env]?.trim();
+  if (configured) return configured;
+  const params = new URLSearchParams({ archived: "false", search: name, tags: PROJECT_AR_AGENT_TAG });
+  const response = await elevenAgentRequest("agents?" + params, { signal });
+  if (!response.ok) throw new Error("Project AR agent lookup failed");
+  const { agents } = await response.json();
+  const matches = Array.isArray(agents) && agents.filter((agent) => agent.name === name && agent.tags?.includes(PROJECT_AR_AGENT_TAG));
+  if (!matches || matches.length > 1) throw new Error("Project AR agent configuration is ambiguous");
+  return matches[0]?.agent_id;
+}
+var cachedAgents = /* @__PURE__ */ new Map();
+var voiceSettings;
+async function projectARVoice() {
+  if (voiceSettings && voiceSettings.until > Date.now()) return voiceSettings;
+  const id = cachedAgents.get("qala") ?? await findProjectARAgent("qala");
+  if (!id) throw new Error("The private Qala agent has not been provisioned");
+  const response = await elevenAgentRequest("agents/" + encodeURIComponent(id));
+  if (!response.ok) throw new Error("Could not read the fixed Ahmed voice");
+  const config2 = await response.json();
+  const tts3 = config2.conversation_config?.tts;
+  const apiKey = process.env.ELEVENLABS_AGENTS_API_KEY;
+  if (!config2.platform_settings?.auth?.enable_auth || !apiKey || !/^[A-Za-z0-9_-]{15,35}$/.test(tts3?.voice_id ?? "") || typeof tts3.model_id !== "string") {
+    throw new Error("Ahmed voice assignment is invalid");
+  }
+  cachedAgents.set("qala", id);
+  voiceSettings = { voice: tts3.voice_id, modelId: tts3.model_id, apiKey, until: Date.now() + 6e4 };
+  return voiceSettings;
+}
+async function projectARAgentReply(site, question, context, signal) {
+  const id = cachedAgents.get(site) ?? await findProjectARAgent(site, signal);
+  if (!id) throw new Error("The private Project AR agent has not been provisioned");
+  const signed = await elevenAgentRequest("conversation/get-signed-url?agent_id=" + encodeURIComponent(id), { signal });
+  if (!signed.ok) {
+    cachedAgents.delete(site);
+    throw new Error("Could not start the Project AR agent");
+  }
+  const { signed_url } = await signed.json();
+  const target = new URL(signed_url);
+  if (target.protocol !== "wss:" || !["api.elevenlabs.io", "api.us.elevenlabs.io"].includes(target.hostname)) {
+    throw new Error("Unexpected ElevenLabs agent endpoint");
+  }
+  cachedAgents.set(site, id);
+  signal.throwIfAborted();
+  return new Promise((resolve2, reject) => {
+    const socket = new wrapper_default(target, { handshakeTimeout: 8e3 });
+    const send = (message) => {
+      socket.send(JSON.stringify(message), (error) => {
+        if (error) fail();
+      });
+    };
+    const cleanup = () => {
+      signal.removeEventListener("abort", abort);
+      if (socket.readyState === wrapper_default.OPEN) socket.close();
+      if (socket.readyState === wrapper_default.CONNECTING) socket.terminate();
+    };
+    const complete = (text) => {
+      cleanup();
+      resolve2(text);
+    };
+    const fail = () => {
+      cleanup();
+      reject(new Error("Project AR agent reply unavailable"));
+    };
+    const abort = () => {
+      cleanup();
+      reject(signal.reason);
+    };
+    signal.addEventListener("abort", abort, { once: true });
+    socket.on("error", fail);
+    socket.on("close", fail);
+    socket.once("open", () => send({ type: "conversation_initiation_client_data" }));
+    let prompted = false;
+    socket.on("message", (bytes) => {
+      try {
+        const message = JSON.parse(bytes.toString());
+        if (message.type === "ping") send({ type: "pong", event_id: message.ping_event.event_id });
+        if (message.type === "conversation_initiation_metadata" && !prompted) {
+          prompted = true;
+          send({ type: "contextual_update", text: context });
+          send({ type: "user_message", text: question });
+        }
+        if (message.type === "agent_response" && prompted) {
+          const answer = message.agent_response_event?.agent_response;
+          if (typeof answer === "string" && answer.trim()) complete(answer);
+        }
+      } catch {
+        fail();
+      }
+    });
+  });
+}
+
+// server/src/public-site/project-ar-guide.ts
+var projectARGuideRouter = (0, import_express3.Router)();
+var tts2 = new ElevenLabsTTSProvider();
+var sites = /* @__PURE__ */ new Set(["qala", "market-scan", "market-rebuilt"]);
+var languages = { en: "English", fr: "French", ar: "Modern Standard Arabic", dz: "Algerian Darija" };
+var locationContext = {
+  qala: "You are visiting the Great Mosque at Qal\u2019at Bani Hammad. Explain the wider Hammadid city when relevant. Separate the archaeological remains from the reconstructed features. Only the mosque is walkable in this visit.",
+  "market-scan": "The visitor is looking at a 3D scan of surviving ruins at Dj\xE9mila. The records include hypotheses and furnishing choices for a different visualization. Only describe surviving/visible features when the evidence says they survive. If asked about the historic appearance, clearly mark the lost or hypothetical parts.",
+  "market-rebuilt": "The visitor is standing in a full-size digital reconstruction of the Cosinii market at Dj\xE9mila. Distinguish measured remains, evidence-based restoration and conjectural furnishings."
+};
+var marketNarration = {
+  gate: {
+    en: "Welcome. I\u2019m Ahmed. The main gate connected the Cosinii market to the street. The dedication names Lucius Cosinius Primus as the patron who paid for it.",
+    fr: "Bienvenue, je suis Ahmed. La porte principale reliait le march\xE9 des Cosinii \xE0 la rue. La d\xE9dicace nomme Lucius Cosinius Primus comme le bienfaiteur qui l\u2019a financ\xE9.",
+    ar: "\u0623\u0647\u0644\u0627\u064B\u060C \u0623\u0646\u0627 \u0623\u062D\u0645\u062F. \u0643\u0627\u0646\u062A \u0627\u0644\u0628\u0648\u0627\u0628\u0629 \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629 \u062A\u0635\u0644 \u0633\u0648\u0642 \u0643\u0648\u0633\u064A\u0646\u064A\u0648\u0633 \u0628\u0627\u0644\u0634\u0627\u0631\u0639. \u0648\u064A\u0630\u0643\u0631 \u0646\u0642\u0634 \u0627\u0644\u0625\u0647\u062F\u0627\u0621 \u0623\u0646 \u0644\u0648\u0633\u064A\u0648\u0633 \u0643\u0648\u0633\u064A\u0646\u064A\u0648\u0633 \u0628\u0631\u064A\u0645\u0648\u0633 \u0645\u0648\u0651\u0644 \u0628\u0646\u0627\u0621\u0647.",
+    dz: "\u0623\u0647\u0644\u0627\u060C \u0623\u0646\u0627 \u0623\u062D\u0645\u062F. \u0645\u0646 \u0647\u0627\u0630 \u0627\u0644\u0628\u0627\u0628 \u0627\u0644\u0643\u0628\u064A\u0631 \u0643\u0627\u0646\u0648\u0627 \u064A\u062F\u062E\u0644\u0648\u0627 \u0644\u0644\u0633\u0648\u0642 \u0645\u0646 \u0627\u0644\u0632\u0646\u0642\u0629. \u0627\u0644\u0643\u062A\u0627\u0628\u0629 \u062A\u0630\u0643\u0631 \u0644\u0648\u0633\u064A\u0648\u0633 \u0643\u0648\u0633\u064A\u0646\u064A\u0648\u0633 \u0628\u0631\u064A\u0645\u0648\u0633\u060C \u0627\u0644\u0644\u064A \u062E\u0644\u0651\u0635 \u0639\u0644\u0649 \u0627\u0644\u0628\u0646\u064A\u0627\u0646."
+  },
+  court: {
+    en: "The paved court was open to the sky. In the centre stood a fountain called the tholos. Its form is known from the remains and the dedication, while the shape of its roof is uncertain.",
+    fr: "La cour pav\xE9e \xE9tait \xE0 ciel ouvert. Au centre se trouvait la fontaine appel\xE9e tholos. Les vestiges et la d\xE9dicace la documentent, et la forme de son toit reste incertaine.",
+    ar: "\u0643\u0627\u0646 \u0627\u0644\u0635\u062D\u0646 \u0627\u0644\u0645\u0631\u0635\u0648\u0641 \u0645\u0643\u0634\u0648\u0641\u0627\u064B \u0644\u0644\u0633\u0645\u0627\u0621. \u0648\u0641\u064A \u0648\u0633\u0637\u0647 \u0646\u0627\u0641\u0648\u0631\u0629 \u062A\u064F\u0633\u0645\u0651\u0649 \u0627\u0644\u062B\u0648\u0644\u0648\u0633. \u062A\u0648\u062B\u0651\u0642\u0647\u0627 \u0627\u0644\u0628\u0642\u0627\u064A\u0627 \u0648\u0646\u0642\u0634 \u0627\u0644\u0625\u0647\u062F\u0627\u0621\u060C \u0648\u064A\u0628\u0642\u0649 \u0634\u0643\u0644 \u0633\u0642\u0641\u0647\u0627 \u063A\u064A\u0631 \u0645\u0624\u0643\u062F.",
+    dz: "\u0627\u0644\u0633\u0627\u062D\u0629 \u0643\u0627\u0646\u062A \u0645\u0628\u0644\u0651\u0637\u0629 \u0648\u0645\u0641\u062A\u0648\u062D\u0629 \u0644\u0644\u0633\u0645\u0627. \u0641\u064A \u0648\u0633\u0637\u0647\u0627 \u0643\u0627\u0646\u062A \u0646\u0627\u0641\u0648\u0631\u0629 \u064A\u0633\u0645\u0651\u0648\u0647\u0627 \u0627\u0644\u062B\u0648\u0644\u0648\u0633. \u0622\u062B\u0627\u0631\u0647\u0627 \u0628\u0627\u0642\u064A\u0629 \u0648\u0630\u0643\u0631\u0648\u0647\u0627 \u0641\u064A \u0627\u0644\u0643\u062A\u0627\u0628\u0629\u060C \u0628\u0635\u062D \u0634\u0643\u0644 \u0633\u0642\u0641\u0647\u0627 \u0645\u0627 \u0632\u0627\u0644 \u0645\u0627 \u0646\u0639\u0631\u0641\u0648\u0647\u0634 \u0645\u0644\u064A\u062D."
+  },
+  shops: {
+    en: "The shops opened onto the portico. It sheltered customers walking between counters. Stone counters survive in several openings, while the exact trades of individual shops are uncertain.",
+    fr: "Les boutiques ouvraient sur le portique, qui abritait les clients entre les comptoirs. Des comptoirs en pierre subsistent \xE0 plusieurs entr\xE9es. Les m\xE9tiers pr\xE9cis de chaque boutique restent incertains.",
+    ar: "\u0643\u0627\u0646\u062A \u0627\u0644\u062F\u0643\u0627\u0643\u064A\u0646 \u062A\u0641\u062A\u062D \u0639\u0644\u0649 \u0627\u0644\u0631\u0648\u0627\u0642 \u0627\u0644\u0630\u064A \u064A\u0638\u0644\u0651\u0644 \u0627\u0644\u0645\u062A\u0633\u0648\u0651\u0642\u064A\u0646. \u0648\u0628\u0642\u064A\u062A \u0645\u0635\u0627\u0637\u0628 \u062D\u062C\u0631\u064A\u0629 \u0639\u0646\u062F \u0639\u062F\u0629 \u0645\u062F\u0627\u062E\u0644. \u0623\u0645\u0651\u0627 \u0646\u0634\u0627\u0637 \u0643\u0644 \u062F\u0643\u0651\u0627\u0646 \u0639\u0644\u0649 \u062D\u062F\u0629 \u0641\u063A\u064A\u0631 \u0645\u0624\u0643\u062F.",
+    dz: "\u0627\u0644\u062D\u0648\u0627\u0646\u062A \u0643\u0627\u0646\u0648\u0627 \u064A\u0641\u062A\u062D\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0631\u0648\u0627\u0642 \u0648\u064A\u0646 \u0627\u0644\u0646\u0627\u0633 \u062A\u0645\u0634\u064A \u0641\u064A \u0627\u0644\u0638\u0644. \u0628\u0642\u0627\u0648 \u0637\u0627\u0648\u0644\u0627\u062A \u0645\u0646 \u062D\u062C\u0631 \u0639\u0646\u062F \u0643\u0630\u0627 \u0645\u062F\u062E\u0644. \u0648\u0627\u0634 \u0643\u0627\u0646 \u064A\u0628\u064A\u0639 \u0643\u0644 \u062D\u0627\u0646\u0648\u062A \u0628\u0627\u0644\u0636\u0628\u0637 \u0645\u0627 \u0646\u0639\u0631\u0641\u0648\u0634."
+  },
+  north: {
+    en: "Look towards the recess in the back wall. It lies on the same axis as the gate and the fountain. Its purpose remains uncertain.",
+    fr: "Regardez le renfoncement dans le mur du fond. Il s\u2019aligne avec la porte et la fontaine. Son usage reste incertain.",
+    ar: "\u0627\u0646\u0638\u0631 \u0625\u0644\u0649 \u0627\u0644\u062A\u062C\u0648\u064A\u0641 \u0641\u064A \u0627\u0644\u062C\u062F\u0627\u0631 \u0627\u0644\u062E\u0644\u0641\u064A. \u064A\u0642\u0639 \u0639\u0644\u0649 \u0645\u062D\u0648\u0631 \u0627\u0644\u0628\u0648\u0627\u0628\u0629 \u0648\u0627\u0644\u0646\u0627\u0641\u0648\u0631\u0629. \u0648\u0648\u0638\u064A\u0641\u062A\u0647 \u063A\u064A\u0631 \u0645\u0624\u0643\u062F\u0629.",
+    dz: "\u0634\u0648\u0641 \u0627\u0644\u062A\u062C\u0648\u064A\u0641 \u0641\u064A \u0627\u0644\u062D\u064A\u0637 \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0644\u0651\u062E\u0631. \u0631\u0627\u0647 \u0641\u064A \u0646\u0641\u0633 \u0627\u0644\u062E\u0637 \u0645\u0639 \u0627\u0644\u0628\u0627\u0628 \u0648\u0627\u0644\u0646\u0627\u0641\u0648\u0631\u0629. \u0639\u0644\u0627\u0634 \u0643\u0627\u0646\u0648\u0627 \u064A\u0633\u062A\u0639\u0645\u0644\u0648\u0647 \u0628\u0627\u0644\u0636\u0628\u0637 \u0645\u0627 \u0646\u0639\u0631\u0641\u0648\u0634."
+  }
+};
+var supportedLanguages = new Set(Object.keys(languages));
+var greeting = {
+  en: "Welcome to the Great Mosque. I\u2019m Ahmed.",
+  fr: "Bienvenue \xE0 la Grande Mosqu\xE9e. Je suis Ahmed.",
+  ar: "\u0623\u0647\u0644\u0627\u064B \u0628\u0643\u0645 \u0641\u064A \u0627\u0644\u0645\u0633\u062C\u062F \u0627\u0644\u0643\u0628\u064A\u0631. \u0623\u0646\u0627 \u0623\u062D\u0645\u062F.",
+  dz: "\u0645\u0631\u062D\u0628\u0627 \u0628\u064A\u0643\u0645 \u0641\u064A \u0627\u0644\u062C\u0627\u0645\u0639 \u0627\u0644\u0643\u0628\u064A\u0631. \u0623\u0646\u0627 \u0623\u062D\u0645\u062F."
+};
+var elsewhere = {
+  qala: /\b(?:dj[ée]mila|cuicul|cosinii)\b|(?:سوق|مدينة|موقع)\s+[جگ]ميلة|كويكول/iu,
+  market: /\b(?:hammadids?|sanhaja|beni\s+hamm[aâ]d|bani\s+hamm[aâ]d)\b|الحمادي|بني حماد|صنهاجة|دار البحر/iu
+};
+var redirect = {
+  qala: {
+    en: "We are visiting Qal\u2019at Bani Hammad. I can tell you about its people, the Great Mosque, or the Hammadid city.",
+    fr: "Nous visitons la Qal\u2019a des B\xE9ni Hammad. Je peux vous parler de ses habitants, de la Grande Mosqu\xE9e ou de la ville hammadide.",
+    ar: "\u0646\u062D\u0646 \u0641\u064A \u0632\u064A\u0627\u0631\u0629 \u0642\u0644\u0639\u0629 \u0628\u0646\u064A \u062D\u0645\u0651\u0627\u062F. \u064A\u0645\u0643\u0646\u0646\u064A \u0623\u0646 \u0623\u062D\u062F\u062B\u0643 \u0639\u0646 \u0623\u0647\u0644\u0647\u0627 \u0623\u0648 \u062C\u0627\u0645\u0639\u0647\u0627 \u0627\u0644\u0643\u0628\u064A\u0631 \u0623\u0648 \u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0645\u062F\u064A\u0646\u0629 \u0627\u0644\u062D\u0645\u0651\u0627\u062F\u064A\u0629.",
+    dz: "\u0631\u0627\u0646\u0627 \u0641\u064A \u0642\u0644\u0639\u0629 \u0628\u0646\u064A \u062D\u0645\u0651\u0627\u062F. \u0646\u0642\u062F\u0631 \u0646\u062D\u0643\u064A\u0644\u0643 \u0639\u0644\u0649 \u0646\u0627\u0633\u0647\u0627\u060C \u0627\u0644\u062C\u0627\u0645\u0639 \u0627\u0644\u0643\u0628\u064A\u0631\u060C \u0648\u0644\u0627 \u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0645\u062F\u064A\u0646\u0629 \u0627\u0644\u062D\u0645\u0651\u0627\u062F\u064A\u0629."
+  },
+  "market-scan": {
+    en: "Here in the Dj\xE9mila scan, I can explain the surviving market ruins and what the archaeological evidence tells us.",
+    fr: "Dans le scan de Dj\xE9mila, je peux expliquer les vestiges du march\xE9 et ce qu\u2019indiquent les donn\xE9es arch\xE9ologiques.",
+    ar: "\u0641\u064A \u0645\u0633\u062D \u062C\u0645\u064A\u0644\u0629 \u064A\u0645\u0643\u0646\u0646\u064A \u0623\u0646 \u0623\u0634\u0631\u062D \u0628\u0642\u0627\u064A\u0627 \u0627\u0644\u0633\u0648\u0642 \u0648\u0645\u0627 \u062A\u062E\u0628\u0631\u0646\u0627 \u0628\u0647 \u0627\u0644\u0623\u062F\u0644\u0629 \u0627\u0644\u0623\u062B\u0631\u064A\u0629.",
+    dz: "\u0647\u0646\u0627 \u0641\u064A \u0627\u0644\u0645\u0633\u062D \u062A\u0627\u0639 \u062C\u0645\u064A\u0644\u0629 \u0646\u0642\u062F\u0631 \u0646\u062D\u0643\u064A\u0644\u0643 \u0639\u0644\u0649 \u0622\u062B\u0627\u0631 \u0627\u0644\u0633\u0648\u0642 \u0648\u0648\u0627\u0634 \u0641\u0647\u0645\u0646\u0627 \u0645\u0646\u0647\u0627."
+  },
+  "market-rebuilt": {
+    en: "Here in the reconstructed Dj\xE9mila market, I can explain the evidence for the market and how it was recreated for this visit.",
+    fr: "Dans la restitution du march\xE9 de Dj\xE9mila, je peux expliquer les vestiges et les choix de reconstruction.",
+    ar: "\u0641\u064A \u0633\u0648\u0642 \u062C\u0645\u064A\u0644\u0629 \u0627\u0644\u0645\u0639\u0627\u062F \u0628\u0646\u0627\u0624\u0647\u060C \u064A\u0645\u0643\u0646\u0646\u064A \u0623\u0646 \u0623\u0634\u0631\u062D \u0634\u0648\u0627\u0647\u062F \u0627\u0644\u0633\u0648\u0642 \u0648\u0643\u064A\u0641 \u0623\u0639\u064A\u062F \u062A\u0635\u0648\u0651\u0631\u0647 \u0641\u064A \u0647\u0630\u0647 \u0627\u0644\u0632\u064A\u0627\u0631\u0629.",
+    dz: "\u0647\u0646\u0627 \u0641\u064A \u0633\u0648\u0642 \u062C\u0645\u064A\u0644\u0629 \u0627\u0644\u0644\u064A \u0639\u0627\u0648\u062F\u0646\u0627 \u0628\u0646\u064A\u0646\u0627\u0647 \u0631\u0642\u0645\u064A\u0627\u064B \u0646\u0642\u062F\u0631 \u0646\u062D\u0643\u064A\u0644\u0643 \u0639\u0644\u0649 \u0627\u0644\u0622\u062B\u0627\u0631 \u0648\u0643\u064A\u0641\u0627\u0634 \u0641\u0647\u0645\u0646\u0627 \u0634\u0643\u0644 \u0627\u0644\u0633\u0648\u0642."
+  }
+};
+var cachedTourAudio = /* @__PURE__ */ new Map();
+var speechQueue = Promise.resolve();
+function projectARTourText(site, stopId, language) {
+  const stop = guideStops(site).find((item) => item.id === stopId);
+  if (!stop) return;
+  if (site !== "qala") return marketNarration[stopId]?.[language];
+  const card = qalaGuideCards.find((item) => item.id === stop.cards[0]);
+  const text = (card?.[language] ?? card?.ar)?.[1];
+  return stopId === "courtyard" && text ? greeting[language] + " " + text : text;
+}
+function synthesize(text, language, signal) {
+  const deadline = AbortSignal.timeout(35e3);
+  const request = AbortSignal.any(signal ? [deadline, signal] : [deadline]);
+  const task = speechQueue.then(async () => {
+    request.throwIfAborted();
+    const assignment = await projectARVoice();
+    const lang = language === "dz" ? "ar" : language;
+    const result = await tts2.synthesize(text, { voice: assignment.voice, lang, signal: request }, assignment);
+    if (!result.audio.length) throw new Error("Empty ElevenLabs audio");
+    return {
+      audio: result.audio.toString("base64"),
+      wordBoundaries: result.wordBoundaries,
+      visemes: buildVisemeTimeline(text, result.wordBoundaries, void 0, result.characterAlignment)
+    };
+  });
+  speechQueue = task.then(() => {
+  }, () => {
+  });
+  return task;
+}
+function speakTour(site, stop, language, text) {
+  const key = [site === "qala" ? site : "market", stop, language].join("/");
+  let request = cachedTourAudio.get(key);
+  if (!request) {
+    request = synthesize(text, language);
+    cachedTourAudio.set(key, request);
+    void request.catch(() => cachedTourAudio.delete(key));
+  }
+  return request;
+}
+var rateOptions = { windowMs: 6e4, standardHeaders: true, legacyHeaders: false };
+projectARGuideRouter.post(
+  "/turn",
+  rate_limit_default({ ...rateOptions, limit: 12 }),
+  rate_limit_default({ ...rateOptions, limit: 60, keyGenerator: () => "project-ar-guide" }),
+  async (req, res) => {
+    res.set("Cache-Control", "no-store");
+    const { site, language, stop, question, previous } = req.body ?? {};
+    if (!sites.has(site) || !supportedLanguages.has(language) || typeof stop !== "string" || stop.length > 20 || question !== void 0 && (typeof question !== "string" || !question.trim() || question.length > 500)) {
+      res.status(400).json({ error: "Invalid guide turn" });
+      return;
+    }
+    const narration = projectARTourText(site, stop, language);
+    if (!narration) {
+      res.status(400).json({ error: "Unknown tour stop" });
+      return;
+    }
+    const disconnected = new AbortController();
+    res.once("close", () => disconnected.abort());
+    let text = narration;
+    try {
+      if (question) {
+        const outOfScope = elsewhere[site === "qala" ? "qala" : "market"];
+        if (outOfScope.test(question.normalize("NFKD").replace(/\p{M}/gu, ""))) {
+          text = redirect[site][language];
+        } else {
+          const current = guideStops(site).find((item) => item.id === stop);
+          const lastReply = typeof previous === "string" ? previous.slice(0, 650) : "";
+          const context = `Answer in ${languages[language]}. ${locationContext[site]}
+Current stop: ${current.id}. Nearby features: ${current.cards.join(", ")}.`;
+          const prompt = lastReply ? JSON.stringify({ previousGuideReply: lastReply, question }) : question;
+          const reply = await projectARAgentReply(
+            site,
+            prompt,
+            context,
+            AbortSignal.any([disconnected.signal, AbortSignal.timeout(18e3)])
+          );
+          text = reply.replace(/<[^>]*>|[*#`]/g, "").trim();
+          if (text.length > 1050) text = text.slice(0, 1050).replace(/\s+\S*$/u, "") + "\u2026";
+        }
+        if (!text) throw new Error("Empty guide answer");
+      }
+    } catch {
+      if (!disconnected.signal.aborted) res.status(503).json({ error: "Guide answer unavailable" });
+      return;
+    }
+    if (disconnected.signal.aborted) return;
+    try {
+      const speech = await (question ? synthesize(text, language, disconnected.signal) : speakTour(site, stop, language, text));
+      if (!disconnected.signal.aborted) res.json({ text, ...speech });
+    } catch (error) {
+      if (!disconnected.signal.aborted) {
+        const failure = error instanceof Error ? error.message.match(/^ElevenLabs TTS failed: \d+/)?.[0] : void 0;
+        console.warn("[project-ar/guide] Voice unavailable:", failure ?? "request failed");
+        res.json({ text, audio: null });
+      }
+    }
+  }
+);
+
+// server/src/routes/showcase.ts
+var import_express4 = __toESM(require_express2());
 var import_crypto3 = __toESM(require("crypto"));
 init_db();
 var HOMEPAGE_EXPERIENCES = {
@@ -45748,7 +46164,7 @@ var HOMEPAGE_EXPERIENCES = {
   "djemila-rebuilt": "e703c2b9-04d7-443e-a6c6-2a079bff1fa6",
   "heritage-museum": "e76f4dfc-75a5-4bf6-b760-b3fd5370d48f"
 };
-var showcaseRouter = (0, import_express3.Router)();
+var showcaseRouter = (0, import_express4.Router)();
 showcaseRouter.get("/:slug", async (req, res, next) => {
   const id = HOMEPAGE_EXPERIENCES[req.params.slug];
   if (!id) {
@@ -45782,12 +46198,12 @@ showcaseRouter.get("/:slug", async (req, res, next) => {
 });
 
 // server/src/routes/exhibitions.ts
-var import_express4 = __toESM(require_express2());
+var import_express5 = __toESM(require_express2());
 init_db();
 var import_promises = require("fs/promises");
 var import_fs2 = require("fs");
 var import_path2 = require("path");
-var exhibitionsRouter = (0, import_express4.Router)();
+var exhibitionsRouter = (0, import_express5.Router)();
 exhibitionsRouter.get("/", authenticate, async (req, res) => {
   try {
     const profile = await prisma.profile.findUnique({ where: { id: req.user.userId } });
@@ -46179,7 +46595,7 @@ exhibitionsRouter.post("/:id/thumbnail", authenticate, async (req, res) => {
 });
 
 // server/src/routes/settings.ts
-var import_express5 = __toESM(require_express2());
+var import_express6 = __toESM(require_express2());
 init_db();
 
 // server/src/ai/guide/roles.ts
@@ -46546,7 +46962,7 @@ function parseLightingConfig(stored) {
 }
 
 // server/src/routes/settings.ts
-var settingsRouter = (0, import_express5.Router)();
+var settingsRouter = (0, import_express6.Router)();
 settingsRouter.get("/:exhibitionId", authenticate, async (req, res) => {
   try {
     const auth = await checkExhibitionOwnership(req, req.params.exhibitionId);
@@ -46869,9 +47285,9 @@ settingsRouter.get("/:exhibitionId/public", async (req, res) => {
 });
 
 // server/src/routes/products.ts
-var import_express6 = __toESM(require_express2());
+var import_express7 = __toESM(require_express2());
 init_db();
-var productsRouter = (0, import_express6.Router)();
+var productsRouter = (0, import_express7.Router)();
 productsRouter.get("/:exhibitionId", authenticate, async (req, res) => {
   try {
     const auth = await checkExhibitionOwnership(req, req.params.exhibitionId);
@@ -47097,10 +47513,10 @@ productsRouter.get("/:exhibitionId/public", async (req, res) => {
 });
 
 // server/src/routes/hotspots.ts
-var import_express7 = __toESM(require_express2());
+var import_express8 = __toESM(require_express2());
 var import_crypto4 = __toESM(require("crypto"));
 init_db();
-var hotspotsRouter = (0, import_express7.Router)();
+var hotspotsRouter = (0, import_express8.Router)();
 var UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 function dbId(id) {
   if (typeof id !== "string" || !id) return void 0;
@@ -47310,9 +47726,9 @@ hotspotsRouter.get("/:exhibitionId/public", async (req, res) => {
 });
 
 // server/src/routes/navmesh.ts
-var import_express8 = __toESM(require_express2());
+var import_express9 = __toESM(require_express2());
 init_db();
-var navmeshRouter = (0, import_express8.Router)();
+var navmeshRouter = (0, import_express9.Router)();
 navmeshRouter.get("/:exhibitionId", authenticate, async (req, res) => {
   try {
     const auth = await checkExhibitionOwnership(req, req.params.exhibitionId);
@@ -47399,9 +47815,9 @@ navmeshRouter.get("/:exhibitionId/public", async (req, res) => {
 });
 
 // server/src/routes/trigger-zones.ts
-var import_express9 = __toESM(require_express2());
+var import_express10 = __toESM(require_express2());
 init_db();
-var triggerZonesRouter = (0, import_express9.Router)();
+var triggerZonesRouter = (0, import_express10.Router)();
 triggerZonesRouter.get("/:exhibitionId", authenticate, async (req, res) => {
   try {
     const auth = await checkExhibitionOwnership(req, req.params.exhibitionId);
@@ -47539,9 +47955,9 @@ triggerZonesRouter.post("/:exhibitionId/bulk", authenticate, async (req, res) =>
 });
 
 // server/src/routes/spawn-points.ts
-var import_express10 = __toESM(require_express2());
+var import_express11 = __toESM(require_express2());
 init_db();
-var spawnPointsRouter = (0, import_express10.Router)();
+var spawnPointsRouter = (0, import_express11.Router)();
 spawnPointsRouter.get("/:exhibitionId/public", async (req, res) => {
   try {
     const spawns = await prisma.spawnPoint.findMany({
@@ -47627,9 +48043,9 @@ spawnPointsRouter.post("/:exhibitionId/bulk", authenticate, async (req, res) => 
 });
 
 // server/src/routes/restricted-areas.ts
-var import_express11 = __toESM(require_express2());
+var import_express12 = __toESM(require_express2());
 init_db();
-var restrictedAreasRouter = (0, import_express11.Router)();
+var restrictedAreasRouter = (0, import_express12.Router)();
 var parsePolygon = (json) => {
   if (!json) return [];
   try {
@@ -47750,7 +48166,7 @@ restrictedAreasRouter.post("/:exhibitionId/bulk", authenticate, async (req, res)
 });
 
 // server/src/routes/ai.ts
-var import_express12 = __toESM(require_express2());
+var import_express13 = __toESM(require_express2());
 init_db();
 
 // server/src/middleware/plan-limits.ts
@@ -48268,7 +48684,7 @@ ${currentText}`;
   }
 };
 
-// server/node_modules/openai/internal/tslib.mjs
+// ../../server/node_modules/openai/internal/tslib.mjs
 function __classPrivateFieldSet(receiver, state, value, kind, f) {
   if (kind === "m")
     throw new TypeError("Private method is not writable");
@@ -48286,7 +48702,7 @@ function __classPrivateFieldGet(receiver, state, kind, f) {
   return kind === "m" ? f : kind === "a" ? f.call(receiver) : f ? f.value : state.get(receiver);
 }
 
-// server/node_modules/openai/internal/utils/uuid.mjs
+// ../../server/node_modules/openai/internal/utils/uuid.mjs
 var uuid4 = function() {
   const { crypto: crypto10 } = globalThis;
   if (crypto10?.randomUUID) {
@@ -48298,7 +48714,7 @@ var uuid4 = function() {
   return "10000000-1000-4000-8000-100000000000".replace(/[018]/g, (c) => (+c ^ randomByte() & 15 >> +c / 4).toString(16));
 };
 
-// server/node_modules/openai/internal/errors.mjs
+// ../../server/node_modules/openai/internal/errors.mjs
 function isAbortError(err) {
   return typeof err === "object" && err !== null && // Spec-compliant fetch implementations
   ("name" in err && err.name === "AbortError" || // Expo fetch
@@ -48329,7 +48745,7 @@ var castToError = (err) => {
   return new Error(err);
 };
 
-// server/node_modules/openai/core/error.mjs
+// ../../server/node_modules/openai/core/error.mjs
 var OpenAIError = class extends Error {
 };
 var APIError = class _APIError extends OpenAIError {
@@ -48463,7 +48879,7 @@ var SubjectTokenProviderError = class extends OpenAIError {
   }
 };
 
-// server/node_modules/openai/internal/utils/values.mjs
+// ../../server/node_modules/openai/internal/utils/values.mjs
 var startsWithSchemeRegexp = /^[a-z][a-z0-9+.-]*:/i;
 var isAbsoluteURL = (url) => {
   return startsWithSchemeRegexp.test(url);
@@ -48506,13 +48922,13 @@ var safeJSON = (text) => {
   }
 };
 
-// server/node_modules/openai/internal/utils/sleep.mjs
+// ../../server/node_modules/openai/internal/utils/sleep.mjs
 var sleep = (ms) => new Promise((resolve2) => setTimeout(resolve2, ms));
 
-// server/node_modules/openai/version.mjs
+// ../../server/node_modules/openai/version.mjs
 var VERSION = "6.48.0";
 
-// server/node_modules/openai/internal/detect-platform.mjs
+// ../../server/node_modules/openai/internal/detect-platform.mjs
 var isRunningInBrowser = () => {
   return (
     // @ts-ignore
@@ -48646,7 +49062,7 @@ var getPlatformHeaders = () => {
   return _platformHeaders ?? (_platformHeaders = getPlatformProperties());
 };
 
-// server/node_modules/openai/internal/shims.mjs
+// ../../server/node_modules/openai/internal/shims.mjs
 function getDefaultFetch() {
   if (typeof fetch !== "undefined") {
     return fetch;
@@ -48718,7 +49134,7 @@ async function CancelReadableStream(stream) {
   await cancelPromise;
 }
 
-// server/node_modules/openai/internal/request-options.mjs
+// ../../server/node_modules/openai/internal/request-options.mjs
 var FallbackEncoder = ({ headers, body }) => {
   return {
     bodyHeaders: {
@@ -48728,7 +49144,7 @@ var FallbackEncoder = ({ headers, body }) => {
   };
 };
 
-// server/node_modules/openai/internal/qs/formats.mjs
+// ../../server/node_modules/openai/internal/qs/formats.mjs
 var default_format = "RFC3986";
 var default_formatter = (v) => String(v);
 var formatters = {
@@ -48737,7 +49153,7 @@ var formatters = {
 };
 var RFC1738 = "RFC1738";
 
-// server/node_modules/openai/internal/qs/utils.mjs
+// ../../server/node_modules/openai/internal/qs/utils.mjs
 var has = (obj, key) => (has = Object.hasOwn ?? Function.prototype.call.bind(Object.prototype.hasOwnProperty), has(obj, key));
 var hex_table = /* @__PURE__ */ (() => {
   const array = [];
@@ -48816,7 +49232,7 @@ function maybe_map(val, fn) {
   return fn(val);
 }
 
-// server/node_modules/openai/internal/qs/stringify.mjs
+// ../../server/node_modules/openai/internal/qs/stringify.mjs
 var array_prefix_generators = {
   brackets(prefix) {
     return String(prefix) + "[]";
@@ -49094,12 +49510,12 @@ function stringify(object, opts = {}) {
   return joined.length > 0 ? prefix + joined : "";
 }
 
-// server/node_modules/openai/internal/utils/query.mjs
+// ../../server/node_modules/openai/internal/utils/query.mjs
 function stringifyQuery(query) {
   return stringify(query, { arrayFormat: "brackets" });
 }
 
-// server/node_modules/openai/internal/utils/bytes.mjs
+// ../../server/node_modules/openai/internal/utils/bytes.mjs
 function concatBytes(buffers) {
   let length = 0;
   for (const buffer of buffers) {
@@ -49124,7 +49540,7 @@ function decodeUTF8(bytes) {
   return (decodeUTF8_ ?? (decoder = new globalThis.TextDecoder(), decodeUTF8_ = decoder.decode.bind(decoder)))(bytes);
 }
 
-// server/node_modules/openai/internal/decoders/line.mjs
+// ../../server/node_modules/openai/internal/decoders/line.mjs
 var _LineDecoder_buffer;
 var _LineDecoder_carriageReturnIndex;
 var LineDecoder = class {
@@ -49201,7 +49617,7 @@ function findDoubleNewlineIndex(buffer) {
   return -1;
 }
 
-// server/node_modules/openai/internal/utils/log.mjs
+// ../../server/node_modules/openai/internal/utils/log.mjs
 var levelNumbers = {
   off: 0,
   error: 200,
@@ -49274,7 +49690,7 @@ var formatRequestDetails = (details) => {
   return details;
 };
 
-// server/node_modules/openai/core/streaming.mjs
+// ../../server/node_modules/openai/core/streaming.mjs
 var _Stream_client;
 var Stream = class _Stream {
   constructor(iterator, controller, client) {
@@ -49564,7 +49980,7 @@ function partition(str4, delimiter) {
   return [str4, "", ""];
 }
 
-// server/node_modules/openai/internal/parse.mjs
+// ../../server/node_modules/openai/internal/parse.mjs
 async function defaultParseResponse(client, props) {
   const { response, requestLogID, retryOfRequestLogID, startTime } = props;
   const body = await (async () => {
@@ -49614,7 +50030,7 @@ function addRequestID(value, response) {
   });
 }
 
-// server/node_modules/openai/core/api-promise.mjs
+// ../../server/node_modules/openai/core/api-promise.mjs
 var _APIPromise_client;
 var APIPromise = class _APIPromise extends Promise {
   constructor(client, responsePromise, parseResponse2 = defaultParseResponse) {
@@ -49677,7 +50093,7 @@ var APIPromise = class _APIPromise extends Promise {
 };
 _APIPromise_client = /* @__PURE__ */ new WeakMap();
 
-// server/node_modules/openai/core/pagination.mjs
+// ../../server/node_modules/openai/core/pagination.mjs
 var _AbstractPage_client;
 var AbstractPage = class {
   constructor(client, response, body, options) {
@@ -49838,7 +50254,7 @@ var NextCursorPage = class extends AbstractPage {
   }
 };
 
-// server/node_modules/openai/auth/workload-identity-auth.mjs
+// ../../server/node_modules/openai/auth/workload-identity-auth.mjs
 var SUBJECT_TOKEN_TYPES = {
   jwt: "urn:ietf:params:oauth:token-type:jwt",
   id: "urn:ietf:params:oauth:token-type:id_token"
@@ -49930,7 +50346,7 @@ var WorkloadIdentityAuth = class {
   }
 };
 
-// server/node_modules/openai/internal/headers.mjs
+// ../../server/node_modules/openai/internal/headers.mjs
 var brand_privateNullableHeaders = /* @__PURE__ */ Symbol("brand.privateNullableHeaders");
 var httpTokenHeaderName = /^[!#$%&'*+\-.^_`|~0-9A-Za-z]+$/;
 function* iterateHeaders(headers) {
@@ -49997,7 +50413,7 @@ var buildHeaders = (newHeaders) => {
   return { [brand_privateNullableHeaders]: true, values: targetHeaders, nulls: nullHeaders };
 };
 
-// server/node_modules/openai/internal/uploads.mjs
+// ../../server/node_modules/openai/internal/uploads.mjs
 var brand_privateStreamingFile = /* @__PURE__ */ Symbol("brand.privateStreamingFile");
 function toStreamingFile(data, name, options) {
   if (!name) {
@@ -50230,7 +50646,7 @@ var addFormValue = async (form, key, value) => {
   }
 };
 
-// server/node_modules/openai/internal/to-file.mjs
+// ../../server/node_modules/openai/internal/to-file.mjs
 var isBlobLike = (value) => value != null && typeof value === "object" && typeof value.size === "number" && typeof value.type === "string" && typeof value.text === "function" && typeof value.slice === "function" && typeof value.arrayBuffer === "function";
 var isFileLike = (value) => value != null && typeof value === "object" && typeof value.name === "string" && typeof value.lastModified === "number" && isBlobLike(value);
 var isResponseLike = (value) => value != null && typeof value === "object" && typeof value.url === "string" && typeof value.blob === "function";
@@ -50282,14 +50698,14 @@ function propsForError(value) {
   return `; props: [${props.map((p) => `"${p}"`).join(", ")}]`;
 }
 
-// server/node_modules/openai/core/resource.mjs
+// ../../server/node_modules/openai/core/resource.mjs
 var APIResource = class {
   constructor(client) {
     this._client = client;
   }
 };
 
-// server/node_modules/openai/internal/utils/path.mjs
+// ../../server/node_modules/openai/internal/utils/path.mjs
 function encodeURIPath(str4) {
   return str4.replace(/[^A-Za-z0-9\-._~!$&'()*+,;=:@]+/g, encodeURIComponent);
 }
@@ -50344,7 +50760,7 @@ ${underline}`);
 };
 var path2 = /* @__PURE__ */ createPathTagFunction(encodeURIPath);
 
-// server/node_modules/openai/resources/chat/completions/messages.mjs
+// ../../server/node_modules/openai/resources/chat/completions/messages.mjs
 var Messages = class extends APIResource {
   /**
    * Get the messages in a stored chat completion. Only Chat Completions that have
@@ -50365,7 +50781,7 @@ var Messages = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/lib/parser.mjs
+// ../../server/node_modules/openai/lib/parser.mjs
 function isChatCompletionFunctionTool(tool) {
   return tool !== void 0 && "function" in tool && tool.function !== void 0;
 }
@@ -50472,7 +50888,7 @@ function validateInputTools(tools) {
   }
 }
 
-// server/node_modules/openai/lib/chatCompletionUtils.mjs
+// ../../server/node_modules/openai/lib/chatCompletionUtils.mjs
 var isAssistantMessage = (message) => {
   return message?.role === "assistant";
 };
@@ -50480,7 +50896,7 @@ var isToolMessage = (message) => {
   return message?.role === "tool";
 };
 
-// server/node_modules/openai/lib/EventStream.mjs
+// ../../server/node_modules/openai/lib/EventStream.mjs
 var _EventStream_instances;
 var _EventStream_connectedPromise;
 var _EventStream_resolveConnectedPromise;
@@ -50789,12 +51205,12 @@ _EventStream_connectedPromise = /* @__PURE__ */ new WeakMap(), _EventStream_reso
   return this._emit("error", new OpenAIError(String(error)));
 };
 
-// server/node_modules/openai/lib/RunnableFunction.mjs
+// ../../server/node_modules/openai/lib/RunnableFunction.mjs
 function isRunnableFunctionWithParse(fn) {
   return typeof fn.parse === "function";
 }
 
-// server/node_modules/openai/lib/AbstractChatCompletionRunner.mjs
+// ../../server/node_modules/openai/lib/AbstractChatCompletionRunner.mjs
 var _AbstractChatCompletionRunner_instances;
 var _AbstractChatCompletionRunner_getFinalContent;
 var _AbstractChatCompletionRunner_getFinalMessage;
@@ -51099,7 +51515,7 @@ _AbstractChatCompletionRunner_instances = /* @__PURE__ */ new WeakSet(), _Abstra
   return typeof rawContent === "string" ? rawContent : rawContent === void 0 ? "undefined" : JSON.stringify(rawContent);
 };
 
-// server/node_modules/openai/lib/ChatCompletionRunner.mjs
+// ../../server/node_modules/openai/lib/ChatCompletionRunner.mjs
 var ChatCompletionRunner = class _ChatCompletionRunner extends AbstractChatCompletionRunner {
   static runTools(client, params, options) {
     const runner = new _ChatCompletionRunner();
@@ -51118,7 +51534,7 @@ var ChatCompletionRunner = class _ChatCompletionRunner extends AbstractChatCompl
   }
 };
 
-// server/node_modules/openai/_vendor/partial-json-parser/parser.mjs
+// ../../server/node_modules/openai/_vendor/partial-json-parser/parser.mjs
 var STR = 1;
 var NUM = 2;
 var ARR = 4;
@@ -51330,7 +51746,7 @@ var _parseJSON = (jsonString, allow) => {
 };
 var partialParse = (input) => parseJSON(input, Allow.ALL ^ Allow.NUM);
 
-// server/node_modules/openai/lib/ChatCompletionStream.mjs
+// ../../server/node_modules/openai/lib/ChatCompletionStream.mjs
 var _ChatCompletionStream_instances;
 var _ChatCompletionStream_params;
 var _ChatCompletionStream_choiceEventStates;
@@ -51851,7 +52267,7 @@ function assertIsEmpty(obj) {
 function assertNever(_x) {
 }
 
-// server/node_modules/openai/lib/ChatCompletionStreamingRunner.mjs
+// ../../server/node_modules/openai/lib/ChatCompletionStreamingRunner.mjs
 var ChatCompletionStreamingRunner = class _ChatCompletionStreamingRunner extends ChatCompletionStream {
   static fromReadableStream(stream) {
     const runner = new _ChatCompletionStreamingRunner(null);
@@ -51945,7 +52361,7 @@ var ChatCompletionStreamingRunner = class _ChatCompletionStreamingRunner extends
   }
 };
 
-// server/node_modules/openai/resources/chat/completions/completions.mjs
+// ../../server/node_modules/openai/resources/chat/completions/completions.mjs
 var Completions = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -52055,7 +52471,7 @@ var Completions = class extends APIResource {
 };
 Completions.Messages = Messages;
 
-// server/node_modules/openai/resources/chat/chat.mjs
+// ../../server/node_modules/openai/resources/chat/chat.mjs
 var Chat = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -52064,7 +52480,7 @@ var Chat = class extends APIResource {
 };
 Chat.Completions = Completions;
 
-// server/node_modules/openai/resources/admin/organization/admin-api-keys.mjs
+// ../../server/node_modules/openai/resources/admin/organization/admin-api-keys.mjs
 var AdminAPIKeys = class extends APIResource {
   /**
    * Create an organization admin API key
@@ -52138,7 +52554,7 @@ var AdminAPIKeys = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/audit-logs.mjs
+// ../../server/node_modules/openai/resources/admin/organization/audit-logs.mjs
 var AuditLogs = class extends APIResource {
   /**
    * List user actions and configuration changes within this organization.
@@ -52160,7 +52576,7 @@ var AuditLogs = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/certificates.mjs
+// ../../server/node_modules/openai/resources/admin/organization/certificates.mjs
 var Certificates = class extends APIResource {
   /**
    * Upload a certificate to the organization. This does **not** automatically
@@ -52297,7 +52713,7 @@ var Certificates = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/data-retention.mjs
+// ../../server/node_modules/openai/resources/admin/organization/data-retention.mjs
 var DataRetention = class extends APIResource {
   /**
    * Retrieves organization data retention controls.
@@ -52334,7 +52750,7 @@ var DataRetention = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/invites.mjs
+// ../../server/node_modules/openai/resources/admin/organization/invites.mjs
 var Invites = class extends APIResource {
   /**
    * Create an invite for a user to the organization. The invite must be accepted by
@@ -52410,7 +52826,7 @@ var Invites = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/roles.mjs
+// ../../server/node_modules/openai/resources/admin/organization/roles.mjs
 var Roles = class extends APIResource {
   /**
    * Creates a custom role for the organization.
@@ -52499,7 +52915,7 @@ var Roles = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/spend-alerts.mjs
+// ../../server/node_modules/openai/resources/admin/organization/spend-alerts.mjs
 var SpendAlerts = class extends APIResource {
   /**
    * Creates an organization spend alert.
@@ -52602,7 +53018,7 @@ var SpendAlerts = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/usage.mjs
+// ../../server/node_modules/openai/resources/admin/organization/usage.mjs
 var Usage = class extends APIResource {
   /**
    * Get audio speeches usage details for the organization.
@@ -52804,7 +53220,7 @@ var Usage = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/groups/roles.mjs
+// ../../server/node_modules/openai/resources/admin/organization/groups/roles.mjs
 var Roles2 = class extends APIResource {
   /**
    * Assigns an organization role to a group within the organization.
@@ -52881,7 +53297,7 @@ var Roles2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/groups/users.mjs
+// ../../server/node_modules/openai/resources/admin/organization/groups/users.mjs
 var Users = class extends APIResource {
   /**
    * Adds a user to a group.
@@ -52958,7 +53374,7 @@ var Users = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/groups/groups.mjs
+// ../../server/node_modules/openai/resources/admin/organization/groups/groups.mjs
 var Groups = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -53055,7 +53471,7 @@ var Groups = class extends APIResource {
 Groups.Users = Users;
 Groups.Roles = Roles2;
 
-// server/node_modules/openai/resources/admin/organization/projects/api-keys.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/api-keys.mjs
 var APIKeys = class extends APIResource {
   /**
    * Retrieves an API key in the project.
@@ -53116,7 +53532,7 @@ var APIKeys = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/certificates.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/certificates.mjs
 var Certificates2 = class extends APIResource {
   /**
    * List certificates for this project.
@@ -53173,7 +53589,7 @@ var Certificates2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/data-retention.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/data-retention.mjs
 var DataRetention2 = class extends APIResource {
   /**
    * Retrieves project data retention controls.
@@ -53213,7 +53629,7 @@ var DataRetention2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/hosted-tool-permissions.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/hosted-tool-permissions.mjs
 var HostedToolPermissions = class extends APIResource {
   /**
    * Returns hosted tool permissions for a project.
@@ -53252,7 +53668,7 @@ var HostedToolPermissions = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/model-permissions.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/model-permissions.mjs
 var ModelPermissions = class extends APIResource {
   /**
    * Returns model permissions for a project.
@@ -53309,7 +53725,7 @@ var ModelPermissions = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/rate-limits.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/rate-limits.mjs
 var RateLimits = class extends APIResource {
   /**
    * Returns the rate limits per model for a project.
@@ -53349,7 +53765,7 @@ var RateLimits = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/roles.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/roles.mjs
 var Roles3 = class extends APIResource {
   /**
    * Creates a custom role for a project.
@@ -53450,7 +53866,7 @@ var Roles3 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/spend-alerts.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/spend-alerts.mjs
 var SpendAlerts2 = class extends APIResource {
   /**
    * Creates a project spend alert.
@@ -53564,7 +53980,7 @@ var SpendAlerts2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/groups/roles.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/groups/roles.mjs
 var Roles4 = class extends APIResource {
   /**
    * Assigns a project role to a group within a project.
@@ -53644,7 +54060,7 @@ var Roles4 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/groups/groups.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/groups/groups.mjs
 var Groups2 = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -53727,7 +54143,7 @@ var Groups2 = class extends APIResource {
 };
 Groups2.Roles = Roles4;
 
-// server/node_modules/openai/resources/admin/organization/projects/service-accounts/api-keys.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/service-accounts/api-keys.mjs
 var APIKeys2 = class extends APIResource {
   /**
    * Creates an API key for a service account in the project.
@@ -53747,7 +54163,7 @@ var APIKeys2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/service-accounts/service-accounts.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/service-accounts/service-accounts.mjs
 var ServiceAccounts = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -53846,7 +54262,7 @@ var ServiceAccounts = class extends APIResource {
 };
 ServiceAccounts.APIKeys = APIKeys2;
 
-// server/node_modules/openai/resources/admin/organization/projects/users/roles.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/users/roles.mjs
 var Roles5 = class extends APIResource {
   /**
    * Assigns a project role to a user within a project.
@@ -53926,7 +54342,7 @@ var Roles5 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/projects/users/users.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/users/users.mjs
 var Users2 = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -54032,7 +54448,7 @@ var Users2 = class extends APIResource {
 };
 Users2.Roles = Roles5;
 
-// server/node_modules/openai/resources/admin/organization/projects/projects.mjs
+// ../../server/node_modules/openai/resources/admin/organization/projects/projects.mjs
 var Projects = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -54151,7 +54567,7 @@ Projects.DataRetention = DataRetention2;
 Projects.SpendAlerts = SpendAlerts2;
 Projects.Certificates = Certificates2;
 
-// server/node_modules/openai/resources/admin/organization/users/roles.mjs
+// ../../server/node_modules/openai/resources/admin/organization/users/roles.mjs
 var Roles6 = class extends APIResource {
   /**
    * Assigns an organization role to a user within the organization.
@@ -54228,7 +54644,7 @@ var Roles6 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/admin/organization/users/users.mjs
+// ../../server/node_modules/openai/resources/admin/organization/users/users.mjs
 var Users3 = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -54302,7 +54718,7 @@ var Users3 = class extends APIResource {
 };
 Users3.Roles = Roles6;
 
-// server/node_modules/openai/resources/admin/organization/organization.mjs
+// ../../server/node_modules/openai/resources/admin/organization/organization.mjs
 var Organization = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -54331,7 +54747,7 @@ Organization.SpendAlerts = SpendAlerts;
 Organization.Certificates = Certificates;
 Organization.Projects = Projects;
 
-// server/node_modules/openai/resources/admin/admin.mjs
+// ../../server/node_modules/openai/resources/admin/admin.mjs
 var Admin = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -54340,7 +54756,7 @@ var Admin = class extends APIResource {
 };
 Admin.Organization = Organization;
 
-// server/node_modules/openai/resources/audio/speech.mjs
+// ../../server/node_modules/openai/resources/audio/speech.mjs
 var Speech = class extends APIResource {
   /**
    * Generates audio from the input text.
@@ -54370,7 +54786,7 @@ var Speech = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/audio/transcriptions.mjs
+// ../../server/node_modules/openai/resources/audio/transcriptions.mjs
 var Transcriptions = class extends APIResource {
   create(body, options) {
     return this._client.post("/audio/transcriptions", multipartFormRequestOptions({
@@ -54383,14 +54799,14 @@ var Transcriptions = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/audio/translations.mjs
+// ../../server/node_modules/openai/resources/audio/translations.mjs
 var Translations = class extends APIResource {
   create(body, options) {
     return this._client.post("/audio/translations", multipartFormRequestOptions({ body, ...options, __metadata: { model: body.model }, __security: { bearerAuth: true } }, this._client));
   }
 };
 
-// server/node_modules/openai/resources/audio/audio.mjs
+// ../../server/node_modules/openai/resources/audio/audio.mjs
 var Audio = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -54403,7 +54819,7 @@ Audio.Transcriptions = Transcriptions;
 Audio.Translations = Translations;
 Audio.Speech = Speech;
 
-// server/node_modules/openai/resources/batches.mjs
+// ../../server/node_modules/openai/resources/batches.mjs
 var Batches = class extends APIResource {
   /**
    * Creates and executes a batch from an uploaded file of requests
@@ -54440,7 +54856,7 @@ var Batches = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/beta/assistants.mjs
+// ../../server/node_modules/openai/resources/beta/assistants.mjs
 var Assistants = class extends APIResource {
   /**
    * Create an assistant with a model and instructions.
@@ -54507,7 +54923,7 @@ var Assistants = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/beta/realtime/sessions.mjs
+// ../../server/node_modules/openai/resources/beta/realtime/sessions.mjs
 var Sessions = class extends APIResource {
   /**
    * Create an ephemeral API token for use in client-side applications with the
@@ -54534,7 +54950,7 @@ var Sessions = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/beta/realtime/transcription-sessions.mjs
+// ../../server/node_modules/openai/resources/beta/realtime/transcription-sessions.mjs
 var TranscriptionSessions = class extends APIResource {
   /**
    * Create an ephemeral API token for use in client-side applications with the
@@ -54561,7 +54977,7 @@ var TranscriptionSessions = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/beta/realtime/realtime.mjs
+// ../../server/node_modules/openai/resources/beta/realtime/realtime.mjs
 var Realtime = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -54572,7 +54988,7 @@ var Realtime = class extends APIResource {
 Realtime.Sessions = Sessions;
 Realtime.TranscriptionSessions = TranscriptionSessions;
 
-// server/node_modules/openai/resources/beta/chatkit/sessions.mjs
+// ../../server/node_modules/openai/resources/beta/chatkit/sessions.mjs
 var Sessions2 = class extends APIResource {
   /**
    * Create a ChatKit session.
@@ -54614,7 +55030,7 @@ var Sessions2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/beta/chatkit/threads.mjs
+// ../../server/node_modules/openai/resources/beta/chatkit/threads.mjs
 var Threads = class extends APIResource {
   /**
    * Retrieve a ChatKit thread by its identifier.
@@ -54691,7 +55107,7 @@ var Threads = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/beta/chatkit/chatkit.mjs
+// ../../server/node_modules/openai/resources/beta/chatkit/chatkit.mjs
 var ChatKit = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -54702,7 +55118,7 @@ var ChatKit = class extends APIResource {
 ChatKit.Sessions = Sessions2;
 ChatKit.Threads = Threads;
 
-// server/node_modules/openai/resources/beta/responses/input-items.mjs
+// ../../server/node_modules/openai/resources/beta/responses/input-items.mjs
 var InputItems = class extends APIResource {
   /**
    * Returns a list of input items for a given response.
@@ -54731,7 +55147,7 @@ var InputItems = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/beta/responses/input-tokens.mjs
+// ../../server/node_modules/openai/resources/beta/responses/input-tokens.mjs
 var InputTokens = class extends APIResource {
   /**
    * Returns input token counts of the request.
@@ -54759,7 +55175,7 @@ var InputTokens = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/beta/responses/responses.mjs
+// ../../server/node_modules/openai/resources/beta/responses/responses.mjs
 var Responses = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -54868,7 +55284,7 @@ var Responses = class extends APIResource {
 Responses.InputItems = InputItems;
 Responses.InputTokens = InputTokens;
 
-// server/node_modules/openai/resources/beta/threads/messages.mjs
+// ../../server/node_modules/openai/resources/beta/threads/messages.mjs
 var Messages2 = class extends APIResource {
   /**
    * Create a message.
@@ -54938,7 +55354,7 @@ var Messages2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/beta/threads/runs/steps.mjs
+// ../../server/node_modules/openai/resources/beta/threads/runs/steps.mjs
 var Steps = class extends APIResource {
   /**
    * Retrieves a run step.
@@ -54970,7 +55386,7 @@ var Steps = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/internal/utils/base64.mjs
+// ../../server/node_modules/openai/internal/utils/base64.mjs
 var toFloat32Array = (base64Str) => {
   if (typeof Buffer !== "undefined") {
     const buf = Buffer.from(base64Str, "base64");
@@ -54986,7 +55402,7 @@ var toFloat32Array = (base64Str) => {
   }
 };
 
-// server/node_modules/openai/internal/utils/env.mjs
+// ../../server/node_modules/openai/internal/utils/env.mjs
 var readEnv = (env) => {
   if (typeof globalThis.process !== "undefined") {
     return globalThis.process.env?.[env]?.trim() || void 0;
@@ -54997,7 +55413,7 @@ var readEnv = (env) => {
   return void 0;
 };
 
-// server/node_modules/openai/lib/AssistantStream.mjs
+// ../../server/node_modules/openai/lib/AssistantStream.mjs
 var _AssistantStream_instances;
 var _a;
 var _AssistantStream_events;
@@ -55517,7 +55933,7 @@ _a = AssistantStream, _AssistantStream_addEvent = function _AssistantStream_addE
 function assertNever2(_x) {
 }
 
-// server/node_modules/openai/resources/beta/threads/runs/runs.mjs
+// ../../server/node_modules/openai/resources/beta/threads/runs/runs.mjs
 var Runs = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -55688,7 +56104,7 @@ var Runs = class extends APIResource {
 };
 Runs.Steps = Steps;
 
-// server/node_modules/openai/resources/beta/threads/threads.mjs
+// ../../server/node_modules/openai/resources/beta/threads/threads.mjs
 var Threads2 = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -55774,7 +56190,7 @@ var Threads2 = class extends APIResource {
 Threads2.Runs = Runs;
 Threads2.Messages = Messages2;
 
-// server/node_modules/openai/resources/beta/beta.mjs
+// ../../server/node_modules/openai/resources/beta/beta.mjs
 var Beta = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -55791,7 +56207,7 @@ Beta.ChatKit = ChatKit;
 Beta.Assistants = Assistants;
 Beta.Threads = Threads2;
 
-// server/node_modules/openai/resources/completions.mjs
+// ../../server/node_modules/openai/resources/completions.mjs
 var Completions2 = class extends APIResource {
   create(body, options) {
     return this._client.post("/completions", {
@@ -55803,7 +56219,7 @@ var Completions2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/containers/files/content.mjs
+// ../../server/node_modules/openai/resources/containers/files/content.mjs
 var Content = class extends APIResource {
   /**
    * Retrieve Container File Content
@@ -55819,7 +56235,7 @@ var Content = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/containers/files/files.mjs
+// ../../server/node_modules/openai/resources/containers/files/files.mjs
 var Files = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -55868,7 +56284,7 @@ var Files = class extends APIResource {
 };
 Files.Content = Content;
 
-// server/node_modules/openai/resources/containers/containers.mjs
+// ../../server/node_modules/openai/resources/containers/containers.mjs
 var Containers = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -55912,7 +56328,7 @@ var Containers = class extends APIResource {
 };
 Containers.Files = Files;
 
-// server/node_modules/openai/resources/conversations/items.mjs
+// ../../server/node_modules/openai/resources/conversations/items.mjs
 var Items = class extends APIResource {
   /**
    * Create items in a conversation with the given ID.
@@ -55955,7 +56371,7 @@ var Items = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/conversations/conversations.mjs
+// ../../server/node_modules/openai/resources/conversations/conversations.mjs
 var Conversations = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -55998,7 +56414,7 @@ var Conversations = class extends APIResource {
 };
 Conversations.Items = Items;
 
-// server/node_modules/openai/resources/embeddings.mjs
+// ../../server/node_modules/openai/resources/embeddings.mjs
 var Embeddings = class extends APIResource {
   /**
    * Creates an embedding vector representing the input text.
@@ -56042,7 +56458,7 @@ var Embeddings = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/evals/runs/output-items.mjs
+// ../../server/node_modules/openai/resources/evals/runs/output-items.mjs
 var OutputItems = class extends APIResource {
   /**
    * Get an evaluation run output item by ID.
@@ -56063,7 +56479,7 @@ var OutputItems = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/evals/runs/runs.mjs
+// ../../server/node_modules/openai/resources/evals/runs/runs.mjs
 var Runs2 = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -56124,7 +56540,7 @@ var Runs2 = class extends APIResource {
 };
 Runs2.OutputItems = OutputItems;
 
-// server/node_modules/openai/resources/evals/evals.mjs
+// ../../server/node_modules/openai/resources/evals/evals.mjs
 var Evals = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -56172,7 +56588,7 @@ var Evals = class extends APIResource {
 };
 Evals.Runs = Runs2;
 
-// server/node_modules/openai/resources/files.mjs
+// ../../server/node_modules/openai/resources/files.mjs
 var Files2 = class extends APIResource {
   /**
    * Upload a file that can be used across various endpoints. Individual files can be
@@ -56259,11 +56675,11 @@ var Files2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/fine-tuning/methods.mjs
+// ../../server/node_modules/openai/resources/fine-tuning/methods.mjs
 var Methods = class extends APIResource {
 };
 
-// server/node_modules/openai/resources/fine-tuning/alpha/graders.mjs
+// ../../server/node_modules/openai/resources/fine-tuning/alpha/graders.mjs
 var Graders = class extends APIResource {
   /**
    * Run a grader.
@@ -56315,7 +56731,7 @@ var Graders = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/fine-tuning/alpha/alpha.mjs
+// ../../server/node_modules/openai/resources/fine-tuning/alpha/alpha.mjs
 var Alpha = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -56324,7 +56740,7 @@ var Alpha = class extends APIResource {
 };
 Alpha.Graders = Graders;
 
-// server/node_modules/openai/resources/fine-tuning/checkpoints/permissions.mjs
+// ../../server/node_modules/openai/resources/fine-tuning/checkpoints/permissions.mjs
 var Permissions = class extends APIResource {
   /**
    * **NOTE:** Calling this endpoint requires an [admin API key](../admin-api-keys).
@@ -56404,7 +56820,7 @@ var Permissions = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/fine-tuning/checkpoints/checkpoints.mjs
+// ../../server/node_modules/openai/resources/fine-tuning/checkpoints/checkpoints.mjs
 var Checkpoints = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -56413,7 +56829,7 @@ var Checkpoints = class extends APIResource {
 };
 Checkpoints.Permissions = Permissions;
 
-// server/node_modules/openai/resources/fine-tuning/jobs/checkpoints.mjs
+// ../../server/node_modules/openai/resources/fine-tuning/jobs/checkpoints.mjs
 var Checkpoints2 = class extends APIResource {
   /**
    * List checkpoints for a fine-tuning job.
@@ -56433,7 +56849,7 @@ var Checkpoints2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/fine-tuning/jobs/jobs.mjs
+// ../../server/node_modules/openai/resources/fine-tuning/jobs/jobs.mjs
 var Jobs = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -56562,7 +56978,7 @@ var Jobs = class extends APIResource {
 };
 Jobs.Checkpoints = Checkpoints2;
 
-// server/node_modules/openai/resources/fine-tuning/fine-tuning.mjs
+// ../../server/node_modules/openai/resources/fine-tuning/fine-tuning.mjs
 var FineTuning = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -56577,11 +56993,11 @@ FineTuning.Jobs = Jobs;
 FineTuning.Checkpoints = Checkpoints;
 FineTuning.Alpha = Alpha;
 
-// server/node_modules/openai/resources/graders/grader-models.mjs
+// ../../server/node_modules/openai/resources/graders/grader-models.mjs
 var GraderModels = class extends APIResource {
 };
 
-// server/node_modules/openai/resources/graders/graders.mjs
+// ../../server/node_modules/openai/resources/graders/graders.mjs
 var Graders2 = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -56590,7 +57006,7 @@ var Graders2 = class extends APIResource {
 };
 Graders2.GraderModels = GraderModels;
 
-// server/node_modules/openai/resources/images.mjs
+// ../../server/node_modules/openai/resources/images.mjs
 var Images = class extends APIResource {
   /**
    * Creates a variation of a given image. This endpoint only supports `dall-e-2`.
@@ -56618,7 +57034,7 @@ var Images = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/models.mjs
+// ../../server/node_modules/openai/resources/models.mjs
 var Models = class extends APIResource {
   /**
    * Retrieves a model instance, providing basic information about the model such as
@@ -56643,7 +57059,7 @@ var Models = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/moderations.mjs
+// ../../server/node_modules/openai/resources/moderations.mjs
 var Moderations = class extends APIResource {
   /**
    * Classifies if text and/or image inputs are potentially harmful. Learn more in
@@ -56654,7 +57070,7 @@ var Moderations = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/realtime/calls.mjs
+// ../../server/node_modules/openai/resources/realtime/calls.mjs
 var Calls = class extends APIResource {
   /**
    * Accept an incoming SIP call and configure the realtime session that will handle
@@ -56726,7 +57142,7 @@ var Calls = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/realtime/client-secrets.mjs
+// ../../server/node_modules/openai/resources/realtime/client-secrets.mjs
 var ClientSecrets = class extends APIResource {
   /**
    * Create a Realtime client secret with an associated session configuration.
@@ -56760,7 +57176,7 @@ var ClientSecrets = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/realtime/realtime.mjs
+// ../../server/node_modules/openai/resources/realtime/realtime.mjs
 var Realtime2 = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -56771,7 +57187,7 @@ var Realtime2 = class extends APIResource {
 Realtime2.ClientSecrets = ClientSecrets;
 Realtime2.Calls = Calls;
 
-// server/node_modules/openai/lib/ResponsesParser.mjs
+// ../../server/node_modules/openai/lib/ResponsesParser.mjs
 function maybeParseResponse(response, params) {
   if (!params || !hasAutoParseableInput2(params)) {
     const parsed = {
@@ -56900,7 +57316,7 @@ function addOutputText(rsp) {
   rsp.output_text = texts.join("");
 }
 
-// server/node_modules/openai/lib/responses/ResponseAccumulator.mjs
+// ../../server/node_modules/openai/lib/responses/ResponseAccumulator.mjs
 function accumulateResponse(event, snapshot) {
   if (!snapshot) {
     if (event.type !== "response.created") {
@@ -57289,7 +57705,7 @@ function assertNever3(value) {
   throw new OpenAIError(`Unhandled response stream event: ${JSON.stringify(value)}`);
 }
 
-// server/node_modules/openai/lib/responses/ResponseStream.mjs
+// ../../server/node_modules/openai/lib/responses/ResponseStream.mjs
 var _ResponseStream_instances;
 var _ResponseStream_params;
 var _ResponseStream_currentResponseSnapshot;
@@ -57483,7 +57899,7 @@ function finalizeResponse(snapshot, params) {
   return maybeParseResponse(snapshot, params);
 }
 
-// server/node_modules/openai/resources/responses/input-items.mjs
+// ../../server/node_modules/openai/resources/responses/input-items.mjs
 var InputItems2 = class extends APIResource {
   /**
    * Returns a list of input items for a given response.
@@ -57503,7 +57919,7 @@ var InputItems2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/responses/input-tokens.mjs
+// ../../server/node_modules/openai/resources/responses/input-tokens.mjs
 var InputTokens2 = class extends APIResource {
   /**
    * Returns input token counts of the request.
@@ -57525,7 +57941,7 @@ var InputTokens2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/responses/responses.mjs
+// ../../server/node_modules/openai/resources/responses/responses.mjs
 var Responses2 = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -57624,7 +58040,7 @@ var Responses2 = class extends APIResource {
 Responses2.InputItems = InputItems2;
 Responses2.InputTokens = InputTokens2;
 
-// server/node_modules/openai/resources/skills/content.mjs
+// ../../server/node_modules/openai/resources/skills/content.mjs
 var Content2 = class extends APIResource {
   /**
    * Download a skill zip bundle by its ID.
@@ -57639,7 +58055,7 @@ var Content2 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/skills/versions/content.mjs
+// ../../server/node_modules/openai/resources/skills/versions/content.mjs
 var Content3 = class extends APIResource {
   /**
    * Download a skill version zip bundle.
@@ -57655,7 +58071,7 @@ var Content3 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/skills/versions/versions.mjs
+// ../../server/node_modules/openai/resources/skills/versions/versions.mjs
 var Versions = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -57700,7 +58116,7 @@ var Versions = class extends APIResource {
 };
 Versions.Content = Content3;
 
-// server/node_modules/openai/resources/skills/skills.mjs
+// ../../server/node_modules/openai/resources/skills/skills.mjs
 var Skills = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -57749,7 +58165,7 @@ var Skills = class extends APIResource {
 Skills.Content = Content2;
 Skills.Versions = Versions;
 
-// server/node_modules/openai/resources/uploads/parts.mjs
+// ../../server/node_modules/openai/resources/uploads/parts.mjs
 var Parts = class extends APIResource {
   /**
    * Adds a
@@ -57769,7 +58185,7 @@ var Parts = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/uploads/uploads.mjs
+// ../../server/node_modules/openai/resources/uploads/uploads.mjs
 var Uploads = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -57839,7 +58255,7 @@ var Uploads = class extends APIResource {
 };
 Uploads.Parts = Parts;
 
-// server/node_modules/openai/lib/Util.mjs
+// ../../server/node_modules/openai/lib/Util.mjs
 var allSettledWithThrow = async (promises2) => {
   const results = await Promise.allSettled(promises2);
   const rejected = results.filter((result) => result.status === "rejected");
@@ -57858,7 +58274,7 @@ var allSettledWithThrow = async (promises2) => {
   return values;
 };
 
-// server/node_modules/openai/resources/vector-stores/file-batches.mjs
+// ../../server/node_modules/openai/resources/vector-stores/file-batches.mjs
 var FileBatches = class extends APIResource {
   /**
    * Create a vector store file batch.
@@ -57983,7 +58399,7 @@ var FileBatches = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/vector-stores/files.mjs
+// ../../server/node_modules/openai/resources/vector-stores/files.mjs
 var Files3 = class extends APIResource {
   /**
    * Create a vector store file by attaching a
@@ -58124,7 +58540,7 @@ var Files3 = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/vector-stores/vector-stores.mjs
+// ../../server/node_modules/openai/resources/vector-stores/vector-stores.mjs
 var VectorStores = class extends APIResource {
   constructor() {
     super(...arguments);
@@ -58201,7 +58617,7 @@ var VectorStores = class extends APIResource {
 VectorStores.Files = Files3;
 VectorStores.FileBatches = FileBatches;
 
-// server/node_modules/openai/resources/videos.mjs
+// ../../server/node_modules/openai/resources/videos.mjs
 var Videos = class extends APIResource {
   /**
    * Create a new video generation job from a prompt and optional reference assets.
@@ -58281,7 +58697,7 @@ var Videos = class extends APIResource {
   }
 };
 
-// server/node_modules/openai/resources/webhooks/webhooks.mjs
+// ../../server/node_modules/openai/resources/webhooks/webhooks.mjs
 var _Webhooks_instances;
 var _Webhooks_validateSecret;
 var _Webhooks_getRequiredHeader;
@@ -58360,7 +58776,7 @@ _Webhooks_instances = /* @__PURE__ */ new WeakSet(), _Webhooks_validateSecret = 
   return value;
 };
 
-// server/node_modules/openai/internal/provider.mjs
+// ../../server/node_modules/openai/internal/provider.mjs
 var providerDefinitionsKey = Symbol.for("openai.node.providerDefinitions.v1");
 var providerGlobal = globalThis;
 var existingProviderDefinitions = providerGlobal[providerDefinitionsKey];
@@ -58376,7 +58792,7 @@ function configureProvider(provider) {
   return definition.configure();
 }
 
-// server/node_modules/openai/client.mjs
+// ../../server/node_modules/openai/client.mjs
 var _OpenAI_instances;
 var _a2;
 var _OpenAI_encoder;
@@ -59074,11 +59490,11 @@ var OpenAILLMProvider = class {
   }
 };
 
-// server/node_modules/ollama/dist/index.mjs
+// ../../server/node_modules/ollama/dist/index.mjs
 var import_node_fs = __toESM(require("node:fs"), 1);
 var import_node_path = require("node:path");
 
-// server/node_modules/ollama/dist/browser.mjs
+// ../../server/node_modules/ollama/dist/browser.mjs
 var import_whatwg_fetch = __toESM(require_fetch_umd(), 1);
 var defaultPort = "11434";
 var defaultHost = `http://127.0.0.1:${defaultPort}`;
@@ -59592,7 +60008,7 @@ var Ollama$1 = class Ollama {
 };
 var browser = new Ollama$1();
 
-// server/node_modules/ollama/dist/index.mjs
+// ../../server/node_modules/ollama/dist/index.mjs
 var import_whatwg_fetch2 = __toESM(require_fetch_umd(), 1);
 var Ollama2 = class extends Ollama$1 {
   async encodeImage(image) {
@@ -59962,7 +60378,7 @@ function validateFaceTrack(value) {
 function config() {
   return {
     url: (process.env.ANIMATION_API_URL || "").trim().replace(/\/+$/, ""),
-    timeoutMs: parseInt(process.env.ANIMATION_API_TIMEOUT_MS || "60000", 10) || 6e4,
+    timeoutMs: parseInt(process.env.ANIMATION_API_TIMEOUT_MS || "25000", 10) || 25e3,
     prompt: process.env.ANIMATION_API_PROMPT || "a person standing and speaking"
   };
 }
@@ -60786,7 +61202,7 @@ var DEFAULT_GUIDE_SECTIONS = {
   speech_guidelines: CONVERSATION_POLICY.speech_guidelines,
   guardrails_rule_template: "Do not discuss: {topics}.\nNever generate content involving: {categories}.\nAdditional platform rules: {custom}\nIf a visitor asks about a topic you may not discuss, or uses prohibited words, do not answer \u2014 use the guided-refusal below.",
   disabled_customization_text: "Exhibition-level customization is disabled by the platform. Use only the platform settings.",
-  output_contract: 'Reply with a single valid JSON object, nothing else, no markdown fences:\n{ "mood": "<one of {moods}>",\n  "gesture": "<one of {gestures}, or empty string>",\n  "action": "<one of LOOK_AT:ID|POINT_TO:ID|GUIDE_TO:ID|FOLLOW_VISITOR|COME_TO_VISITOR|STAY|POSE:<poseName> using real values, or empty string>",\n  "speech": "<your reply text>" }\nThe "speech" field is the only text spoken to the visitor. Do not put JSON, quotes or labels inside "speech".\nUse "neutral" mood and empty gesture/action when nothing applies.\nUse a guided refusal in "speech" for anything outside your allowed topics.',
+  output_contract: 'Reply with a single valid JSON object, nothing else, no markdown fences:\n{ "mood": "<one of {moods}>",\n  "gesture": "<one of {gestures}, or empty string>",\n  "action": "<one of LOOK_AT:ID|POINT_TO:ID|GUIDE_TO:ID|POSE:<poseName> using real values, or empty string>",\n  "speech": "<your reply text>" }\nThe "speech" field is the only text spoken to the visitor. Do not put JSON, quotes or labels inside "speech".\nUse "neutral" mood and empty gesture/action when nothing applies.\nUse a guided refusal in "speech" for anything outside your allowed topics.',
   pose_section_template: 'Static poses you may hold (use POSE:<name> verbatim in "action"): {poses}. Use POSE only when it clearly fits the moment (e.g. pointing out an object or standing at rest); otherwise leave "action" empty.',
   scene_context_template: "Scene context (use it for situational awareness, do not repeat it verbatim):\n{world_state}",
   refusal_directive: "If you cannot answer, respond with a short, polite guided refusal in the visitor's language \u2014 do not generate the prohibited content."
@@ -61795,7 +62211,7 @@ var audioUpload = (0, import_multer.default)({
   storage: import_multer.default.memoryStorage(),
   limits: { fileSize: 25 * 1024 * 1024 }
 });
-var aiRouter = (0, import_express12.Router)();
+var aiRouter = (0, import_express13.Router)();
 registerAllProviders();
 function responseSignal(res) {
   const controller = new AbortController();
@@ -62584,7 +63000,7 @@ aiRouter.post("/providers/test", authenticate, requireAdmin, async (req, res) =>
 });
 
 // server/src/routes/guide-control.ts
-var import_express13 = __toESM(require_express2());
+var import_express14 = __toESM(require_express2());
 init_db();
 
 // server/src/ai/motion/kimodo.ts
@@ -62700,7 +63116,7 @@ var KimodoClient = class {
 };
 
 // server/src/routes/guide-control.ts
-var guideControlRouter = (0, import_express13.Router)();
+var guideControlRouter = (0, import_express14.Router)();
 guideControlRouter.get("/live", async (req, res) => {
   try {
     const exhibitionId = req.query.exhibitionId;
@@ -62837,7 +63253,7 @@ guideControlRouter.get("/live", async (req, res) => {
     res.status(500).json({ error: "Failed to get guide control config" });
   }
 });
-var adminRouter = (0, import_express13.Router)();
+var adminRouter = (0, import_express14.Router)();
 adminRouter.use(authenticate);
 adminRouter.use(requireAdmin);
 guideControlRouter.get("/profile", async (req, res) => {
@@ -63493,12 +63909,12 @@ adminRouter.put("/retarget-profile", async (req, res) => {
 guideControlRouter.use("/admin", adminRouter);
 
 // server/src/routes/motion.ts
-var import_express14 = __toESM(require_express2());
+var import_express15 = __toESM(require_express2());
 var import_fs5 = __toESM(require("fs"));
 var import_path68 = __toESM(require("path"));
 var import_crypto7 = __toESM(require("crypto"));
 init_db();
-var motionRouter = (0, import_express14.Router)();
+var motionRouter = (0, import_express15.Router)();
 motionRouter.get("/motion-clips/:name", authenticateOrEmbed, async (req, res) => {
   try {
     const name = String(req.params.name || "").toLowerCase();
@@ -63577,9 +63993,9 @@ motionRouter.post("/motion", authenticateOrEmbed, async (req, res) => {
 });
 
 // server/src/routes/actors.ts
-var import_express15 = __toESM(require_express2());
+var import_express16 = __toESM(require_express2());
 init_db();
-var actorsRouter = (0, import_express15.Router)();
+var actorsRouter = (0, import_express16.Router)();
 var MAX_CAST = 8;
 var KEY_RE = /^[a-z][a-z0-9_]{1,39}$/;
 function vec(v) {
@@ -63864,9 +64280,9 @@ actorsRouter.get("/live/:exhibitionId", authenticateOrEmbed, async (req, res) =>
 });
 
 // server/src/routes/library.ts
-var import_express16 = __toESM(require_express2());
+var import_express17 = __toESM(require_express2());
 init_db();
-var libraryRouter = (0, import_express16.Router)();
+var libraryRouter = (0, import_express17.Router)();
 libraryRouter.get("/environments", async (_req, res) => {
   try {
     const items = await prisma.libraryEnvironment.findMany({
@@ -64027,9 +64443,9 @@ libraryRouter.delete("/products/:id", authenticate, requireAdmin, async (req, re
 });
 
 // server/src/routes/analytics.ts
-var import_express17 = __toESM(require_express2());
+var import_express18 = __toESM(require_express2());
 init_db();
-var analyticsRouter = (0, import_express17.Router)();
+var analyticsRouter = (0, import_express18.Router)();
 var writeAttempts = /* @__PURE__ */ new Map();
 var WRITE_WINDOW_MS = 60 * 1e3;
 var WRITE_LIMIT = 60;
@@ -64342,12 +64758,12 @@ analyticsRouter.get("/:exhibitionId/demographics", authenticate, async (req, res
       where: { exhibition_id: req.params.exhibitionId },
       select: { language: true, timezone: true, referrer: true, screen_width: true, screen_height: true }
     });
-    const languages = {};
+    const languages2 = {};
     const timezones = {};
     const referrers = {};
     const screenSizes = {};
     for (const s of sessions) {
-      if (s.language) languages[s.language] = (languages[s.language] || 0) + 1;
+      if (s.language) languages2[s.language] = (languages2[s.language] || 0) + 1;
       if (s.timezone) timezones[s.timezone] = (timezones[s.timezone] || 0) + 1;
       if (s.referrer) referrers[s.referrer] = (referrers[s.referrer] || 0) + 1;
       if (s.screen_width && s.screen_height) {
@@ -64355,7 +64771,7 @@ analyticsRouter.get("/:exhibitionId/demographics", authenticate, async (req, res
         screenSizes[key] = (screenSizes[key] || 0) + 1;
       }
     }
-    res.json({ languages, timezones, referrers, screenSizes });
+    res.json({ languages: languages2, timezones, referrers, screenSizes });
   } catch (err) {
     res.status(500).json({ error: "Failed to get demographics" });
   }
@@ -64402,9 +64818,9 @@ analyticsRouter.get("/:exhibitionId/chatlog", authenticate, async (req, res) => 
 });
 
 // server/src/routes/gemini.ts
-var import_express18 = __toESM(require_express2());
+var import_express19 = __toESM(require_express2());
 init_db();
-var geminiRouter = (0, import_express18.Router)();
+var geminiRouter = (0, import_express19.Router)();
 var ALLOWED_MODELS = /* @__PURE__ */ new Set([
   "gemini-3.8-flash",
   "gemini-flash-lite-latest",
@@ -64500,17 +64916,6 @@ geminiRouter.post("/", authenticateOrEmbed, async (req, res) => {
     res.status(500).json({ error: "Gemini proxy failed" });
   }
 });
-
-// server/node_modules/ws/wrapper.mjs
-var import_stream = __toESM(require_stream2(), 1);
-var import_extension = __toESM(require_extension(), 1);
-var import_permessage_deflate = __toESM(require_permessage_deflate(), 1);
-var import_receiver = __toESM(require_receiver(), 1);
-var import_sender = __toESM(require_sender(), 1);
-var import_subprotocol = __toESM(require_subprotocol(), 1);
-var import_websocket = __toESM(require_websocket(), 1);
-var import_websocket_server = __toESM(require_websocket_server(), 1);
-var wrapper_default = import_websocket.default;
 
 // server/src/ws/guide-ws.ts
 var import_jsonwebtoken2 = __toESM(require_jsonwebtoken());
@@ -64687,7 +65092,7 @@ function handleMessage(client, msg) {
 }
 
 // server/src/public-site/server.ts
-var app = (0, import_express19.default)();
+var app = (0, import_express20.default)();
 app.set("trust proxy", 1);
 app.use(helmet({
   contentSecurityPolicy: false,
@@ -64707,7 +65112,7 @@ app.use((req, res, next) => {
   }
   next();
 });
-app.use(import_express19.default.json({ limit: "2mb" }));
+app.use(import_express20.default.json({ limit: "2mb" }));
 app.use((req, _res, next) => {
   req.cookies = Object.fromEntries((req.headers.cookie || "").split(";").filter(Boolean).map((cookie) => {
     const [key, ...parts] = cookie.trim().split("=");
@@ -64741,6 +65146,7 @@ app.use("/api", (req, res, next) => {
 app.get("/api/health", (_req, res) => {
   res.json({ status: "ok", mode: "public-site" });
 });
+app.use("/api/project-ar/guide", projectARGuideRouter);
 app.use("/api", embedAuthMiddleware);
 app.use("/api/agents", agentsRouter);
 for (const [prefix, router] of [
@@ -64762,7 +65168,7 @@ for (const [prefix, router] of [
   ["analytics", analyticsRouter],
   ["gemini", geminiRouter]
 ]) app.use(`/api/${prefix}`, router);
-app.use("/uploads", import_express19.default.static("uploads", { dotfiles: "deny" }));
+app.use("/uploads", import_express20.default.static("uploads", { dotfiles: "deny" }));
 app.use((_req, res) => {
   res.status(404).json({ error: "Not found" });
 });
