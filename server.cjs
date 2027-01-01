@@ -46072,7 +46072,7 @@ projectARGuideRouter.post(
   rate_limit_default({ ...rateOptions, limit: 60, keyGenerator: () => "project-ar-guide" }),
   async (req, res) => {
     res.set("Cache-Control", "no-store");
-    const { site, language, stop, focus, question, previous } = req.body ?? {};
+    const { site, language, stop, focus, question, previous, situation } = req.body ?? {};
     if (!sites.has(site) || !supportedLanguages.has(language) || typeof stop !== "string" || stop.length > 20 || question !== void 0 && (typeof question !== "string" || !question.trim() || question.length > 500)) {
       res.status(400).json({ error: "Invalid guide turn" });
       return;
@@ -46095,10 +46095,15 @@ projectARGuideRouter.post(
           const history = typeof previous === "string" ? previous.slice(-1600) : "";
           const stops = guideStops(site);
           const lookedAt = stops.find((item) => item.id === focus);
+          const distance = situation?.distance;
+          const hasPosition = Number.isInteger(distance) && distance >= 0 && distance <= 250 && typeof situation.facing === "boolean" && typeof situation.moving === "boolean";
+          const visible = Array.isArray(situation?.visible) ? stops.filter((item) => situation.visible.includes(item.id)).map((item) => item.id) : [];
           const context = [
             `Answer in ${languages[language]}. ${locationContext[site]}`,
             `Current tour landmark: ${current.landmark} (${current.id}).`,
             lookedAt ? `The visitor is looking toward ${lookedAt.landmark} (${lookedAt.id}).` : "",
+            hasPosition ? `The visitor is ${distance} m from Ahmed, ${situation.facing ? "facing Ahmed" : "looking away"}, and ${situation.moving ? "moving" : "stationary"}.` : "",
+            visible.length ? `Landmarks in the visitor's view: ${visible.join(", ")}.` : "",
             `Available landmarks: ${stops.map((item) => `${item.id} = ${item.landmark}`).join("; ")}.`,
             "Use this agent's knowledge base for historical facts."
           ].filter(Boolean).join(" ");
